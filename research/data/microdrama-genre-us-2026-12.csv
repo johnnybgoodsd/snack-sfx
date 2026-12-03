@@ -1,0 +1,54 @@
+source,genre,keyword,us_monthly_median,yoy_trend_pct,note
+google,Queer / BL / sapphic,bl short drama,355,878,
+google,Queer / BL / sapphic,gay short drama,320,129,
+google,Queer / BL / sapphic,gay vertical drama,260,256,
+google,Queer / BL / sapphic,bl vertical drama,170,271,
+google,Queer / BL / sapphic,lesbian vertical drama,70,200,
+google,Queer / BL / sapphic,gay dramabox,25,-80,
+google,Queer / BL / sapphic,gay short drama series,25,,
+google,Queer / BL / sapphic,gay short series,20,,
+google,Queer / BL / sapphic,bl short series,10,100,
+google,Queer / BL / sapphic,lesbian short series,10,,
+google,Queer / BL / sapphic,lgbt reelshort,10,,
+google,Werewolf / alpha,werewolf short drama,140,,
+google,Werewolf / alpha,alpha short drama,60,75,
+google,Werewolf / alpha,alpha reelshort,20,-67,
+google,Werewolf / alpha,werewolf dramabox,10,-50,
+google,Werewolf / alpha,alpha dramabox,10,,
+google,Mafia,mafia short drama,140,189,
+google,Mafia,mafia reelshort,40,,
+google,Mafia,mafia dramabox,10,100,
+google,Vampire,vampire short drama,50,800,
+google,Vampire,vampire reelshort,10,-50,
+google,Thriller / mystery,thriller short series,40,100,may include non-microdrama
+google,Thriller / mystery,mystery short series,15,100,may include non-microdrama
+google,Thriller / mystery,psychological thriller short series,10,,
+google,Horror,horror short drama,10,,sparse data
+google,Horror,horror short series,10,150,
+google,Billionaire / CEO,ceo short drama,20,,
+google,Billionaire / CEO,billionaire short drama,10,100,
+google,Billionaire / CEO,billionaire dramabox,10,,
+google,Romance (general),romance short series,30,50,
+google,Romance (general),romance mini drama,10,100,
+google,Sports romance,hockey short drama,30,,
+google,No data (0),"ghost/haunted/zombie/scary/supernatural/paranormal/monster/demon/witch/dragon/fantasy/romantasy/fae/christian/cowboy/spanish/black + short drama/mini drama/reelshort/dramabox/vertical drama",0,,not in DataForSEO US database
+youtube,Dark romance,dark romance,52639,,adjacent: also a book genre
+youtube,Revenge,revenge drama,42381,,
+youtube,Revenge,revenge story,50780,,
+youtube,Toxic marriage,toxic relationship,41011,,adjacent
+youtube,Romance,romance drama,40395,,
+youtube,Billionaire / CEO,ceo drama,36412,,
+youtube,Billionaire / CEO,billionaire drama,31459,,
+youtube,Billionaire / CEO,millionaire story,29224,,
+youtube,Billionaire / CEO,ceo romance,8295,,
+youtube,Mafia,mafia drama,20055,,
+youtube,Forbidden love,forbidden love,18450,,
+youtube,Romance,romantic drama,17059,,
+youtube,Crime,crime drama,14491,,
+youtube,Fantasy,fantasy drama,10726,,
+youtube,Werewolf / alpha,werewolf romance,6495,,
+youtube,Vampire,vampire drama,3433,57,
+youtube,Werewolf / alpha,alpha romance,3133,,
+youtube,Horror,horror short drama,,,"<750/mo worldwide (vidIQ); no US figure"
+youtube,Horror (NOT microdrama),short horror,530855,,horror short films / narration - different format
+youtube,Horror (NOT microdrama),horror stories,520015,,horror narration - different format

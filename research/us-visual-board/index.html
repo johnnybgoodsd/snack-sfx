@@ -63,13 +63,25 @@ figcaption .m{color:var(--text-secondary)}
 </div>
 <p class="note">Read: US audiences are growing fast, but in-app spending is shrinking. Free TikTok PineDrama plus a shift to web payments squeeze the paywall apps. ReelShort's Q3 revenue fell 48%. This supports a free-first plan, then a web paywall or licensing.</p>
 
-<h2>US Google demand by niche</h2>
-<p class="sub">Sum of median monthly US searches across each niche's core keywords. Hover a bar for difficulty (KD) and momentum.</p>
+<h2>Is it horror now? Microdrama searches only</h2>
+<p class="sub">Only searches that pair a genre with a microdrama word ("short drama", "vertical drama", "mini drama", ReelShort, DramaBox). US Google, median monthly searches over 12 months, summed per genre. Hover a bar for the top query and year-over-year trend.</p>
+<div class="chart" id="m"></div>
+<details><summary>Table view</summary><table id="mt"></table></details>
+<p class="note">Read: these numbers are small because US viewers search for <b>show titles</b>, not genres. Even so, the ranking is clear: <b>horror barely registers</b> (~20/mo). Queer/BL is the largest and fastest-growing explicit genre (+878% YoY on "bl short drama"); mafia (+189%) and vampire (+800%) are rising. Ghost, zombie, haunted, supernatural, paranormal, romantasy, fantasy, dragon, faith, western and Spanish paired with any microdrama word returned <b>no data</b> (below DataForSEO's floor).</p>
+
+<h2>US YouTube: microdrama genre phrases</h2>
+<p class="sub">Monthly US YouTube searches (vidIQ country volume) for the genre phrases vidIQ links to "short drama" and "mini drama".</p>
+<div class="chart" id="v"></div>
+<details><summary>Table view</summary><table id="vt"></table></details>
+<p class="note">"horror short drama": under 750 searches/mo <b>worldwide</b>, with no US figure. Microdrama viewers search for revenge, CEO, dark romance, toxic relationships and mafia, not horror.</p>
+
+<h2>Genre audience size (general, not microdrama)</h2>
+<p class="sub">US Google, sum of median monthly searches for each genre's general keywords (books, films, TV), for example "romantasy books" or "horror movies". This shows how big the fan base is, <b>not</b> demand for microdrama. Hover a bar for KD and momentum.</p>
 <div class="chart" id="g"></div>
 <details><summary>Table view</summary><table id="gt"></table></details>
 
-<h2>US YouTube search demand</h2>
-<p class="sub">Monthly US searches on YouTube (vidIQ country volume). YouTube is where horror lives; romantasy is a TikTok/BookTok genre.</p>
+<h2>US YouTube: general genre searches (not microdrama)</h2>
+<p class="sub">Monthly US YouTube searches. The large horror numbers are for <b>horror short films and scary-story narration</b>, a different format and audience, not serialized microdrama.</p>
 <div class="chart" id="y"></div>
 <details><summary>Table view</summary><table id="yt"></table></details>
 <p class="note">Supply warning: US YouTube searches for AI drama tools are large ("higgsfield short drama" 41.8K, "ai video generator" 696K), so many US creators are learning to make AI dramas right now.</p>
@@ -110,7 +122,7 @@ figcaption .m{color:var(--text-secondary)}
 </div>
 <div class="verdict">App originals look like TV movies (flat, soft, suburban). The one cinematic, low-key indie title still breaks out at 8×, which suggests US viewers reward the prestige look even on a small channel.</div>
 
-<h3>5 · Indie romantasy &amp; horror (our niches, still thin on supply)</h3>
+<h3>5 · Indie romantasy &amp; horror (romantasy is our lead; horror shown for contrast)</h3>
 <div class="gallery">
   <figure class="wide"><img src="img/nox-familiar-feelings.jpg" alt="Dark fantasy title card, green glowing eyes"><figcaption><b>"Familiar Feelings" (Nox, dark-fantasy author)</b><span class="m">59K · 104×</span></figcaption></figure>
   <figure><img src="img/novdrama-hes-a-dragon.jpg" alt="AI period prince"><figcaption><b>"He's a Dragon"</b><span class="m">12K · 99×</span></figcaption></figure>
@@ -123,7 +135,7 @@ figcaption .m{color:var(--text-secondary)}
   <li><b>Cast and set for America:</b> American faces, accents, suburbs and cities. Imports, the biggest share of supply, can't do this.</li>
   <li><b>Cover = series poster</b> (the US indie format above): an ensemble or symbol, a serif title, an episode number and a tagline. Never a bare reaction screenshot.</li>
   <li><b>Footage = the prestige look</b> (low-key, warm, layered depth, real performances) against DramaBox's glossy AI sheen.</li>
-  <li><b>Platform fit:</b> romantasy → TikTok and Reels (BookTok); horror → YouTube Shorts and long-form (531K/mo "short horror" in the US); thriller → both.</li>
+  <li><b>Genre fit:</b> lead with romance-driven genres that microdrama viewers already search for: <b>paranormal romance/romantasy</b> (werewolf, vampire, dragon king), and <b>revenge / toxic-marriage thriller</b>. Test <b>queer/BL</b> (the fastest-growing explicit microdrama genre). Horror is not proven as microdrama; at most use it as a supernatural element inside romance.</li>
   <li><b>Free first</b>, then a web paywall or licensing, matching where US spending is heading.</li>
 </ol>
 <p class="note">Sources: Sensor Tower US data via NetInfluencer and CNBC (Nov 2026); Media Partners Asia and Omdia US revenue; DataForSEO Google US; vidIQ US YouTube volume and US-channel outliers; vidIQ TikTok/Instagram US-audience outliers. Breakout = views ÷ that channel's typical views. Images are cover frames of public posts, used for internal competitive analysis.</p>
@@ -142,6 +154,23 @@ function bars(id,tid,rows,cols){
   const t=document.getElementById(tid);
   t.innerHTML='<tr>'+cols.map(c=>`<th>${c}</th>`).join('')+'</tr>'+rows.map(r=>`<tr><td>${r.k}</td><td class="num">${r.v.toLocaleString()}</td>${r.x?r.x.map(x=>`<td class="num">${x}</td>`).join(''):''}</tr>`).join('');
 }
+bars('m','mt',[
+ {k:'Queer / BL / sapphic',v:1275,s:'+878% YoY',t:'Top: bl short drama 355 · gay short drama 320 · gay vertical drama 260',x:['bl short drama','+878%']},
+ {k:'Werewolf / alpha',v:240,s:'+75% (alpha)',t:'Top: werewolf short drama 140 · alpha short drama 60',x:['werewolf short drama','flat / +75%']},
+ {k:'Mafia',v:190,s:'+189% YoY',t:'Top: mafia short drama 140 · mafia reelshort 40',x:['mafia short drama','+189%']},
+ {k:'Thriller / mystery',v:65,s:'may include non-microdrama',t:'Top: thriller short series 40',x:['thriller short series','+100%']},
+ {k:'Vampire',v:60,s:'+800% YoY',t:'Top: vampire short drama 50',x:['vampire short drama','+800%']},
+ {k:'Billionaire / CEO',v:40,s:'',t:'Users search titles instead; ~30% of app catalog',x:['ceo short drama','n/a']},
+ {k:'Romance (general)',v:40,s:'',x:['romance short series','+50%']},
+ {k:'Sports romance',v:30,s:'',x:['hockey short drama','n/a']},
+ {k:'Horror',v:20,s:'≈ nothing',t:'horror short drama 10 · horror short series 10',x:['horror short drama','sparse']},
+],['Genre','US searches/mo (sum)','Top query','YoY']);
+bars('v','vt',[
+ {k:'dark romance',v:52639},{k:'revenge story',v:50780},{k:'revenge drama',v:42381},{k:'toxic relationship',v:41011},
+ {k:'romance drama',v:40395},{k:'ceo drama',v:36412},{k:'billionaire drama',v:31459},{k:'millionaire story',v:29224},
+ {k:'mafia drama',v:20055},{k:'forbidden love',v:18450},{k:'crime drama',v:14491},{k:'fantasy drama',v:10726},
+ {k:'ceo romance',v:8295},{k:'werewolf romance',v:6495},{k:'vampire drama',v:3433},{k:'alpha romance',v:3133},
+],['YouTube query','US searches/mo']);
 bars('g','gt',[
  {k:'Romantasy / fantasy romance',v:1079890,s:'KD 11.5 · +35%',t:'Median KD 11.5 · momentum +35% · app supply: medium, rising',x:['11.5','+35%']},
  {k:'Horror / supernatural',v:970800,s:'KD 17.5 · +68%',t:'Median KD 17.5 · momentum +68% · app supply: very low',x:['17.5','+68%']},

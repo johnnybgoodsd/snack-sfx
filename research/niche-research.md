@@ -14,12 +14,12 @@
 
 ## What changed from the first pass
 
-1. **Added ~95 genres the first pass never measured.** A tool output cap had dropped them. **Horror** turned out to be one of the strongest clusters, and it was missing entirely.
+1. **Added ~95 genres the first pass never measured.** A tool output cap had dropped them. Horror looked like one of the strongest clusters, **but see the microdrama-only check below: that was fan-base demand, not microdrama demand.**
 2. **Switched to median volumes and flagged spikes.** "office romance" (spike ×29.5), "Hallmark Christmas movies" (×20), "heated rivalry" (×10, now −91%) and "hockey romance books" (×11, −90%) are event-driven, not steady demand.
 3. **Corrected the queer/BL wildcard downward.** The "Heated Rivalry" wave peaked and is now fading fast.
 4. **Added social-platform outliers.** These shows are found on TikTok and Reels, not Google, so outlier posts are the strongest available signal of what audiences actually watch.
 
-## Niche clusters (summed median monthly searches)
+## Niche clusters (summed median monthly searches): general genre audience, not microdrama-specific
 
 | Cluster | # terms | Demand | Median KD | Momentum | App supply | Verdict |
 |---|---|---|---|---|---|---|
@@ -124,6 +124,47 @@ Outlier score = the post's views ÷ the creator's median views.
 - "**the hunting wives**" / "hunting wives": +585–645%, US the top market. A steamy suburban psychological thriller is rising.
 - The rest of the list is dominated by Pakistani TV dramas, which aren't relevant to our US target. Worth noting as a separate South Asian diaspora market.
 
+## Microdrama-only check: should horror lead? (added 2026-12-03)
+
+**Short answer: no.** The earlier horror numbers measured the **horror fan base** (books, films, scary-story narration), not demand for **horror microdrama**. When the search is limited to microdrama, horror barely registers.
+
+**What I re-ran (US only):**
+- Every US Google query containing "reelshort", "dramabox", "short drama", "mini drama", "micro drama" or "vertical drama": **2,283 queries** (only the "short drama" seed was capped, at 1,000 of 1,182).
+- 400 explicit genre × format queries: 50 genres × 8 format words, e.g. "horror short drama" or "werewolf reelshort".
+- vidIQ US YouTube volumes for the genre phrases linked to "short drama" and "mini drama", plus direct checks on "horror short drama", "werewolf drama", "mafia drama" and "vampire drama".
+
+Data: [`data/microdrama-genre-us-2026-12.csv`](data/microdrama-genre-us-2026-12.csv)
+
+**US Google, genre + microdrama word (median monthly searches, summed):**
+
+| Genre | Searches/mo | Top query | YoY |
+|---|---|---|---|
+| **Queer / BL / sapphic** | **1,275** | bl short drama (355), gay short drama (320), gay vertical drama (260) | **+878%** (bl short drama) |
+| Werewolf / alpha | 240 | werewolf short drama (140) | flat; alpha +75% |
+| Mafia | 190 | mafia short drama (140) | +189% |
+| Thriller / mystery | 65 | thriller short series (40), may not be microdrama | n/a |
+| Vampire | 60 | vampire short drama (50) | +800% |
+| Billionaire / CEO | 40 | ceo short drama (20) | n/a |
+| **Horror** | **~20** | horror short drama (10), horror short series (10) | sparse |
+| Ghost, zombie, haunted, supernatural, paranormal, monster, demon, witch, dragon, fantasy, romantasy, fae, faith, western, Spanish, Black | **no data** | below DataForSEO's floor | |
+
+**US YouTube, microdrama genre phrases (monthly US searches):** dark romance 52.6K · revenge story 50.8K · revenge drama 42.4K · toxic relationship 41.0K · romance drama 40.4K · CEO drama 36.4K · billionaire drama 31.5K · millionaire story 29.2K · mafia drama 20.1K · forbidden love 18.5K · crime drama 14.5K · fantasy drama 10.7K · CEO romance 8.3K · werewolf romance 6.5K · vampire drama 3.4K. **"horror short drama": under 750/mo worldwide.** The 530K "short horror" and 520K "horror stories" figures are for horror short films and narration, a different format.
+
+**What US viewers actually search for in microdrama is show titles.** Of about 74.7K monthly title-style searches, the ones whose genre is readable are mostly romance:
+- taboo/forbidden ("Road of Lust", "Kissing the Wrong Brother")
+- paranormal romance ("Deny Me, Dragon King", "Seductive Demon", "The Alpha's Broken Mate")
+- maid-to-wife / arranged marriage
+- revenge/regret
+- hockey romance ("Revenge Puck")
+
+About 61% of title volume couldn't be classified from the title words alone, so treat these shares as rough. Horror-sounding titles are rare. The largest, "Weeping Bones" (1.6K), couldn't be verified as horror.
+
+**Conclusion:**
+1. **Romance is the engine of US microdrama.** Paranormal romance (werewolf, vampire, dragon king, demon) is the in-format version of romantasy, so **romantasy stays Pilot #1**, framed as paranormal/fantasy *romance*, not fantasy.
+2. **Pilot #2 shifts from a "psychological thriller" to a revenge / toxic-marriage thriller.** "Revenge drama", "revenge story" and "toxic relationship" are among the largest microdrama phrases on US YouTube (40–50K each). Explicit "thriller short drama" search is tiny. Keep the Lifetime-style look, but make the story a romance-revenge arc.
+3. **Horror drops from "strong alternate" to "unproven"** as a microdrama genre. Its huge audience lives in horror short films and narration (free, ad-supported). Use supernatural elements inside romance (curses, demons, vampires) instead of straight horror. A stand-alone horror series is a separate YouTube play, not a microdrama app play.
+4. **New: queer/BL** is the largest and fastest-growing explicit microdrama genre search (+129% to +878% YoY), with little competition. It earns a low-cost test slot.
+
 ## US-only view (added 2026-12-03)
 
 All Google numbers in this doc were already **US-only** (DataForSEO, United States, English). Two parts were not: the social outliers below came from a mixed global pool, and the vidIQ "rising" list was global. Both have been redone for the US:
@@ -142,7 +183,7 @@ All Google numbers in this doc were already **US-only** (DataForSEO, United Stat
 | drama series | 172,144 | romantasy | 20,391 |
 | billionaire drama | 31,459 | psychological thrillers | 13,133 |
 
-→ **On US YouTube, horror is the biggest genre by far** (~2M monthly searches across the core terms). Romantasy is big on US Google (1.08M) but small on YouTube, so it's a TikTok/BookTok/Reels genre. **Plan by platform: romantasy → TikTok + Reels; horror → YouTube Shorts + long-form; thriller → both.**
+→ These are **general** genre searches. Horror's ~2M are for horror short films and narration, not microdrama (see the microdrama-only check above). Romantasy's demand sits mainly on Google and BookTok, not YouTube. **Platform plan: paranormal romance → TikTok + Reels + YouTube Shorts; revenge/toxic-marriage thriller → YouTube + Facebook/Reels (strong revenge-drama search on YouTube).**
 
 **US-made outliers only (US creators, US casts):**
 
@@ -167,17 +208,18 @@ All Google numbers in this doc were already **US-only** (DataForSEO, United Stat
 
 Visual board with charts and US frames: [`us-visual-board/index.html`](us-visual-board/index.html).
 
-## Recommendation (updated)
+## Recommendation (revised after the microdrama-only check)
 
 | Priority | Niche | Why |
 |---|---|---|
-| **Pilot #1** | **Romantasy**: fated mate, dragon, fae court, "sacrifice bride → queen" | Biggest low-competition demand (1.08M/mo, median KD 11.5). Social outliers prove AI fantasy dramas break out. AI gives us a cost edge on worlds live action can't afford. Must stand out on quality, since supply is rising. |
-| **Pilot #2** | **Psychological / domestic thriller, "Lifetime-style" for women 25–54** ("my perfect husband", dating-app killer, the new neighbor) | Lowest competition (median KD 8). Almost no original serialized supply. Lifetime clips go mega-viral. It's the same core audience as the apps, and "The Hunting Wives" is rising. Dark, moody visuals also hide AI flaws. |
-| **Strong alternate** | **Horror / supernatural serial** (haunted house, "don't let them know you're scared", survival) | Fastest-growing cluster (+68%, 971K/mo). Almost none on the apps. AI-forgiving. Could merge with #2 as a "supernatural thriller". Unknown: whether horror fans pay per episode. |
-| Format test | **Interactive "what if" / choose-your-path** episodes | Clear outlier on YouTube and Instagram. Works with any genre and helps us stand out from the apps. |
-| Later | Spanish dubs of the winners; queer romance; male power fantasy | Smaller or crowding, but cheap to add once the pipeline exists. |
+| **Pilot #1** | **Paranormal / fantasy romance (romantasy)**: fated mate, dragon king, vampire, demon, "sacrifice bride → queen" | It's in-format: werewolf, alpha, vampire and dragon-king titles are already searched by name, and vampire short drama is +800% YoY. There's a big book fan base (1.08M/mo, KD 11.5), and AI gives us a cost edge on worlds. We must stand out on quality. |
+| **Pilot #2** | **Revenge / toxic-marriage thriller, Lifetime-style for women 25–54** ("my perfect husband", the other woman, the new neighbor) | Revenge and toxic-relationship phrases are among the top US microdrama searches on YouTube (40–50K/mo each). It's the apps' core audience. A thriller look plus a romance-revenge arc sets us apart from the flat melodrama. |
+| **Test** | **Queer / BL romance** | Largest and fastest-growing explicit microdrama genre on US Google ("bl short drama" +878% YoY, "gay vertical drama" +256%); little competition. |
+| Format test | **Interactive "what if" / choose-your-path** episodes | Clear outlier on YouTube and Instagram; works with any genre. |
+| Not a microdrama lead | **Horror** | Huge fan base, but microdrama searches are almost zero ("horror short drama" ~10/mo on Google, <750/mo worldwide on YouTube). Use supernatural elements inside romance; treat straight horror as a separate YouTube short-film play. |
+| Later | Mafia romance (+189% YoY), Spanish dubs, hockey romance, male power fantasy | Cheap to add once the pipeline exists. |
 
-**Avoid leading with:** billionaire/CEO, werewolf-alpha, cheating/revenge melodrama. Demand is huge, but so is supply from every app.
+**Avoid leading with:** generic billionaire/CEO and cheating melodrama. Demand is big, but so is supply from every app; ~30% of app titles are billionaire.
 
 ## Caveats
 

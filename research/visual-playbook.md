@@ -63,7 +63,7 @@ What we saw in the frames:
 - **Sound:** a leitmotif per mate or dragon; dragon "breath" as the stinger before each cliffhanger.
 - **Key art:** one symbol (a cracked crown, a dragon eye reflected in a blade), a series title designed like a book cover, made to look at home on BookTok.
 
-### Thriller pilot: "too-perfect suburbia" (Lifetime-style psychological thriller)
+### Pilot #2: "too-perfect suburbia" (Lifetime-style revenge / toxic-marriage thriller)
 - **Palette:** over-bright, pastel suburbia (lawn green, cream kitchens) that slowly drains to sodium-orange night and cold blue phone light as trust breaks.
 - **Signature images:** the phone screen as storyteller (dating app, texts, Ring-camera POV), which is native to vertical; framing through doorways and blinds so viewers feel they're spying; the husband's face half in shadow.
 - **Lighting:** practicals only after the turn (fridge light, laptop glow, headlights through curtains). Darkness hides AI artifacts.
