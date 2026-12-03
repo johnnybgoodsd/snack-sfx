@@ -112,13 +112,22 @@ Every shot starts as an **approved still keyframe**, the first frame and sometim
    - Lock the voice IDs.
    - Direct the delivery line by line (emotion tags, pace, breath).
    - Cassian's voice gets a subtle low "dragon" layer when he's angry.
-5. **Tool test (week 2, 1–2 days):** run the same 8 test shots through each candidate tool and choose by results.
+5. **Tool stack and test (week 2, 1–2 days):** run the same 8 test shots through the stack below and confirm it holds up.
    - The test shots: 2 talking close-ups, 2 reactions, 1 wide, 1 dragon, 1 magic effect, 1 walk-and-talk.
-   - **Image-to-video:** Kling 3/4 (volume, motion control) and Seedance 2.x (cost per episode).
-   - **Hero close-ups with native lip-synced dialogue:** Veo 3.1.
-   - **Lip sync on silent clips:** dedicated lip-sync tools, and Kling's built-in lip sync.
-   - **Voice:** an AI voice-design tool with commercial rights.
-   - *Rankings online are vendor claims; there's no independent head-to-head test yet. Don't build on Sora; its API was reportedly shut down in September 2026.*
+
+   | Job | Primary tool | Backup | Why |
+   |---|---|---|---|
+   | **Character design, reference sheets, keyframes** (consistent look in stills) | **Nano Banana Pro** (Google) | Higgsfield Soul Cast (made for invented characters; Soul ID is for real people only) | Builds turnarounds and close-ups from one locked portrait and keeps faces, wardrobe and light consistent across many images; strongest for character sheets |
+   | **Video with a consistent character** | **Kling 3.0 Omni** with Elements; move to **Kling 4.0** if it passes the test | **Seedance 2.0** (up to 9 image, 3 video and 3 audio references; strong multi-shot consistency within one generation) | Most often rated best for keeping a character the same across separate generations. Kling 4.0 allows up to 7 subjects, 15 reference assets and 10 keyframes per shot |
+   | **Hero close-ups** (best realism and lip sync) | **Veo 3.1** (Ingredients to Video) | Kling 4.0 | Best native audio and lighting, but **no voice lock and weaker cross-shot identity**. Use it only for a few peak close-ups and replace its voice with the locked one |
+   | **Consistent voice** | **ElevenLabs Voice Design** → one saved voice per character (commercial license on paid plans) | Kling's built-in voices | One master voice per character for the whole season |
+   | **Voice inside the video** | **Kling subject voice binding**: give each character's Element the same ElevenLabs sample (5–30 sec, clean audio) | Mute native audio and re-lip-sync the ElevenLabs line | Kling is the only one of the three with documented voice binding. For Veo and Seedance shots, replace the audio with the ElevenLabs line, then lip-sync |
+   | **Lip sync on replaced audio** | Kling lip sync | A dedicated lip-sync tool (pick in the test) | Only needed on the ~40% of lines spoken on camera |
+   | **Music** | Composer or a licensed library | An AI music tool whose license allows commercial use | One motif per lead |
+
+   - **Rule:** ElevenLabs is the single source of every character's voice. Any shot whose generated voice doesn't match gets re-dubbed with the locked voice.
+   - **One login, optional:** Higgsfield bundles Kling, Seedance, Veo and Nano Banana in one subscription. That's convenient for the test, but compare credit prices with buying direct before scaling.
+   - *The rankings come mostly from vendor and affiliate reviews, with no independent head-to-head test, which is why the test decides. Don't build on Sora; its API was reportedly shut down in September 2026.*
 6. **Generate (weeks 3–4):**
    - Batch by character and location: every shot of Wren in the cave in one session.
    - Keep the light and palette fixed within a scene.
@@ -208,5 +217,6 @@ Post all 10 episodes on a new account on each platform. Pin a "Start here: Ep 1"
 ## Sources
 
 - Tool landscape: [AI motion transfer in 2026: Kling 2.6 to Wan Animate (DEV)](https://dev.to/coco_plj/ai-motion-transfer-in-2026-from-kling-26-to-wan-animate-a-technical-deep-dive-4gc8), [Kling Motion Control technical report (arXiv 2603.03160)](https://arxiv.org/html/2603.03160), [MindStudio on Kling Motion Control](https://www.mindstudio.ai/blog/what-is-kling-2-6-pro-motion-control-video)
+- Tool choice (Dec 2026): [3D AI Studio: Veo 3.1 vs Kling 3.0 vs Seedance 2.0](https://www.3daistudio.com/blog/best-ai-video-generator-2026), [Kavel: consistent characters](https://www.kavel.ai/blog/best-ai-video-generators-consistent-characters-2026), [Brand Hopper: 8-model consistency test](https://thebrandhopper.com/learning-resources/best-ai-video-models-for-character-consistency/), [Kling 3.0 Omni vs Seedance 2.0](https://sora2u.com/en/blog/kling-3-omni-vs-seedance-2), [Flick: Kling 3.0 character consistency](https://flick.art/blog/kling-character-consistency), [InVideo: Kling 3 vs Veo 3.1](https://invideo.io/blog/kling-3-vs-veo-3-1/), [Kling 4.0 guide (Kling)](https://kling.ai/blog/kling-4-ai-video-model), [The Decoder: Kling 4.0](https://the-decoder.com/kling-ai-drops-version-4-0-with-stereo-audio-multilingual-lip-sync-and-a-lighter-flash-variant/), [Higgsfield: Soul ID](https://higgsfield.ai/blog/sould-id-best-character-consistency), [InVideo: Nano Banana Pro character sheets](https://invideo.io/faq/how-do-you-create-a-character-reference-sheet-using-nano/), [Runware: Nano Banana character consistency](https://runware.ai/docs/models/google-nano-banana-2/guides/character-consistency), [ElevenLabs media & entertainment](https://elevenlabs.io/media-and-entertainment), [InVideo: ElevenLabs vs built-in voices](https://invideo.io/faq/elevenlabs-vs-built-in-ai-video-voices-which-is-better/)
 - Workflow and consistency practice: [InVideo: character and location lock](https://invideo.io/blog/microdrama-character-location-lock/), [InVideo: script to episode](https://invideo.io/blog/ai-micro-drama-script-to-episode/), [DEV: multi-episode AI drama workflow](https://dev.to/cartney/multi-episode-ai-drama-production-the-workflow-that-changes-everything-48h4), [Morphic walkthrough](https://morphic.com/zh/resources/how-to/make-an-ai-microdrama), [Kapwing: high-quality micro-drama](https://www.kapwing.com/resources/how-to-create-a-high-quality-micro-drama/), [Short-Drama-Bench (arXiv 2605.22144)](https://arxiv.org/pdf/2605.22144). These are mostly vendor guides; treat speed and cost claims as unverified.
 - Cost figures: see section 4 of [`ai-short-drama-opportunity.md`](ai-short-drama-opportunity.md).
