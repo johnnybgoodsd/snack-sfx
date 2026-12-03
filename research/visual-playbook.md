@@ -2,6 +2,8 @@
 
 *2026-12-03. Based on cover frames from 10 breakout short-drama posts (ReelShort/DramaBox clips on YouTube Shorts, DramaBox US key art, AI fantasy and AI drama Reels), plus trade reporting. Most competitor and critique sites are blocked from this environment, so the analysis leans on the frames themselves and on search summaries.*
 
+> **US-only update:** the frames behind section 1 were mostly Chinese-produced. The US-only version, covering what US viewers are actually served and what US creators make, is in [`us-visual-board/index.html`](us-visual-board/index.html) and summarized in section 1b. The how-to-beat table and look bibles still apply.
+
 ## 1. The three looks we're competing against
 
 ### A. "Chinese studio" live action (the bulk of DramaBox, ReelShort, FlickReels, NetShort)
@@ -28,6 +30,14 @@ What we saw in the frames:
 
 **The gap:** none of the three looks *designed*. A is cheap TV, B is a paperback cover, and C is a generic AI aesthetic. Nobody is making **cinematic, art-directed vertical drama with a distinct look per series**. That is the "higher fidelity" Amy Wu Martin is pointing at.
 
+## 1b. US-only: the five looks US viewers see
+
+1. **Chinese imports on US-registered YouTube channels** (HotDrama 11.5M views, Linnea, Cloudrealm). These are most of the supply: flat, bright light, beauty filters, Asian casts, dubbed or subtitled. *Not built for Americans; our casting and settings beat them outright.*
+2. **DramaBox AI romantasy with Western faces** ("King Regrets, She Rules" 40×, "Hidden Dragon Queen" 8.7×). This is our direct romantasy competitor: a glossy "Witcher fan-art" look with glowing eyes and ornate crowns, centered close-ups and the same AI sheen on every face. *Beat it with real performances, depth and firelight.*
+3. **US Black indie AI series** ("Close to Her" **4,721×**, "The Beautiful Lie" 885×, "Never Cheat On Your Wife" 8.4M). The strongest US cover format: **series-poster key art** in the style of Tyler Perry and BET, with a stacked ensemble, a gold serif title, an "Episode N" badge and a tagline. *Copy the poster structure for our covers.*
+4. **US live action** (DramaBox US romance-paperback key art 66×, SaltyTV 348×, @reelzelina 521×). Lifetime and sitcom lighting, flat and suburban. The one cinematic, low-key indie title (*Mrs. Blaire*) still breaks out at 8×.
+5. **US indie romantasy and horror** (Nox 104×, "He's a Dragon" 99×, found-footage horror 33× on a 593-subscriber channel). Small channels break out with simple AI stills and title cards, so **demand is ahead of polished supply**.
+
 ## 2. How we beat them, area by area
 
 | Area | Them | Us |
@@ -41,7 +51,7 @@ What we saw in the frames:
 | **Sound** | Stock music library, flat dialogue | **Designed sound:** custom stingers, room tone, foley, and a recurring musical motif per character. The cheapest way to add a lot of perceived fidelity, and something the AI tier skips almost entirely. |
 | **Editing / pacing** | Fast but choppy: 2–3 shots per scene, cliffhanger every episode | **Keep their pace, add craft.** Hook in the first 3 seconds and a cliffhanger every 60–90 seconds are non-negotiable, because the format's rhythm is why it works. Use match cuts and sound bridges rather than slow "prestige" pacing. Netflix polish, microdrama tempo. |
 | **Subtitles / text** | Default white captions, generic fonts | **Branded captions:** styled per series, with timed emphasis words, placed in the frame's safe areas. On-screen text is part of the design. |
-| **Key art / thumbnails** | Reaction face (A), paperback taboo cover (B), AI gold glow (C) | Keep their proven **hook-title formula**, but with one striking, art-directed image per series: a strong silhouette or symbol, a consistent title design, and a recognizable series "badge". Test variants with vidIQ thumbnail scoring and A/B tests. |
+| **Key art / thumbnails** | Reaction face (A), paperback taboo cover (B), AI gold glow (C) | Use the **US series-poster format** (the 4,721× outlier: ensemble or symbol, serif title, "Episode N" badge, tagline). Keep their proven **hook-title formula**, but with one striking, art-directed image per series: a strong silhouette or symbol, a consistent title design, and a recognizable series "badge". Test variants with vidIQ thumbnail scoring and A/B tests. |
 | **Disclosure** | Hidden or inconsistent AI use | Label AI use openly ("AI-crafted, human-performed"). Turn it into a craft story, not a scandal. |
 
 ## 3. Look bibles for the two pilots

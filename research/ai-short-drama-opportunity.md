@@ -29,6 +29,13 @@ Estimates differ by firm and by what they count.
 
 | Metric | Figure | Source |
 |---|---|---|
+| **US microdrama revenue, 2026** | **~$1.5B (the whole category)** | Media Partners Asia / Omdia |
+| **US monthly active users** | **+93% YoY through Q3 2026** | Sensor Tower via NetInfluencer |
+| **US in-app revenue** | **Q1 −7%, Q2 −33%, Q3 −28% YoY**; ReelShort Q3 −48% | Sensor Tower via CNBC |
+| **US downloads** | +35% YoY; 82% came from paid ads | Sensor Tower |
+| **PineDrama (TikTok, free)** | 13.2M US downloads Jan–Sep, #1 in the US | Sensor Tower |
+| **US engagement** | 71 min/week per user over 13 sessions (+21% YoY) | Sensor Tower |
+| *Global / non-US context below* | | |
 | Global microdrama revenue, 2026 | ~$20B (+24% YoY); China ~76% | Media Partners Asia (Nov 2026) |
 | Dedicated apps outside China, 2026 | ~$4.87B (+~33%) | Media Partners Asia |
 | Global in-app spend, 2026 | ~$7.8B (Deloitte) / ~$14B (Omdia) | various |
@@ -36,7 +43,7 @@ Estimates differ by firm and by what they count.
 | ReelShort 2025 consumer spend | ~$1.2B | Appfigures via Business Insider |
 | DramaBox / ReelShort Q1 2026 in-app revenue | ~$140M each | Sensor Tower |
 
-**Check on the "$1B+ US each" claim:** Sensor Tower's Q1 in-app figures (~$140M per quarter, worldwide) annualize to well under $1B. The gap is probably web-checkout revenue, which app trackers don't see, plus growth since Q1. The direction is right; treat the exact number as loose.
+**Check on the "$1B+ US each" claim: it doesn't hold up for the US.** The whole US category is about **$1.5B in 2026**, so DramaBox and ReelShort cannot each make well over $1B in the US. Her figure most likely mixes global revenue, or gross bookings including web checkout, with US revenue. The US trend is also the reverse of "booming revenue": **US users are almost doubling while US in-app spend has fallen for three quarters in a row**, as free PineDrama and web checkout pull money out of the paywall apps. For a new US entrant this argues for **free distribution first** (YouTube, TikTok, Reels), with monetization through a web paywall, licensing or ads, rather than building a coin-paywall app.
 
 **US search demand (Google, US, Oct 2026):**
 

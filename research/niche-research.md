@@ -124,6 +124,49 @@ Outlier score = the post's views ÷ the creator's median views.
 - "**the hunting wives**" / "hunting wives": +585–645%, US the top market. A steamy suburban psychological thriller is rising.
 - The rest of the list is dominated by Pakistani TV dramas, which aren't relevant to our US target. Worth noting as a separate South Asian diaspora market.
 
+## US-only view (added 2026-12-03)
+
+All Google numbers in this doc were already **US-only** (DataForSEO, United States, English). Two parts were not: the social outliers below came from a mixed global pool, and the vidIQ "rising" list was global. Both have been redone for the US:
+
+**US YouTube search volume (vidIQ, US only, per month):**
+
+| Query | US searches/mo | Query | US searches/mo |
+|---|---|---|---|
+| short horror | 530,855 | ai micro drama | 128,129 |
+| horror stories | 520,015 | family drama | 107,212 |
+| horror short film | 389,569 | ai short drama | 92,413 |
+| scary stories | 362,496 | thriller movies | 62,740 |
+| short drama | 315,602 | revenge story | 50,780 |
+| creepypasta | 288,025 | acotar | 49,927 |
+| horror shorts | 177,194 | fourth wing | 30,861 |
+| drama series | 172,144 | romantasy | 20,391 |
+| billionaire drama | 31,459 | psychological thrillers | 13,133 |
+
+→ **On US YouTube, horror is the biggest genre by far** (~2M monthly searches across the core terms). Romantasy is big on US Google (1.08M) but small on YouTube, so it's a TikTok/BookTok/Reels genre. **Plan by platform: romantasy → TikTok + Reels; horror → YouTube Shorts + long-form; thriller → both.**
+
+**US-made outliers only (US creators, US casts):**
+
+| Title / channel | Genre | Views | Breakout |
+|---|---|---|---|
+| "Close to Her" Ep 5 (Black indie AI series, IG) | Relationship drama | 177K | **4,721×** |
+| "The Beautiful Lie" Ep 4 | Relationship drama | 118K | 885× |
+| @reelzelina maid skit | Live-action skit | 864K | 521× |
+| SaltyTV (live action) | Soap / Lifetime look | 2.1M | 348× |
+| "Never Cheat On Your Wife" (AI photoreal) | Domestic drama | 8.4M | 278× |
+| "Familiar Feelings" (Nox, dark-fantasy author) | **Romantasy** | 59K | 104× |
+| "He's a Dragon" (Novdrama) | **Romantasy** | 12K | 99× |
+| DramaBox US original key art | Taboo romance | 4.5M | 66× |
+| "Hoe-lloween" | Black ensemble comedy-drama | 1.1M | 54× |
+| Found-footage horror (Pockett, 593 subs) | **Horror** | 112K | 33× |
+| DramaBox AI "King Regrets, She Rules" (US-targeted) | Romantasy | 96K | 40× |
+| "Mrs. Blaire" (sapphic, prestige look) | Romance | 68K | 8× |
+
+**Caveat:** many YouTube channels registered in the US are clip channels for Chinese apps (HotDrama, Linnea Theatre, Cloudrealm). We excluded them as US-made, though they do show what US viewers are served. Several romantasy and thriller outliers in the global list below (e.g. *The Banished Bride…*, the "missing boyfriend" skit) could not be confirmed as US-made; treat them as format signals, not US proof.
+
+**US rising searches:** from the global rising list, the US-led entries are "**the hunting wives**" (US is the #1 market) and "**what if your crush could feel everything**" (US = 26% of searches). The Pakistani-drama entries are not US and should be ignored.
+
+Visual board with charts and US frames: [`us-visual-board/index.html`](us-visual-board/index.html).
+
 ## Recommendation (updated)
 
 | Priority | Niche | Why |

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Short Drama: Data &amp; Visual Board (Dec 2026)</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f5f5f4;--text-primary:#191919;--text-secondary:#666666;--grid:#e6e6e6;--series-1:#257de0;--accent:#ec4647}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#232323;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#333;--series-1:#338ced;--accent:#eb6263}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#232323;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#333;--series-1:#338ced;--accent:#eb6263}
+*{box-sizing:border-box}
+body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:32px 24px 64px;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:40px 0 4px}
+h3{font-size:16px;margin:24px 0 8px}
+.sub{color:var(--text-secondary);margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:16px}
+.tile{background:var(--surface-2);border-radius:10px;padding:14px 16px}
+.tile .n{font-size:26px;font-weight:650;letter-spacing:-.01em}
+.tile .l{color:var(--text-secondary);font-size:13px}
+.chart{margin-top:12px}
+.row{display:grid;grid-template-columns:240px 1fr;align-items:center;gap:12px;height:34px;position:relative}
+.row .lab{text-align:right;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:100%;display:flex;align-items:center;border-left:1px solid var(--grid)}
+.bar{height:20px;background:var(--series-1);border-radius:0 4px 4px 0;min-width:2px}
+.val{margin-left:8px;font-size:13px;color:var(--text-primary);font-variant-numeric:tabular-nums;white-space:nowrap}
+.val small{color:var(--text-secondary)}
+.row:hover .bar,.row:focus-within .bar{filter:brightness(1.12)}
+.tip{position:absolute;left:260px;top:-30px;background:var(--text-primary);color:var(--surface-1);font-size:12px;padding:4px 8px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .12s;z-index:2;white-space:nowrap}
+.row:hover .tip,.row:focus .tip{opacity:1}
+.row:focus{outline:2px solid var(--series-1);outline-offset:2px;border-radius:4px}
+details{margin-top:8px;color:var(--text-secondary);font-size:13px}
+table{border-collapse:collapse;margin-top:6px;font-size:13px;color:var(--text-primary)}
+td,th{padding:3px 10px;border-bottom:1px solid var(--grid);text-align:left}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.note{color:var(--text-secondary);font-size:13px;margin-top:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin-top:10px}
+figure{margin:0;background:var(--surface-2);border-radius:10px;overflow:hidden}
+figure img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+figure.wide img{aspect-ratio:16/9;object-fit:contain}
+figcaption{padding:8px 10px;font-size:12.5px;line-height:1.35}
+figcaption b{display:block;font-size:13px}
+figcaption .m{color:var(--text-secondary)}
+.verdict{background:var(--surface-2);border-left:4px solid var(--series-1);padding:10px 14px;border-radius:6px;margin-top:10px}
+@media (max-width:640px){.row{grid-template-columns:130px 1fr}.tip{left:140px}}
+</style>
+</head>
+<body class="viz-root">
+<div class="wrap">
+<h1>US Short Drama: Data &amp; Visual Board</h1>
+<p class="sub">United States only · pulled 2026-12-03 · Google: DataForSEO (US, English) · YouTube: vidIQ US search volume and US-based channels · Social: US-audience TikTok/Instagram outliers</p>
+
+<h2>US market at a glance (2026)</h2>
+<div class="tiles">
+  <div class="tile"><div class="n">$1.5B</div><div class="l">US microdrama revenue, 2026 (Media Partners Asia / Omdia), for the whole category</div></div>
+  <div class="tile"><div class="n">+93%</div><div class="l">US monthly active users, YoY through Q3 (Sensor Tower)</div></div>
+  <div class="tile"><div class="n">−28%</div><div class="l">US in-app revenue, Q3 YoY (Q1 −7%, Q2 −33%)</div></div>
+  <div class="tile"><div class="n">13.2M</div><div class="l">PineDrama US downloads Jan–Sep, the #1 US app by downloads (free)</div></div>
+  <div class="tile"><div class="n">71 min</div><div class="l">Avg time per US user per week, +21% YoY</div></div>
+  <div class="tile"><div class="n">82%</div><div class="l">of 2026 US downloads came from paid ads</div></div>
+</div>
+<p class="note">Read: US audiences are growing fast, but in-app spending is shrinking. Free TikTok PineDrama plus a shift to web payments squeeze the paywall apps. ReelShort's Q3 revenue fell 48%. This supports a free-first plan, then a web paywall or licensing.</p>
+
+<h2>US Google demand by niche</h2>
+<p class="sub">Sum of median monthly US searches across each niche's core keywords. Hover a bar for difficulty (KD) and momentum.</p>
+<div class="chart" id="g"></div>
+<details><summary>Table view</summary><table id="gt"></table></details>
+
+<h2>US YouTube search demand</h2>
+<p class="sub">Monthly US searches on YouTube (vidIQ country volume). YouTube is where horror lives; romantasy is a TikTok/BookTok genre.</p>
+<div class="chart" id="y"></div>
+<details><summary>Table view</summary><table id="yt"></table></details>
+<p class="note">Supply warning: US YouTube searches for AI drama tools are large ("higgsfield short drama" 41.8K, "ai video generator" 696K), so many US creators are learning to make AI dramas right now.</p>
+
+<h2>What US viewers actually see: 5 visual types</h2>
+
+<h3>1 · Chinese imports on "US" YouTube channels (the bulk of US Shorts supply)</h3>
+<div class="gallery">
+  <figure><img src="img/import-hotdrama-11m.jpg" alt="Chinese-produced drama close-up, bright flat light"><figcaption><b>HotDrama (FlickReels clip)</b><span class="m">11.5M views · 4.3× · US-registered channel</span></figcaption></figure>
+  <figure><img src="img/import-linnea.jpg" alt="Chinese drama, pastel wardrobe"><figcaption><b>Linnea Theatre</b><span class="m">723K · 14×</span></figcaption></figure>
+  <figure><img src="img/import-cloudrealm.jpg" alt="Chinese drama, period suit"><figcaption><b>Cloudrealm Studio</b><span class="m">186K · 41×</span></figcaption></figure>
+</div>
+<div class="verdict">Flat, bright light · beauty-filter skin · pastel costumes · reaction-face covers · burned-in white subtitles. Dubbed or subtitled, Asian casts, CEO/divorce/betrayal tropes. <b>Not built for American viewers.</b></div>
+
+<h3>2 · DramaBox AI romantasy with Western faces (our direct romantasy competitor)</h3>
+<div class="gallery">
+  <figure><img src="img/dramabox-ai-dragon-lord.jpg" alt="AI red-haired queen with horned crown"><figcaption><b>"My Dragon Lord Wants Me and My Baby Back"</b><span class="m">60K · 11× · DramaBox</span></figcaption></figure>
+  <figure class="wide"><img src="img/dramabox-ai-hidden-dragon-queen.jpg" alt="AI elf lord with circlet"><figcaption><b>"Hidden Dragon Queen Marries a Ruthless Duke"</b><span class="m">197K · 8.7× · DramaBox</span></figcaption></figure>
+  <figure class="wide"><img src="img/dramabox-ai-king-regrets.jpg" alt="AI dark king holding woman"><figcaption><b>"King Regrets, She Rules"</b><span class="m">96K · 40× · DramaBox</span></figcaption></figure>
+</div>
+<div class="verdict">A glossy "Witcher fan-art" look: airbrushed skin, glowing eyes, ornate crowns, all centered close-ups. Good-looking stills, but every face has the same AI sheen and the frames have no depth. <b>Beat it with: real performances, depth, firelight, and a distinct world.</b></div>
+
+<h3>3 · US indie AI series: Black ensemble drama (the biggest US outliers)</h3>
+<div class="gallery">
+  <figure><img src="img/indie-close-to-her.jpg" alt="Ensemble poster, Close to Her"><figcaption><b>"Close to Her" Ep 5</b><span class="m">177K · <b>4,721×</b> · Instagram</span></figcaption></figure>
+  <figure><img src="img/indie-beautiful-lie.jpg" alt="Couple poster, The Beautiful Lie"><figcaption><b>"The Beautiful Lie" Ep 4</b><span class="m">118K · 885×</span></figcaption></figure>
+  <figure><img src="img/indie-hoelloween.jpg" alt="Halloween ensemble poster"><figcaption><b>"Hoe-lloween"</b><span class="m">1.1M · 54×</span></figcaption></figure>
+  <figure><img src="img/indie-ai-never-cheat.jpg" alt="AI photoreal suburban kitchen"><figcaption><b>"Never Cheat On Your Wife" (AI)</b><span class="m">8.4M · 278×</span></figcaption></figure>
+</div>
+<div class="verdict">Movie-poster covers in the style of Tyler Perry and BET: a stacked ensemble, a gold serif title, an episode number and a one-line tagline. Photoreal AI kitchens with warm window light. <b>Lesson: the cover is styled like a series poster, not a reaction screenshot.</b> This is the strongest US cover format we found.</div>
+
+<h3>4 · US live action (apps and indie)</h3>
+<div class="gallery">
+  <figure><img src="img/dramabox-us-keyart.jpg" alt="DramaBox romance paperback key art"><figcaption><b>DramaBox US original</b><span class="m">4.5M · 66× · "romance paperback" key art</span></figcaption></figure>
+  <figure><img src="img/saltytv-live-action.jpg" alt="Live-action woman peeking through door"><figcaption><b>SaltyTV</b><span class="m">2.1M · 348× · Lifetime/soap look</span></figcaption></figure>
+  <figure><img src="img/indie-reelzelina-maid.jpg" alt="Sitcom-lit kitchen skit"><figcaption><b>@reelzelina</b><span class="m">864K · 521× · sitcom-bright set</span></figcaption></figure>
+  <figure class="wide"><img src="img/pullofyou-mrs-blaire.jpg" alt="Warm low-key cinematic close-up"><figcaption><b>"Mrs. Blaire" (sapphic romance)</b><span class="m">68K · 8× · <b>the prestige look: low-key, warm, cinematic</b></span></figcaption></figure>
+</div>
+<div class="verdict">App originals look like TV movies (flat, soft, suburban). The one cinematic, low-key indie title still breaks out at 8×, which suggests US viewers reward the prestige look even on a small channel.</div>
+
+<h3>5 · Indie romantasy &amp; horror (our niches, still thin on supply)</h3>
+<div class="gallery">
+  <figure class="wide"><img src="img/nox-familiar-feelings.jpg" alt="Dark fantasy title card, green glowing eyes"><figcaption><b>"Familiar Feelings" (Nox, dark-fantasy author)</b><span class="m">59K · 104×</span></figcaption></figure>
+  <figure><img src="img/novdrama-hes-a-dragon.jpg" alt="AI period prince"><figcaption><b>"He's a Dragon"</b><span class="m">12K · 99×</span></figcaption></figure>
+  <figure><img src="img/pockett-found-footage.jpg" alt="Found footage horror still"><figcaption><b>Found-footage horror (Pockett)</b><span class="m">112K · 33× · 593-sub channel</span></figcaption></figure>
+</div>
+<div class="verdict">Small US channels break out at 30–100× with just AI stills and title cards. Demand is there and polished supply is thin. That's our opening.</div>
+
+<h2>How we win in the US</h2>
+<ol>
+  <li><b>Cast and set for America:</b> American faces, accents, suburbs and cities. Imports, the biggest share of supply, can't do this.</li>
+  <li><b>Cover = series poster</b> (the US indie format above): an ensemble or symbol, a serif title, an episode number and a tagline. Never a bare reaction screenshot.</li>
+  <li><b>Footage = the prestige look</b> (low-key, warm, layered depth, real performances) against DramaBox's glossy AI sheen.</li>
+  <li><b>Platform fit:</b> romantasy → TikTok and Reels (BookTok); horror → YouTube Shorts and long-form (531K/mo "short horror" in the US); thriller → both.</li>
+  <li><b>Free first</b>, then a web paywall or licensing, matching where US spending is heading.</li>
+</ol>
+<p class="note">Sources: Sensor Tower US data via NetInfluencer and CNBC (Nov 2026); Media Partners Asia and Omdia US revenue; DataForSEO Google US; vidIQ US YouTube volume and US-channel outliers; vidIQ TikTok/Instagram US-audience outliers. Breakout = views ÷ that channel's typical views. Images are cover frames of public posts, used for internal competitive analysis.</p>
+</div>
+
+<script>
+const fmt=n=>n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':n>=1e3?Math.round(n/1e3)+'K':n;
+function bars(id,tid,rows,cols){
+  const el=document.getElementById(id),max=Math.max(...rows.map(r=>r.v));
+  rows.forEach(r=>{
+    const d=document.createElement('div');d.className='row';d.tabIndex=0;
+    d.setAttribute('aria-label',`${r.k}: ${r.v.toLocaleString()} searches per month${r.t?'. '+r.t:''}`);
+    d.innerHTML=`<div class="lab">${r.k}</div><div class="track"><div class="bar" style="width:${(r.v/max*78).toFixed(1)}%"></div><span class="val">${fmt(r.v)}${r.s?` <small>${r.s}</small>`:''}</span></div>${r.t?`<div class="tip">${r.t}</div>`:''}`;
+    el.appendChild(d);
+  });
+  const t=document.getElementById(tid);
+  t.innerHTML='<tr>'+cols.map(c=>`<th>${c}</th>`).join('')+'</tr>'+rows.map(r=>`<tr><td>${r.k}</td><td class="num">${r.v.toLocaleString()}</td>${r.x?r.x.map(x=>`<td class="num">${x}</td>`).join(''):''}</tr>`).join('');
+}
+bars('g','gt',[
+ {k:'Romantasy / fantasy romance',v:1079890,s:'KD 11.5 · +35%',t:'Median KD 11.5 · momentum +35% · app supply: medium, rising',x:['11.5','+35%']},
+ {k:'Horror / supernatural',v:970800,s:'KD 17.5 · +68%',t:'Median KD 17.5 · momentum +68% · app supply: very low',x:['17.5','+68%']},
+ {k:'Black-led drama',v:257355,s:'KD 9 · +44%',t:'Median KD 9 · +44% · funded entrants (NBCU "June", Mansa)',x:['9','+44%']},
+ {k:'Psychological thriller',v:239230,s:'KD 8 · +29%',t:'Median KD 8 (lowest) · +29% · very low original supply',x:['8','+29%']},
+ {k:'Mafia / crime',v:183450,s:'KD 4 · −11%',t:'Median KD 4 · −11%',x:['4','−11%']},
+ {k:'Spanish telenovela (EN terms)',v:70800,s:'KD 24 · +5%',x:['24','+5%']},
+ {k:'Faith / Christian',v:59060,s:'KD 4 · −18%',x:['4','−18%']},
+ {k:'Western / cowboy',v:56880,s:'KD 9 · +5%',x:['9','+5%']},
+ {k:'Queer / BL / sapphic',v:24655,s:'KD 6 · −13%',x:['6','−13%']},
+ {k:'Billionaire / CEO / werewolf',v:7000,s:'saturated',t:'~30% / ~20% of app titles already',x:['n/a','+6%']},
+],['Niche','Median US searches/mo','Median KD','Momentum']);
+bars('y','yt',[
+ {k:'short horror',v:530855},{k:'horror stories',v:520015},{k:'horror short film',v:389569},
+ {k:'scary stories',v:362496},{k:'short drama',v:315602},{k:'creepypasta',v:288025},
+ {k:'horror shorts',v:177194},{k:'drama series',v:172144},{k:'ai micro drama',v:128129},
+ {k:'family drama',v:107212},{k:'ai short drama',v:92413},{k:'thriller movies',v:62740},
+ {k:'revenge story',v:50780},{k:'acotar',v:49927},{k:'billionaire drama',v:31459},
+ {k:'fourth wing',v:30861},{k:'romantasy',v:20391},{k:'american drama',v:21004},{k:'psychological thrillers',v:13133},
+],['YouTube query','US searches/mo']);
+</script>
+</body>
+</html>
