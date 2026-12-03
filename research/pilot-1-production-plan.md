@@ -1,15 +1,22 @@
-# Pilot #1 Production Plan: Paranormal Romance
+# Pilot #1 Production Plan: Paranormal Romance (100% AI-generated)
 
-*2026-12-03. Builds on [`niche-research.md`](niche-research.md) (why this genre), [`visual-playbook.md`](visual-playbook.md) (look and quality bar) and [`ai-short-drama-opportunity.md`](ai-short-drama-opportunity.md) (costs). All story material below is original. Do not borrow names, worlds or character designs from existing books, shows or games.*
+*2026-12-03. Builds on [`niche-research.md`](niche-research.md) (why this genre), [`visual-playbook.md`](visual-playbook.md) (look and quality bar) and [`ai-short-drama-opportunity.md`](ai-short-drama-opportunity.md) (costs). Every frame, face and voice is AI-generated: no actors, no shoot. All story material is original. Do not borrow names, worlds or character designs from existing books, shows or games.*
 
 ## 1. The bet in one line
 
-A US-set paranormal romance with real actors' faces and voices, inside AI-built magic. It's made with the microdrama's hook-and-cliffhanger rhythm and released free on TikTok, Reels and YouTube Shorts. We test 10 episodes before committing to the full season.
+A fully AI-generated, US-set paranormal romance, art-directed like a prestige series and cut to the microdrama's hook-and-cliffhanger rhythm, released free on TikTok, Reels and YouTube Shorts. We test 10 episodes before committing to the full season.
 
-**Why US-set, not a far-off fantasy kingdom:**
-- The apps' paranormal hits are mostly contemporary, with werewolf packs and dragon kings living among people.
-- American places and faces are the one thing Chinese imports can't copy.
-- Real-world locations are cheap to shoot; AI only has to add the magic.
+**How we beat DramaBox AI when we're also all-AI:** we don't compete on whether it's AI. We compete on craft:
+- **Original character designs.** No generic "AI-pretty" faces.
+- **One locked look per series.** Low-key light, real color design and film grain, instead of glossy fan-art.
+- **Shot design that avoids AI's weak spots.** No talking-head close-ups by default.
+- **Designed sound.**
+- **Strict consistency QC.**
+
+**Why US-set:**
+- The apps' paranormal hits are mostly contemporary.
+- American settings and faces are what the Chinese imports don't do.
+- Real-world settings are easier for AI to render believably than invented kingdoms.
 
 ## 2. Concept
 
@@ -18,25 +25,27 @@ A US-set paranormal romance with real actors' faces and voices, inside AI-built 
 > Every fifty years, the frozen mining town of Hollow Pass, Montana, sends one girl into the mountain to feed the dragon sleeping beneath it. This time the "lottery" is rigged. **Wren Calloway**, a diner waitress the town has always treated as disposable, is chosen by her stepmother and stepsister. Wren walks into the dark expecting to die. Instead she finds **Cassian Vale**, the last of the dragon line, a man, burning out from a curse only his fated mate can break. He doesn't want a bride. She doesn't want a monster. But when Wren walks back into Hollow Pass wearing his mark, everyone who sent her to die is going to learn what a dragon's queen does with a grudge.
 
 **Why this concept:** it combines the tropes that performed best in the data.
-- **Sacrifice bride → queen** and **dragon king**, the in-format paranormal romance hits.
+- **Sacrifice bride → queen** and **dragon king**: the in-format paranormal hits.
 - **Revenge on the people who wronged her**: revenge/cheating is the biggest named romance subgenre by views (22M).
 - **"They'll regret it"**: the payoff that pulls the most comments.
-- **Fated mate / curse**: the werewolf-style romance engine.
-- **Hidden identity**: Wren's real bloodline is the season's midpoint twist.
+- **Fated mate / curse.**
+- **Hidden identity**: Wren's bloodline is the midpoint twist.
 
 **Core cast (keep it to 5; each extra face adds consistency work):**
 
-| Character | Role | Played by |
+| Character | Role | Design notes |
 |---|---|---|
-| Wren Calloway (24) | Heroine; underestimated; becomes the queen | Real actor (face and voice) |
-| Cassian Vale (~30 in human form) | Dragon heir; cold, dying, protective | Real actor; dragon form is AI |
-| Delia Calloway (stepsister) | Rival; rigged the lottery; wants Cassian | Real actor |
-| Mayor Harlan Pike | Keeps the town's secret; the season's villain | Real actor |
-| Sable | Cassian's ancient dragon mother, seen in visions | AI character (voice actor) |
+| Wren Calloway (24) | Heroine; underestimated; becomes the queen | Freckles, chapped hands, a diner uniform under a thrift-store coat; distinctive, not glamorous |
+| Cassian Vale (~30 in human form) | Dragon heir; cold, dying, protective | A scar through one eyebrow; ember-gold irises only when the dragon surfaces |
+| Delia Calloway (stepsister) | Rival; rigged the lottery | Polished, pastel, small-town pageant look |
+| Mayor Harlan Pike | Keeps the town's secret; the villain | Weathered rancher; sheepskin coat; bolo tie |
+| Sable | Ancient dragon mother, seen in visions | Mostly creature and silhouette; voice-led |
 
-**Alternates if we want a second option to test:**
+Faces are designed from scratch: generated, picked, refined and locked. Check each one against reverse image search so none of them resembles a real person or celebrity.
+
+**Alternates:**
 - *Fangs & Vows* (vampire contract marriage; "vampire short drama" searches are up 800% YoY).
-- *Moon-Bound* (a rejected mate becomes the alpha's rival luna; werewolf is the most established paranormal subgenre on the apps).
+- *Moon-Bound* (a rejected mate becomes the alpha's rival luna).
 
 ## 3. Format
 
@@ -47,7 +56,7 @@ A US-set paranormal romance with real actors' faces and voices, inside AI-built 
 | Frame | 9:16 native, 1080×1920, 24 fps |
 | Rhythm | Hook in the first 3 seconds; a turn every 20–30 seconds; a cliffhanger in the last 5 seconds of every episode; a big reversal every 5 episodes |
 | Captions | Branded, burned-in, kept inside the safe zones of all three apps |
-| Disclosure | "AI-crafted, human-performed," shown in the bio and the first card |
+| Disclosure | "Made with AI," shown in the bio and the first card, plus each platform's AI label |
 
 ## 4. Episodes 1–10 beat sheet
 
@@ -59,108 +68,109 @@ A US-set paranormal romance with real actors' faces and voices, inside AI-built 
 | 4 | In town, Delia wears Wren's mother's necklace. | The town celebrates; Delia moves into Wren's room. Cut back: Wren learns the curse rules. | A mark is burning onto Wren's neck: the dragon's claim. |
 | 5 (reversal) | Cassian slams Wren against the cave wall. "Who sent you?" | He thinks she's a spy for the mayor. She proves the lottery was rigged. | Cassian: "Then we go back down. Together." |
 | 6 | Snow-covered Main Street. Every head turns. | Wren walks into the diner, alive and marked. Panic. | Mayor Pike quietly loads a rifle with silver-tipped rounds. |
-| 7 | Delia, sweetly: "Sister, you're home!" | Delia tries to seduce Cassian in his human form; he doesn't bite. | Delia sees Cassian's eyes flash gold and realizes what he is. |
+| 7 | Delia, sweetly: "Sister, you're home!" | Delia tries to seduce Cassian; he doesn't bite. | Delia sees Cassian's eyes flash gold and realizes what he is. |
 | 8 | Wren's dream: an ancient dragon woman says, "You are not who they told you." | First hint of Wren's bloodline (the midpoint twist). | She wakes to find her hands glowing. |
 | 9 | A gunshot echoes off the mountain. | The mayor shoots Cassian, who is weakened and can't change forms. | Wren holds him as frost spreads over his heart. |
 | 10 (test finale) | Wren's tear hits his chest and turns to fire. | She saves him, and the whole town sees her eyes burn gold. | Wren, to the crowd: "You sent me to die. Now kneel." |
 
 Episodes 11–60: outline in the series bible. It covers Delia's alliance with the mayor, the town's hidden history of 30 earlier "brides," Wren's true bloodline around episode 30, and the war for the mountain.
 
-## 5. How we make it: the hybrid pipeline
+## 5. How we make it: the all-AI pipeline
 
-**Rule:** a real human face speaks every line of dialogue. AI handles the world, the magic, the creature and the wide shots. This avoids AI's weakest point (lip sync and dead eyes in close-up) and plays to its strength (worlds we couldn't afford to build).
+### Rule 1: images first, then video
+Every shot starts as an **approved still keyframe**, the first frame and sometimes the last, made from the locked character and location references. It's then animated image-to-video. Generating video directly from text is where faces drift.
 
-| Shot type | Share of runtime | How |
-|---|---|---|
-| Dialogue close-ups and mediums | ~55% | **Filmed**: actors on a small stage or real location, lit to the look bible (practical sources, low key) |
-| Magic on real footage (glowing eyes, frost, the mark, fire) | ~15% | **Filmed plate + AI VFX**: AI video-to-video or compositing |
-| Environment swaps (cave interior, mountain, town at night) | ~10% | **Filmed on a gray or green backdrop**, environment generated |
-| Dragon, visions, establishing wides | ~20% | **Fully generated** from locked reference packs, with no dialogue on screen |
+### Rule 2: stage around AI's weak spots
+- **Lip sync is the biggest giveaway**, so no more than about 40% of dialogue is spoken on camera. The rest is played:
+  - over the shoulder or with the speaker's back to camera
+  - in silhouette or half shadow
+  - as voiceover or inner monologue
+  - as a cut to the listener's reaction (in this format, the reaction is the payoff anyway)
+- **Keep shots short (2–4 seconds).** Motion stays clean and there are fewer frames to drift.
+- **Avoid:** hands handling small objects, crowds touching each other, fast camera moves around faces.
+- **Use low-key, motivated light**: candles, firelight, neon, snow-light. Shadow hides artifacts and looks expensive.
+- **Save talking close-ups for 3–5 emotional peaks per episode**, generated on the best lip-sync model and re-rolled until clean.
 
 ### Step by step
 
-1. **Writers' room (weeks 1–2):** a head writer plus one writer. Deliverables:
-   - a series bible
-   - the 60-episode outline
-   - scripts for episodes 1–10, about one page each
-   - a shot list marking each shot Filmed, Filmed + VFX, or Generated
-2. **Look bible:** use the "ember and frost" palette from the visual playbook:
-   - candle and ember warmth for Cassian's world, steel-blue frost for the town
-   - film grain and halation in the grade, which also hides AI sheen
-   - signature images: Wren small at the bottom of a towering frame early in the season, dominant by episode 10; frost spreading at every betrayal
-3. **Casting and consent (week 3):**
-   - Cast 4 actors with on-camera chemistry.
-   - Every contract includes **written, specific consent to AI use of their likeness and voice for this series**, with pay for it. This follows SAG-AFTRA's AI terms and California's AB 2602 rules on digital replicas.
-4. **Reference packs:** for each character, record:
-   - photos of the actors (front, three-quarter, profile)
-   - wardrobe photos
-   - the dragon design sheet and the cave and town environments
-   Lock them before any video is generated; every generation uses the same pack.
-5. **Tool test (week 3, 1–2 days):** run the same 5 test shots through the candidate tools and pick by result, not reputation. The current options are below; the ratings are vendor claims, with no independent head-to-head test yet.
-   - **Face and dialogue performance transfer:** Runway Act-Two
-   - **Full-body motion transfer:** Kling Motion Control
-   - **Open-source character replacement** that keeps the original lighting: Wan Animate
-   - **Generated shots:** Kling 3/4 and Seedance for volume; Veo 3.1 for hero shots
-   - *Don't build on Sora; its API was reportedly shut down in September 2026.*
-6. **Shoot (week 4, 2 days):** phone or mirrorless camera in 4K vertical, practical lights, a small location (diner, bedroom, cave set built from a dark backdrop), and a gray backdrop for environment swaps. Capture clean room tone and all dialogue on set.
-7. **Generate and composite (weeks 5–6):**
-   - VFX and environment shots on top of the filmed plates.
-   - Generated wides and dragon shots.
-   - Batch every shot of one character in a single session to limit drift.
-8. **Edit, sound, grade (weeks 5–6):**
-   - Cut to the rhythm in section 3.
-   - Custom sound design: dragon breath as the cliffhanger stinger; frost cracks.
-   - A recurring musical motif for Wren and Cassian.
+1. **Writing (week 1):**
+   - Head writer: series bible, 60-episode outline, and scripts for episodes 1–10, about one page each.
+   - AI can draft, but a human owns story and rhythm. Story is the edge.
+   - Each script comes with a shot list tagging every shot by type: wide, reaction, back or shadow dialogue, close-up dialogue, magic VFX, or creature.
+2. **Look bible (week 1):** use the "ember and frost" palette from the visual playbook.
+   - Ember and candle warmth for Cassian's world, steel-blue frost for the town.
+   - A film-grain and halation grade.
+   - Signature images: Wren small at the bottom of a towering frame early in the season, dominant by episode 10; frost spreading at every betrayal.
+   - Write a **style prompt block** that goes into every generation, so the camera, lens, light and grade words never change.
+3. **Character and world design (week 1–2):**
+   - Generate candidates for each face, choose, and refine.
+   - Build a reference pack per character: front, three-quarter and profile views, 6 expressions, wardrobe for each look, hands, and the dragon at three scales.
+   - Location packs for the cave, diner, Main Street and the Calloway house.
+   - **Lock the packs.** Every generation uses the same packs through each tool's reference or character feature. Any change is made once and carried forward to every later shot.
+4. **Voice casting (week 2):**
+   - Design an original AI voice per character, never a clone of a real person.
+   - Lock the voice IDs.
+   - Direct the delivery line by line (emotion tags, pace, breath).
+   - Cassian's voice gets a subtle low "dragon" layer when he's angry.
+5. **Tool test (week 2, 1–2 days):** run the same 8 test shots through each candidate tool and choose by results.
+   - The test shots: 2 talking close-ups, 2 reactions, 1 wide, 1 dragon, 1 magic effect, 1 walk-and-talk.
+   - **Image-to-video:** Kling 3/4 (volume, motion control) and Seedance 2.x (cost per episode).
+   - **Hero close-ups with native lip-synced dialogue:** Veo 3.1.
+   - **Lip sync on silent clips:** dedicated lip-sync tools, and Kling's built-in lip sync.
+   - **Voice:** an AI voice-design tool with commercial rights.
+   - *Rankings online are vendor claims; there's no independent head-to-head test yet. Don't build on Sora; its API was reportedly shut down in September 2026.*
+6. **Generate (weeks 3–4):**
+   - Batch by character and location: every shot of Wren in the cave in one session.
+   - Keep the light and palette fixed within a scene.
+   - Budget **3–6 tries per usable shot** and up to 10+ for dialogue close-ups.
+7. **Post (weeks 3–4):**
+   - Edit to the rhythm in section 3, then color grade with grain.
+   - Custom sound design: dragon breath as the cliffhanger stinger, frost cracks, room tone.
+   - A recurring musical motif for Wren and Cassian. If it's AI-generated, the tool's license must allow commercial use.
    - Branded captions.
-9. **QC before release:** check every episode for:
+8. **QC before release:** check every episode for:
    - eye focus and blinking
    - hands
-   - identity drift across cuts
+   - lip sync on p/b/m sounds
+   - identity drift across cuts (checked against the reference pack)
    - flicker
    - caption safe zones
    Anything that fails gets regenerated or cut.
 
-## 6. Team
+## 6. Team (2–3 people)
 
 | Role | Who | Notes |
 |---|---|---|
-| Showrunner / head writer | 1 (part-time) | Owns story and episode rhythm |
-| Producer / AI director | 1 | Reference packs, tool test, generation, compositing |
-| Editor / colorist | 1 | Also does captions |
-| Actors | 4 | Two shoot days for episodes 1–10 |
-| Sound designer + composer | Freelance | One motif, a stinger library |
-| Second writer | Freelance | Episodes 11–60 outline and scripts |
+| Showrunner / head writer | 1 (part-time) | Owns story, rhythm and final cut approval |
+| AI director / generator | 1 | Reference packs, style prompts, tool test, generation, compositing |
+| Editor / colorist / sound | 1 | Captions; music and sound design (or a freelance sound designer) |
 
 ## 7. Budget
 
-**Episodes 1–10 (test batch), estimates:**
+**Episodes 1–10 (test batch, ~13 finished minutes), estimates:**
 
 | Line | Low | High |
 |---|---|---|
-| Writing (bible, 60-episode outline, 10 scripts) | $4,000 | $6,000 |
-| Actors, 2 days + AI likeness consent fee | $4,000 | $8,000 |
-| Shoot (location, lights, gear, crew of 2–3) | $2,000 | $4,000 |
-| AI generation: ~2.5 min fully generated + VFX on ~3 min of plates, with retakes | $1,500 | $4,000 |
-| Edit, grade, captions | $3,000 | $5,000 |
-| Sound design and music motif | $2,000 | $3,000 |
-| QC, legal (releases, title clearance) | $1,000 | $2,000 |
+| Writing (bible, 60-episode outline, 10 scripts) | $2,000 | $4,000 |
+| Character, world and voice design; reference packs | $1,000 | $2,000 |
+| Video generation with retakes (~$315–750 per finished minute for consistent characters) | $4,000 | $10,000 |
+| AI voices, lip sync, music licenses | $500 | $1,500 |
+| Edit, grade, sound design, captions | $3,000 | $5,000 |
+| QC and legal (title clearance, tool-terms review) | $500 | $1,000 |
 | Paid boost for the test (spread across 3 apps) | $3,000 | $5,000 |
-| **Total** | **$20,500** | **$37,000** |
+| **Total** | **$14,000** | **$28,500** |
 
-**Episodes 11–60 if we go ahead:** about $45–90K more. Fixed costs are already paid, and episodes are made in batches of 10.
+**Episodes 11–60 if we go ahead:** about $30–65K more. Generation is the main cost, about 62 more finished minutes. Reference packs and the pipeline are already built, and retake rates drop as the team learns.
 
-An all-AI version would cost roughly half as much. But a fully AI-generated "sameness" is exactly what DramaBox AI looks like, and filmed human faces are our main point of difference.
-
-## 8. Timeline
+## 8. Timeline (about 5 weeks to release)
 
 | Week | Work |
 |---|---|
-| 1–2 | Bible, outline, scripts 1–10, look bible, shot list |
-| 3 | Casting and consent, reference packs, tool test |
-| 4 | 2-day shoot |
-| 5–6 | Generate, composite, edit, sound, grade, QC |
-| 7 | Release episodes 1–10 over 10 days (1 per day) on TikTok, Reels and YouTube Shorts |
-| 8–9 | Measure; go/no-go decision |
+| 1 | Bible, outline, scripts 1–10, look bible, shot lists; start character design |
+| 2 | Lock reference packs and voices; tool test |
+| 3–4 | Generate, edit, sound, grade, QC |
+| 5 | Release episodes 1–10 over 10 days (1 per day) on TikTok, Reels and YouTube Shorts |
+| 6–7 | Measure; go/no-go decision |
 
 ## 9. Test plan and go/no-go
 
@@ -172,26 +182,31 @@ Post all 10 episodes on a new account on each platform. Pin a "Start here: Ep 1"
 | Episodes at 10× the account median | ≥ 2 | Shows the hook works beyond paid boosts |
 | Ep 1 → Ep 2 follow-through (views of ep 2 ÷ ep 1) | ≥ 30% | Serial pull; this is what a paywall would earn from |
 | "Part 2?" and "where can I watch" comments | Present on most episodes | Demand for more |
-| Comments saying "AI", "fake" or "slop" | Under half the rate on DramaBox AI clips | Our quality claim |
-| 3-sec hold rate / completion rate | Track against platform analytics; improve hooks between episodes | Diagnoses weak openings |
+| Comments saying "AI", "fake" or "slop" | Under half the rate on DramaBox AI clips | The test of our craft claim |
+| 3-sec hold rate / completion rate | Track and improve hooks between episodes | Diagnoses weak openings |
 
 **If it works**, take one or more of these routes:
 - Make episodes 11–60.
 - Put later episodes behind a web paywall (bypasses app-store fees) or YouTube channel memberships.
 - Pitch the series for licensing to apps, such as My Drama/Holywater or PineDrama.
 
-**If it doesn't:** reuse the pipeline and assets for the Pilot #2 thriller.
+**If it doesn't:** reuse the pipeline for the Pilot #2 thriller.
 
-## 10. Legal checklist
+## 10. Legal checklist (all-AI specific)
 
-- **Original IP only.** No characters, places or creature designs that resemble existing books, shows or games, and no AI faces that look like real celebrities. DramaBox AI titles were caught resembling a famous actor.
-- **Performer AI consent:** written, specific to this series, and paid (SAG-AFTRA AI terms; California AB 2602).
+- **No real likenesses.** Designed faces only, checked with reverse image search. No celebrity look-alikes: DramaBox AI titles were caught resembling a famous actor.
+- **No cloned voices.** Use designed AI voices only, from tools whose terms allow commercial use.
+- **Copyright:** the US Copyright Office's position is that purely AI-generated material isn't copyrightable; human authorship is required. Protect the IP through:
+  - **human-written scripts and the series bible**
+  - human selection, arrangement and editing of the footage
+  - the title and logo as trademarks
+  Keep records of the human creative work.
+- **Tool terms:** confirm commercial-use and ownership terms for every generator, voice and music tool used.
 - **Platform AI labels:** TikTok and YouTube require labels on realistic AI content; use them.
-- **Title and trademark check** before release.
-- **Tool terms:** confirm commercial-use rights for every AI tool used.
+- **Original IP:** no characters, places or creature designs that resemble existing books, shows or games.
 
 ## Sources
 
-- Tool landscape: [AI motion transfer in 2026: Kling 2.6 to Wan Animate (DEV)](https://dev.to/coco_plj/ai-motion-transfer-in-2026-from-kling-26-to-wan-animate-a-technical-deep-dive-4gc8), [Kling Motion Control technical report (arXiv 2603.03160)](https://arxiv.org/html/2603.03160), [MindStudio on Kling Motion Control](https://www.mindstudio.ai/blog/what-is-kling-2-6-pro-motion-control-video), [CapCut/Dreamina comparison](https://dreamina.capcut.com/ai-video/character-animation-motion-reference), [Act-Two vs Wan Animate (Slashdot)](https://slashdot.org/software/comparison/Act-Two-vs-Wan2.2-Animate/)
+- Tool landscape: [AI motion transfer in 2026: Kling 2.6 to Wan Animate (DEV)](https://dev.to/coco_plj/ai-motion-transfer-in-2026-from-kling-26-to-wan-animate-a-technical-deep-dive-4gc8), [Kling Motion Control technical report (arXiv 2603.03160)](https://arxiv.org/html/2603.03160), [MindStudio on Kling Motion Control](https://www.mindstudio.ai/blog/what-is-kling-2-6-pro-motion-control-video)
 - Workflow and consistency practice: [InVideo: character and location lock](https://invideo.io/blog/microdrama-character-location-lock/), [InVideo: script to episode](https://invideo.io/blog/ai-micro-drama-script-to-episode/), [DEV: multi-episode AI drama workflow](https://dev.to/cartney/multi-episode-ai-drama-production-the-workflow-that-changes-everything-48h4), [Morphic walkthrough](https://morphic.com/zh/resources/how-to/make-an-ai-microdrama), [Kapwing: high-quality micro-drama](https://www.kapwing.com/resources/how-to-create-a-high-quality-micro-drama/), [Short-Drama-Bench (arXiv 2605.22144)](https://arxiv.org/pdf/2605.22144). These are mostly vendor guides; treat speed and cost claims as unverified.
 - Cost figures: see section 4 of [`ai-short-drama-opportunity.md`](ai-short-drama-opportunity.md).

@@ -33,7 +33,7 @@ What we saw in the frames:
 ## 1b. US-only: the five looks US viewers see
 
 1. **Chinese imports on US-registered YouTube channels** (HotDrama 11.5M views, Linnea, Cloudrealm). These are most of the supply: flat, bright light, beauty filters, Asian casts, dubbed or subtitled. *Not built for Americans; our casting and settings beat them outright.*
-2. **DramaBox AI romantasy with Western faces** ("King Regrets, She Rules" 40×, "Hidden Dragon Queen" 8.7×). This is our direct romantasy competitor: a glossy "Witcher fan-art" look with glowing eyes and ornate crowns, centered close-ups and the same AI sheen on every face. *Beat it with real performances, depth and firelight.*
+2. **DramaBox AI romantasy with Western faces** ("King Regrets, She Rules" 40×, "Hidden Dragon Queen" 8.7×). This is our direct romantasy competitor: a glossy "Witcher fan-art" look with glowing eyes and ornate crowns, centered close-ups and the same AI sheen on every face. *Beat it with original character designs, depth, firelight and staging that avoids lip-sync close-ups.*
 3. **US Black indie AI series** ("Close to Her" **4,721×**, "The Beautiful Lie" 885×, "Never Cheat On Your Wife" 8.4M). The strongest US cover format: **series-poster key art** in the style of Tyler Perry and BET, with a stacked ensemble, a gold serif title, an "Episode N" badge and a tagline. *Copy the poster structure for our covers.*
 4. **US live action** (DramaBox US romance-paperback key art 66×, SaltyTV 348×, @reelzelina 521×). Lifetime and sitcom lighting, flat and suburban. The one cinematic, low-key indie title (*Mrs. Blaire*) still breaks out at 8×.
 5. **US indie romantasy and horror** (Nox 104×, "He's a Dragon" 99×, found-footage horror 33× on a 593-subscriber channel). Small channels break out with simple AI stills and title cards, so **demand is ahead of polished supply**.
@@ -45,21 +45,21 @@ What we saw in the frames:
 | **Composition** | Horizontal-TV habits squeezed into 9:16: centered medium close-ups, empty sides | **Compose natively for vertical:** stack foreground, mid and background; use height (staircases, doorways, towers, a figure looming over another); frame through objects (latticed windows, car mirrors, banisters). Vertical favors power dynamics, so shoot from above and below. |
 | **Lighting** | Flat high-key, everything visible | **Motivated low-key lighting:** practical sources (candles, lamps, phone screens, streetlights), real shadows, rim light, and silhouette for reveals. Darkness also hides AI flaws. |
 | **Color / grade** | Neutral video, or oversaturated AI gold | **One look bible per series**, with its own color palette and a few signature images. Film grain and halation to remove AI's plastic sheen. |
-| **Faces / performance** | Beauty filter (A), or waxy AI faces with dead eyes (C) | **Hybrid performance:** real actors perform the voice and face (filmed on phone or a small stage), then AI builds the world, wardrobe and VFX around them, or restyles the footage video-to-video. Real micro-expressions and eye focus beat the "uncanny" read. Paid, consented performers also keep us clean on SAG-AFTRA and AB 2602. |
+| **Faces / performance** | Beauty filter (A), or waxy AI faces with dead eyes (C) | **All-AI, but designed and staged:** original character designs (not generic AI-pretty faces) locked in reference packs; image-first generation (approved keyframe, then animate); no more than ~40% of dialogue lip-synced on camera, with the rest played over the shoulder, in shadow, as voiceover or on reactions; talking close-ups only at emotional peaks, re-rolled until clean. |
 | **Character consistency** | Faces drift between shots | A locked character bible: reference sheets, trained identity references, fixed wardrobe continuity, and a check for identity drift before each episode ships. |
 | **Production design** | Rented banquet halls, or generic AI castles | **Specific, original worlds:** a romantasy culture with its own costume language and symbols, or a real-feeling American cul-de-sac with lived-in detail. Specific beats generic. |
 | **Sound** | Stock music library, flat dialogue | **Designed sound:** custom stingers, room tone, foley, and a recurring musical motif per character. The cheapest way to add a lot of perceived fidelity, and something the AI tier skips almost entirely. |
 | **Editing / pacing** | Fast but choppy: 2–3 shots per scene, cliffhanger every episode | **Keep their pace, add craft.** Hook in the first 3 seconds and a cliffhanger every 60–90 seconds are non-negotiable, because the format's rhythm is why it works. Use match cuts and sound bridges rather than slow "prestige" pacing. Netflix polish, microdrama tempo. |
 | **Subtitles / text** | Default white captions, generic fonts | **Branded captions:** styled per series, with timed emphasis words, placed in the frame's safe areas. On-screen text is part of the design. |
 | **Key art / thumbnails** | Reaction face (A), paperback taboo cover (B), AI gold glow (C) | Use the **US series-poster format** (the 4,721× outlier: ensemble or symbol, serif title, "Episode N" badge, tagline). Keep their proven **hook-title formula**, but with one striking, art-directed image per series: a strong silhouette or symbol, a consistent title design, and a recognizable series "badge". Test variants with vidIQ thumbnail scoring and A/B tests. |
-| **Disclosure** | Hidden or inconsistent AI use | Label AI use openly ("AI-crafted, human-performed"). Turn it into a craft story, not a scandal. |
+| **Disclosure** | Hidden or inconsistent AI use | Label AI use openly ("Made with AI") and follow platform AI-label rules. Turn it into a craft story, not a scandal. |
 
 ## 3. Look bibles for the two pilots
 
 ### Romantasy pilot: "ember and frost"
 - **Palette:** candle/ember warmth (amber, oxblood) against moonlit frost (steel blue, bone white). Avoid the AI "golden glow".
 - **Signature images:** silhouettes against dragon fire; frost spreading across glass at moments of betrayal; the heroine framed *small* at the bottom of towering vertical architecture, then reframed *dominant* as she gains power. The camera tells the "sacrifice bride → queen" arc.
-- **Faces:** real actor performances, AI-built costume and worlds. Close-ups only at emotional peaks; mid and wide shots carry the world.
+- **Faces:** original designed AI characters, locked in reference packs. Close-ups only at emotional peaks; mid shots, wides and reactions carry the world.
 - **Sound:** a leitmotif per mate or dragon; dragon "breath" as the stinger before each cliffhanger.
 - **Key art:** one symbol (a cracked crown, a dragon eye reflected in a blade), a series title designed like a book cover, made to look at home on BookTok.
 
