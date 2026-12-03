@@ -1,0 +1,248 @@
+kw,median,recent3,momentum,spike,kd,vol,cpc,intent
+yellowstone,1220000,832000,-27,1.5,75,1220000,2.1,informational
+heated rivalry,911500,483333,-91,10.0,33,2240000,2.14,informational
+narcissist,673000,782000,8,1.5,34,673000,0.57,informational
+psychological thriller movies,611500,400166,-31,4.5,11,823000,0.13,informational
+supernatural series,611500,550000,-19,1.3,41,673000,3.08,informational
+horror movies,550000,814333,79,2.7,28,673000,0.34,informational
+the chosen,368000,345666,-18,1.8,81,368000,2.73,informational
+tyler perry,368000,508000,19,1.8,54,450000,0.38,informational
+a court of thorns and roses,301000,332333,3,1.5,32,301000,0.76,informational
+sons of anarchy,301000,305000,-23,1.5,46,368000,3.17,informational
+manhwa,246000,216000,-13,1.2,19,246000,2.02,informational
+angel studios,223500,194000,-36,1.6,92,246000,1.04,navigational
+tyler perry movies,201000,264333,58,2.2,27,201000,0.33,informational
+dark romance books,201000,70333,-79,2.2,,201000,0.55,informational
+fourth wing,201000,284000,31,2.2,,246000,0.7,informational
+fae,165000,177000,0,1.2,2,165000,1.94,informational
+war movies,150000,126666,-45,1.6,8,165000,1.01,informational
+creepypasta,135000,167000,52,1.5,62,135000,1.52,informational
+gaslighting,135000,135000,-18,1.2,61,135000,0.73,informational
+acotar,110000,260000,136,4.1,27,165000,0.64,informational
+prison movies,100250,91500,-20,1.3,2,90500,1.17,informational
+anime romance,90500,90500,-7,1.2,,90500,0.89,informational
+romance anime,90500,90500,-7,1.2,11,90500,0.89,informational
+lifetime movies,82250,47700,-51,1.3,,74000,3.03,informational
+fallen angel,82250,79500,-6,1.3,9,90500,0.82,informational
+zombie movies,82250,116333,37,2.0,16,90500,0.24,informational
+vampire movies,74000,116333,67,2.2,14,74000,0.1,informational
+isekai,74000,91500,15,2.2,9,90500,1.36,informational
+reincarnation,74000,69500,-13,1.2,32,60500,2.38,informational
+k drama,60500,53166,-25,1.5,35,60500,0.71,informational
+murder mystery,60500,65000,-13,1.5,54,60500,3.48,informational
+lesbian movies,60500,65000,0,1.2,,60500,0.84,informational
+harem,60500,60500,-52,4.1,10,90500,0.33,informational
+christian movies,49500,41033,-23,1.2,18,40500,2.49,informational
+soap operas,49500,57666,-11,1.5,34,60500,1.42,informational
+scary stories,49500,51666,11,1.5,20,49500,0.48,informational
+witch movies,45000,95333,168,3.0,,49500,0.1,informational
+office romance,41350,81500,1419,29.5,43,135000,0.12,informational
+novelas,40500,40500,0,1.0,37,40500,1.17,informational
+romance books,40500,38033,-13,1.2,13,40500,0.67,informational
+true crime,40500,74000,108,1.8,28,49500,2.65,informational
+haunted house movies,40500,54700,63,2.2,3,40500,0.15,informational
+murder mystery movies,40500,32933,-44,1.8,22,40500,0.25,informational
+spy movies,40500,35566,-12,1.5,,40500,0.17,informational
+football movies,36800,56833,29,1.6,,40500,0.09,informational
+booktok,33100,31566,-11,1.2,40,33100,1.37,navigational
+western movies,33100,42233,19,1.8,9,40500,0.6,informational
+black movies,33100,35566,0,1.5,8,33100,0.15,informational
+christian drama movies,33100,14430,-14,1.5,14,27100,1.11,informational
+cult movies,33100,41033,24,1.5,22,33100,0.22,informational
+dystopian movies,33100,33566,-12,1.2,5,33100,0.15,informational
+ghost stories,33100,38033,22,1.2,28,33100,0.49,informational
+heated rivalry show,27650,5133,-99,54.2,28,246000,1.32,informational
+gay movies,27100,19466,-37,1.2,15,27100,2.25,informational
+chinese drama romance,27100,6466,-77,2.2,,27100,4.3,informational
+hades and persephone,27100,35566,40,1.5,5,27100,0.23,informational
+missing person,27100,27100,-7,1.2,33,27100,1.99,informational
+onyx storm,27100,25466,-45,1.8,24,33100,0.41,transactional
+dark romance,24650,33566,32,1.6,14,27100,1.01,informational
+survival movies,24650,29100,40,2.0,19,27100,0.1,informational
+hallmark christmas movies,22200,25833,-90,20.3,13,74000,0.87,informational
+mafia movies,22200,25466,0,1.2,3,22200,0.14,informational
+sports movies,22200,23833,6,1.2,14,22200,0.11,informational
+telenovela,22200,25466,15,1.2,24,22200,0.24,informational
+werewolf movies,22200,47200,127,3.3,2,27100,0.1,informational
+basketball movies,22200,19466,-24,1.5,,22200,0.07,informational
+dragon movies,22200,20833,-13,1.2,,22200,0.38,informational
+military movies,22200,23833,-6,1.2,10,22200,0.29,informational
+racing movies,22200,13900,-49,1.5,,22200,0.36,informational
+time travel movies,22200,23833,0,1.2,5,22200,0.09,informational
+best romance books,22200,23833,-13,1.5,,22200,0.37,informational
+psychological thriller,18100,23100,50,1.8,6,18100,0.13,informational
+suspense movies,18100,21100,-6,1.5,8,22200,0.24,informational
+gangster movies,18100,22466,15,1.5,5,22200,0.18,informational
+heist movies,18100,18366,-28,1.5,18,18100,0.09,informational
+mob movies,18100,20833,15,1.2,4,18100,0.09,informational
+thriller mystery movies,18100,17500,17,4.1,10,22200,0.22,informational
+cowboy movies,14800,13000,-12,1.5,10,14800,0.67,informational
+hockey movies,14800,10933,-45,2.2,2,14800,0.25,informational
+romantasy books,14800,13000,-24,1.2,,14800,0.28,informational
+boxing movies,14800,14100,-28,1.5,5,14800,,informational
+serial killer movies,14800,20000,9,1.8,1,18100,0.07,informational
+new romance movies,14800,20000,26,1.8,4,18100,0.63,informational
+new thriller movies,14800,15000,6,1.2,3,14800,0.74,informational
+best thriller books,14800,19466,30,1.5,,14800,0.31,informational
+c drama,13450,15000,8,1.3,8,14800,3.7,informational
+detective series,13450,15900,22,1.3,14,14800,0.42,informational
+enemies to lovers,12100,19466,124,1.8,6,14800,1.43,informational
+reverse harem,12100,13000,6,1.2,,12100,0.7,informational
+romantasy,12100,17266,43,1.8,17,12100,0.29,informational
+spicy books,12100,13000,0,1.2,,12100,0.63,informational
+enemies to lovers movies,12100,10633,-18,1.2,,12100,0.75,informational
+hockey romance books,12100,7100,-90,11.2,,27100,0.43,informational
+post apocalyptic movies,12100,13000,-13,1.5,7,12100,0.14,informational
+good thriller movies,12100,14100,0,1.5,3,14800,0.18,informational
+dystopian romance,11000,5633,-41,1.6,,9900,0.53,informational
+great american pure flix,11000,11666,-16,2.0,32,12100,3.52,informational
+hood movies,11000,10633,-18,1.3,2,12100,0.41,informational
+regency romance,9900,5466,-33,1.8,5,9900,0.37,informational
+enemies to lovers books,9900,8100,-82,11.1,,18100,0.53,informational
+spicy romance books,9900,9300,-15,1.5,,9900,0.38,informational
+kdrama romance,9900,6200,-42,2.7,4,12100,0.23,informational
+toxic relationship,9900,10633,31,1.2,29,9900,2.24,informational
+harlan coben movies,9900,15633,-35,7.5,11,27100,0.15,informational
+crime series,9000,9900,5,1.3,21,9900,1.02,informational
+action thriller,8250,40633,1719,9.0,4,18100,2.03,informational
+faith based movies,8100,12300,10,3.3,4,9900,1.39,informational
+telenovelas,8100,8200,1,1.2,6,8100,1.49,informational
+dark romance movies,8100,7700,1,1.5,,8100,1.68,informational
+western series,8100,7100,-18,1.2,1,8100,0.37,informational
+cult documentary,8100,7200,-15,2.2,,9900,0.16,informational
+harlequin romance,8100,7100,-12,1.2,9,8100,0.83,informational
+romance movies to watch,8100,8700,6,1.2,12,8100,0.37,informational
+romance tropes,8100,8700,13,1.2,17,8100,1.43,informational
+forbidden love,7350,7100,0,1.1,,8100,0.58,informational
+bl series,6600,5800,-18,1.2,8,6600,4.02,informational
+cozy mystery,6600,8100,21,1.2,31,6600,0.42,informational
+black romance movies,6600,6200,-13,1.5,,6600,0.09,informational
+thriller series,6600,7100,0,3.4,4,8100,0.19,informational
+motorcycle club,6600,6600,22,1.2,21,6600,0.94,navigational
+short horror stories,6600,8933,26,1.8,2,6600,1.98,informational
+harlan coben series,6600,9833,16,4.1,19,9900,0.07,informational
+thriller tv shows,6600,7100,0,3.4,4,8100,0.19,informational
+best psychological thriller books,6600,7700,8,1.5,,6600,0.29,informational
+sci fi series,6000,5466,-8,2.5,18,8100,0.19,informational
+revenge movies,5400,4400,-29,1.2,2,5400,0.46,informational
+cartel movies,5400,5066,-13,1.5,4,5400,0.29,informational
+medical drama,5400,4466,-70,6.1,6,8100,0.37,informational
+serial killer documentary,5400,6200,-7,1.5,24,5400,0.15,informational
+popular romance books,5400,5800,0,1.2,4,5400,0.45,informational
+bl drama,4900,4466,-28,1.3,10,5400,2.72,informational
+villainess,4900,5066,7,1.1,33,4400,,informational
+home invasion movies,4900,3866,-38,1.3,,4400,0.06,informational
+turkish drama,4400,4133,-24,1.8,22,5400,3.79,informational
+gay series,4400,3600,-48,1.8,,5400,0.59,informational
+true crime series,4400,4733,-26,1.8,23,4400,0.79,informational
+biker movies,4400,3866,-18,5.0,18,6600,0.92,informational
+time loop movies,4400,3866,-24,1.5,9,4400,0.05,informational
+whodunit,4400,6200,31,1.5,18,4400,0.44,informational
+soulmates movies,4400,28566,540,9.2,15,9900,,informational
+top rom coms,4400,4733,-8,1.8,,5400,0.12,informational
+black love movies,4000,3866,-18,1.6,,4400,0.07,informational
+psychological crime thriller movies,3650,10196,2235,20.3,15,18100,0.11,informational
+crime psychological thriller movies,3650,10196,2235,20.3,7,18100,0.11,informational
+cheating husband,3600,3866,0,1.2,,3600,6.42,informational
+hockey books,3600,2966,-30,1.5,,3600,0.5,informational
+werewolf books,3600,3866,7,1.2,4,3600,0.47,informational
+small town romance books,3600,1363,-74,1.8,,3600,0.59,informational
+cheating movies,3600,3133,-13,4.1,,4400,,informational
+mma movies,3600,2800,-18,1.2,,3600,0.8,informational
+neo noir crime thriller movies,3150,2953,1428,7.0,4,6600,,informational
+lesbian romance,2900,2900,53,1.2,1,2900,2.58,informational
+erotic thriller,2900,3633,16,1.5,,2900,0.25,informational
+horror series,2900,5100,87,2.8,7,3600,0.27,informational
+thai bl,2900,2566,-11,1.0,4,2900,2.09,informational
+zombie series,2900,3400,9,1.5,11,2900,,informational
+hockey romance,2650,2233,-40,1.7,,2900,0.45,informational
+hockey romance show,2650,2800,-12,2.5,27,2900,,informational
+untitled home invasion romance,2650,11633,43,10.2,19,6600,,informational
+historical romance,2400,2733,61,1.2,,2400,0.4,informational
+shifter romance,2400,1666,-51,2.2,,2400,0.54,informational
+christmas romance movies,2150,2900,-90,23.0,,9900,0.29,informational
+fake marriage,1900,2800,35,1.9,,2400,36.27,informational
+mafia books,1900,2066,-7,1.3,,1900,0.37,informational
+mythology series,1900,1700,-18,1.3,4,1900,0.38,informational
+why choose romance,1750,1866,-2,1.4,,1600,0.7,informational
+mystery thriller,1750,3600,125,2.1,5,2400,0.3,informational
+doctor romance,1600,920,-62,1.8,10,1600,1.13,informational
+fantasy romance,1600,2900,107,1.8,3,1900,0.5,informational
+second chance romance,1600,1600,-53,3.4,,1900,0.86,informational
+affair movies,1600,1600,-16,1.2,,1600,0.05,informational
+legal drama,1600,2400,36,5.1,,2400,0.19,informational
+villainess manhwa,1600,1400,-7,1.2,,1600,,informational
+alpha werewolf,1300,1500,-6,1.5,,1300,,informational
+gay romance,1300,1300,0,1.0,,1300,5.1,informational
+mafia romance,1300,1700,31,1.5,,1300,0.85,informational
+found footage horror,1300,1600,67,2.8,7,1600,0.04,informational
+paranormal romance,1300,1400,8,1.2,,1300,0.59,informational
+political thriller,1300,1500,-68,7.6,,2400,0.31,informational
+spy thriller,1300,1800,108,2.2,6,1600,0.25,informational
+stalker movies,1300,1300,-7,1.2,,1300,0.05,informational
+psychological romance thriller books,1150,3000,2208,28.8,,5400,0.53,informational
+contract marriage,1000,1100,20,1.3,,1000,1.98,informational
+monster romance,1000,1200,0,1.3,,1000,0.62,informational
+sapphic romance,1000,1200,30,1.6,,1000,,informational
+black family movies,1000,920,-23,1.3,,1000,0.14,informational
+cowboy romance,880,826,-5,1.1,,880,0.6,informational
+fake dating,880,3400,390,5.0,,1600,,informational
+pirate romance,880,773,-11,1.1,,880,0.34,informational
+sports romance,880,1060,22,1.5,,880,0.46,informational
+black tv series,880,880,8,1.1,,880,0.09,informational
+the dating app killer,860,40266,19384,127.9,6,9900,,informational
+werewolf romance,720,866,47,1.4,,720,1.1,informational
+black drama movies,655,596,-23,1.3,10,720,1.79,informational
+lesbian series,655,633,-18,1.3,,720,0.52,informational
+steamy romance,655,1500,168,2.4,,880,0.35,informational
+biker romance,590,590,-1,1.2,,590,0.61,informational
+vampire romance,590,1100,113,2.2,,720,0.39,informational
+witch romance,590,450,-38,1.2,1,590,0.45,informational
+billionaire movies,590,686,-12,1.5,,720,0.86,informational
+bl series to watch,590,553,-33,1.5,3,720,2.1,informational
+christian series,590,516,-28,1.2,,590,5.66,informational
+urban movies,590,633,0,1.2,12,590,0.14,informational
+age gap romance,480,516,6,1.2,,480,0.4,informational
+billionaire romance,480,560,24,1.5,,480,1.16,informational
+bully romance,480,486,-6,1.2,,480,0.38,informational
+christian romance,480,516,8,1.2,,480,0.44,informational
+holiday romance,480,506,-85,11.2,,1300,0.48,informational
+black christian movies,480,480,-29,1.5,,590,3.48,informational
+domestic thriller,480,590,33,1.2,,480,0.44,informational
+hospital drama,435,456,-12,1.4,16,480,0.05,informational
+sci fi romance,390,486,33,1.5,,390,1.15,informational
+time travel romance,390,516,60,1.5,,390,0.73,informational
+christian drama,390,433,3,1.5,3,390,1.88,informational
+firefighter series,390,343,-6,1.0,27,390,,informational
+police drama,355,450,39,1.4,19,390,0.57,informational
+amish romance,320,343,7,1.2,,320,0.32,informational
+narco series,290,263,-19,1.3,56,320,,informational
+alien romance,260,260,-13,1.2,,260,0.35,informational
+zombie romance,260,336,20,1.8,,320,,informational
+sports drama series,260,263,8,1.2,,260,0.33,informational
+military romance,210,196,5,1.0,,210,0.39,informational
+small town romance,210,480,162,2.3,,320,0.26,informational
+royal family drama,210,226,-83,17.1,,480,0.03,informational
+football romance,170,200,25,1.5,,170,2.19,informational
+ghost romance,170,346,142,2.3,,210,0.63,informational
+demon romance,170,130,-63,2.8,,210,,informational
+bodyguard romance,155,273,110,2.5,,170,0.71,informational
+dragon romance,155,186,44,1.4,,170,0.11,informational
+royal romance,155,183,22,1.7,,170,,informational
+arranged marriage romance,140,243,128,1.9,,170,0.38,informational
+reality tv drama,140,140,-25,1.9,6,140,3.87,informational
+rockstar romance,90,70,-25,1.9,,90,0.56,informational
+greek mythology romance,90,96,26,1.2,,90,0.86,informational
+soap opera drama,90,120,3,1.9,20,110,,informational
+firefighter romance,80,70,-28,2.1,,90,0.22,informational
+mermaid romance,80,180,157,3.2,,90,0.02,informational
+fae romance,70,50,-35,1.3,,70,0.37,informational
+post apocalyptic romance,70,56,-19,1.6,,70,0.79,informational
+revenge romance,70,70,-9,1.3,,70,,informational
+single mom romance,70,63,-17,1.6,,70,,informational
+palace drama,70,90,8,1.6,17,90,,informational
+faith based series,60,46,-18,1.5,,70,5.24,informational
+reincarnation romance,40,43,8,1.2,,40,,informational
+boss romance,30,30,-18,1.3,,30,,informational
+angel romance,30,30,0,1.3,,30,,informational
+nanny romance,20,20,20,1.5,,20,,informational

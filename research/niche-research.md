@@ -1,0 +1,151 @@
+# Niche Research: High Volume, Low Competition, Outliers
+
+*Data pulled 2026-12-03. Google data: DataForSEO (US, English unless noted; monthly volumes Nov 2025–Oct 2026). Social and YouTube data: vidIQ (TikTok, Instagram Reels, YouTube Shorts, Sep–Dec 2026). Raw keyword set: [`data/genre-keywords-us-2026-12.csv`](data/genre-keywords-us-2026-12.csv) (~250 terms).*
+
+## How to read the numbers
+
+| Column | Meaning |
+|---|---|
+| **median** | Median monthly Google searches over 12 months. More robust than the average, which one spike can inflate. |
+| **momentum** | Average of the latest 3 months (Aug–Oct 2026) vs. the first 3 months a year earlier (Nov 2025–Jan 2026). |
+| **spike** | Peak month ÷ median month. Above ~3 means one event (a release or viral moment) is driving the number. |
+| **KD** | DataForSEO keyword difficulty, 0–100 (how hard it is to rank on Google). ≤20 counts as low competition. A score of 0 or blank means **no data**, not "easy". |
+| **App supply** | How crowded the genre already is on ReelShort/DramaBox. App sites are blocked from this session, so this comes from published genre surveys and from what shows up as TikTok/Reels outliers. Treat it as a rough guide. |
+
+## What changed from the first pass
+
+1. **Added ~95 genres the first pass never measured.** A tool output cap had dropped them. **Horror** turned out to be one of the strongest clusters, and it was missing entirely.
+2. **Switched to median volumes and flagged spikes.** "office romance" (spike ×29.5), "Hallmark Christmas movies" (×20), "heated rivalry" (×10, now −91%) and "hockey romance books" (×11, −90%) are event-driven, not steady demand.
+3. **Corrected the queer/BL wildcard downward.** The "Heated Rivalry" wave peaked and is now fading fast.
+4. **Added social-platform outliers.** These shows are found on TikTok and Reels, not Google, so outlier posts are the strongest available signal of what audiences actually watch.
+
+## Niche clusters (summed median monthly searches)
+
+| Cluster | # terms | Demand | Median KD | Momentum | App supply | Verdict |
+|---|---|---|---|---|---|---|
+| **Romantasy / fantasy romance** | 15 | **1.08M** | 11.5 | +35% | Medium, rising (AI fantasy shows now breaking out on TikTok) | ✅ Pilot #1 |
+| **Horror / supernatural** | 11 | **971K** | 17.5 | **+68%** | **Very low** ("horror short drama" ≈10 searches/mo) | ✅ Pilot #2 candidate (new) |
+| **Psychological / domestic thriller** | 18 | 239K | **8** | +29% | **Very low** original supply; outliers are mostly clips of existing films and TV | ✅ Pilot #2 candidate |
+| Black-led drama | 7 | 257K | 9 | +44% | Crowding (NBCU/Will Packer "June", Mansa, Issa Rae × PineDrama) | ⚠️ Strong demand, funded entrants |
+| Mafia / crime | 7 | 183K | 4 | −11% | Medium (mafia is a standing app trope) | 🟡 Easy to rank for, but flat |
+| Spanish telenovela | 3+ | 71K (+ ~20K in Spanish) | 24 | +5% | Low | 🟡 Second wave: Spanish dubs |
+| Faith / Christian | 5 | 59K | 4 | −18% | Low | ⚠️ Viewers likely to reject AI-made content |
+| Western / cowboy | 4 | 57K | 9 | +5% | Low | 🟡 Smaller, flat |
+| Queer / BL / sapphic | 8 | 25K | 6 | −13% | Very low | 🟡 Small; Heated Rivalry wave fading |
+| Billionaire / CEO / werewolf | 6 | 7K | none | +6% | **Saturated** (~30% / ~20% of app titles) | ❌ Avoid as the lead |
+
+## Top individual keywords: high volume, low competition
+
+KD ≤ 20 and median ≥ 4K searches a month, with spike-driven terms excluded.
+
+| Keyword | Median/mo | Momentum | KD | Cluster |
+|---|---|---|---|---|
+| fae | 165,000 | 0% | **2** | Romantasy |
+| prison movies | 100,250 | −20% | **2** | Crime |
+| fallen angel | 82,250 | −6% | 9 | Romantasy |
+| zombie movies | 82,250 | +37% | 16 | Horror |
+| vampire movies | 74,000 | +67% | 14 | Romantasy / Horror |
+| isekai | 74,000 | +15% | 9 | Fantasy (reincarnation trope) |
+| haunted house movies | 40,500 | **+63%** | **3** | Horror |
+| western movies | 33,100 | +19% | 9 | Western |
+| hades and persephone | 27,100 | +40% | 5 | Romantasy |
+| dark romance | 24,650 | +32% | 14 | Romantasy |
+| survival movies | 24,650 | +40% | 19 | Horror |
+| werewolf movies | 22,200 | **+127%** | **2** | Romantasy / Horror |
+| mafia movies | 22,200 | +22% | 3 | Crime |
+| psychological thriller | 18,100 | +50% | **6** | Thriller |
+| thriller mystery movies | 18,100 | +17% | 10 | Thriller |
+| gangster / mob movies | 18,100 | +15% | 4–5 | Crime |
+| new thriller movies | 14,800 | +6% | 3 | Thriller |
+| serial killer movies | 14,800 | +9% | **1** | Thriller |
+| enemies to lovers | 12,100 | **+124%** | 6 | Romantasy |
+| romantasy | 12,100 | +43% | 17 | Romantasy |
+| good thriller movies | 12,100 | 0% | 3 | Thriller |
+| thriller series | 8,100 | +50% | 4 | Thriller |
+| western series | 8,100 | +23% | 1 | Western |
+| short horror stories | 6,600 | +26% | **2** | Horror |
+| thriller tv shows | 6,600 | 0% | 4 | Thriller |
+| whodunit | 4,400 | +31% | 18 | Thriller |
+
+Large terms that are rising, but with higher or unknown KD:
+- **horror movies**: 550K, +79%, KD 28.
+- **true crime**: 40.5K, +108%, KD 28.
+- **ACOTAR**: 110K median, recent 260K (+136%), KD 27. Likely driven by adaptation news.
+- **fourth wing**: 201K, +31%.
+- **narcissist**: 673K, KD 34. A good hook theme for thrillers.
+
+## Outliers
+
+### Rising Google searches
+
+| Keyword | Signal | Read |
+|---|---|---|
+| **ai short drama** | 30 → 5,400/mo (+53,900% YoY) | The category label is catching on. Searches for "ai drama" rose 260 → 12,100. |
+| **bl short drama** | +878% YoY (390/mo) | Fastest-growing genre + "short drama" query. Small, but rising. |
+| **vampire short drama** | +800% YoY (50/mo) | Supernatural is the growth corner within apps. |
+| **the dating app killer** | ~40K/mo recently (spike ×128) | A real-world/true-crime moment. Proof that the "dating-app danger" thriller premise hooks people. |
+| **psychological romance thriller books** | +2,208% | The dark-romance × thriller hybrid is surging on BookTok. |
+| **witch movies** | +168% | Rising fast. Fits both romantasy and horror. |
+| **how to cancel reelshort subscription** | +1,275% YoY | Paywall fatigue. Supports a free-first, ad- or web-supported model. |
+| **fake dating** | +390% momentum | A rising romance trope. Pairs with any genre. |
+
+### TikTok / Instagram Reels breakouts
+
+Outlier score = the post's views ÷ the creator's median views.
+
+**Romantasy: strongly validated, and AI-made shows are already winning:**
+- *The Banished Bride Accepts the Dragon's Rejection*: AI fantasy, **3.4M views, 2,636×**
+- *The consort selection was her only chance…* (fated queen + wolf pup): AI, 2.8M, 1,305×
+- *Ep11–20, Sent As A Sacrifice, She Became The Queen*: 1.2M ×2, 646–746×
+- *The Dragon Maid's Hidden Heir*: 2.2M, 744×
+- *Rejecting My Five Female Mates*: AI, 591K, 1,109×
+- Dragon-king birth trailer (AI): 294K, 1,207×; vampire "triplets" series (AI): 432K, 911×
+- Indie romantasy author promos made with AI or animatics: 100–430× (e.g. a Fourth Wing AI fan scene, 216K)
+
+→ **Hot tropes:** rejected/fated mate + dragon, sacrifice bride → queen, hidden heir or dragon baby, vampire. **Warning:** these shows are now crowding in quickly. NetShort and DramaBox-style channels are already posting them, so to stand out we need quality and a Western BookTok sensibility.
+
+**Thriller / horror: big audience, but almost no original serialized supply:**
+- A Lifetime-movie clip (*The Girl Who Escaped*): **15.3M views, 1,325×**; another Lifetime clip: 4.1M, 241×
+- Clips from the film *Remain Calm*: 3.1M (98×) and 1.1M (212×); edits of the TV series *FROM*: 314K (284×); a "monsters at night" recap: 2.1M (1,070×)
+- An animated "**What if one look could infect you?**" choose-your-path series: 2.7M, 225×
+- An original serialized "missing boyfriend" thriller skit: **1M, 6,909×**
+- A "Demon inside him" supernatural romance-thriller series: 1.8M, 365×
+
+→ Most thriller and horror outliers are **recaps of existing films and TV**. Audiences are hungry for the genre, and almost no one is making **original serialized short thrillers or horror**. That is the clearest gap we found.
+
+**General short-drama outliers (the saturated mainstream):**
+- Cheating, mistress, divorce and "he chose her" melodrama dominates (the YouTube Shorts sample is about 80% this; AI versions also break out at 278–4,051×).
+- Black-led indie soap dramas on Instagram are breaking out hard: @iamtiffanyvale at **4,721×**; *Entangled Stories* at 3.9M (145×). That's real demand, but funded studios just entered.
+- A male power fantasy ("system", cheat-code wealth): 829K, 298×. This is a growing male-audience niche.
+
+### YouTube rising searches (vidIQ, past month)
+
+- "**what if your crush could feel everything**": +6,871%, ~560K searches/mo, US 26% of searches. This is an interactive POV / "what if" animated story **format**.
+- "**the hunting wives**" / "hunting wives": +585–645%, US the top market. A steamy suburban psychological thriller is rising.
+- The rest of the list is dominated by Pakistani TV dramas, which aren't relevant to our US target. Worth noting as a separate South Asian diaspora market.
+
+## Recommendation (updated)
+
+| Priority | Niche | Why |
+|---|---|---|
+| **Pilot #1** | **Romantasy**: fated mate, dragon, fae court, "sacrifice bride → queen" | Biggest low-competition demand (1.08M/mo, median KD 11.5). Social outliers prove AI fantasy dramas break out. AI gives us a cost edge on worlds live action can't afford. Must stand out on quality, since supply is rising. |
+| **Pilot #2** | **Psychological / domestic thriller, "Lifetime-style" for women 25–54** ("my perfect husband", dating-app killer, the new neighbor) | Lowest competition (median KD 8). Almost no original serialized supply. Lifetime clips go mega-viral. It's the same core audience as the apps, and "The Hunting Wives" is rising. Dark, moody visuals also hide AI flaws. |
+| **Strong alternate** | **Horror / supernatural serial** (haunted house, "don't let them know you're scared", survival) | Fastest-growing cluster (+68%, 971K/mo). Almost none on the apps. AI-forgiving. Could merge with #2 as a "supernatural thriller". Unknown: whether horror fans pay per episode. |
+| Format test | **Interactive "what if" / choose-your-path** episodes | Clear outlier on YouTube and Instagram. Works with any genre and helps us stand out from the apps. |
+| Later | Spanish dubs of the winners; queer romance; male power fantasy | Smaller or crowding, but cheap to add once the pipeline exists. |
+
+**Avoid leading with:** billionaire/CEO, werewolf-alpha, cheating/revenge melodrama. Demand is huge, but so is supply from every app.
+
+## Caveats
+
+- Google searches show **interest in the genre**, not willingness to pay per episode.
+- Outlier scores measure a post against its creator's own median views. Small accounts can show very large multiples.
+- App-supply estimates come from small samples and social observation, not a catalog count (app sites are blocked from this environment).
+- KD of 0 or blank means DataForSEO had no difficulty data.
+
+## Sources
+
+- DataForSEO Labs and Google Ads (search volume, KD, keyword ideas) and vidIQ (YouTube rising keywords, YouTube Shorts outliers, TikTok/Instagram outlier search), pulled 2026-12-03.
+- App genre share: [Vertical Charts trope data](https://verticalcharts.com/micro-drama-tropes-vertical-52-billionaire-hidden-identity-werewolf-data/), [Reelytics genre trends](https://www.reelytics.io/blog/winning-genres-short-form-drama-2026).
+- Black-led entrants: [Variety: NBCU/Will Packer](https://variety.com/2026/tv/news/nbcuniversal-black-vertical-drama-will-packer-1236950237/), [TheWrap: Mansa](https://www.thewrap.com/industry-news/business/mansa-to-produce-10-original-microdramas-black-stories-exclusive/), [Vertical Haus: Hoorae × PineDrama](https://verticalhaus.ai/blog/micro-drama-breakdown-july-1-2026).
+- Audience: [Variety: men flock to microdramas](https://variety.com/2026/tv/news/microdramas-men-romance-sunday-holywater-my-drama-my-muse-1236819953/).
