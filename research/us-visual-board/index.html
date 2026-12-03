@@ -63,6 +63,12 @@ figcaption .m{color:var(--text-secondary)}
 </div>
 <p class="note">Read: US audiences are growing fast, but in-app spending is shrinking. Free TikTok PineDrama plus a shift to web payments squeeze the paywall apps. ReelShort's Q3 revenue fell 48%. This supports a free-first plan, then a web paywall or licensing.</p>
 
+<h2>Views: which microdrama genres US audiences actually watch</h2>
+<p class="sub">253 serialized microdrama posts (episodes and app clips), last 90 days, from TikTok and Instagram (US-audience scoring) and YouTube Shorts (English, US-based channels). Top 30 per platform for each of 10 genre searches, pooled and de-duplicated. Trailers, film recaps, book promos and one-off skits are excluded. Hover a bar for post count, median views and breakouts.</p>
+<div class="chart" id="w"></div>
+<details><summary>Table view</summary><table id="wt"></table></details>
+<p class="note">Read: <b>romance is about 93% of microdrama views.</b> Within it, revenge/cheating (22M) and billionaire/CEO (21M) are the largest named subgenres; paranormal/fantasy romance is 14M. 64% of all views come from app clips with no genre in the caption. <b>Horror: only 3 serialized posts</b>, though each did about 1M views (e.g. TikTok's "The Last Stop" Part 6 at 241×). The views in the horror search mostly went to trailers, short films and skits. So horror is an <b>under-supplied test</b>, not a proven lead. Thriller is similar: few posts, but a high median (899K), and several US-made domestic-thriller serials.</p>
+
 <h2>Is it horror now? Microdrama searches only</h2>
 <p class="sub">Only searches that pair a genre with a microdrama word ("short drama", "vertical drama", "mini drama", ReelShort, DramaBox). US Google, median monthly searches over 12 months, summed per genre. Hover a bar for the top query and year-over-year trend.</p>
 <div class="chart" id="m"></div>
@@ -142,7 +148,7 @@ figcaption .m{color:var(--text-secondary)}
 </div>
 
 <script>
-const fmt=n=>n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':n>=1e3?Math.round(n/1e3)+'K':n;
+const fmt=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,'')+'M':n>=1e4?Math.round(n/1e3)+'K':n>=1e3?(n/1e3).toFixed(1)+'K':n;
 function bars(id,tid,rows,cols){
   const el=document.getElementById(id),max=Math.max(...rows.map(r=>r.v));
   rows.forEach(r=>{
@@ -154,6 +160,13 @@ function bars(id,tid,rows,cols){
   const t=document.getElementById(tid);
   t.innerHTML='<tr>'+cols.map(c=>`<th>${c}</th>`).join('')+'</tr>'+rows.map(r=>`<tr><td>${r.k}</td><td class="num">${r.v.toLocaleString()}</td>${r.x?r.x.map(x=>`<td class="num">${x}</td>`).join(''):''}</tr>`).join('');
 }
+bars('w','wt',[
+ {k:'All other romance',v:212.5e6,s:'87.3%',t:'188 posts · median 472K · CEO, revenge, family, taboo, mafia, untagged app clips',x:['188','472K','90']},
+ {k:'Paranormal & fantasy romance',v:13.8e6,s:'5.7%',t:'34 posts · median 224K · 15 at 10x+ · 31 of 34 non-import',x:['34','224K','15']},
+ {k:'Queer / BL / sapphic',v:7.9e6,s:'3.2%',t:'20 posts · median 218K · mostly Asian imports; US WLW "What If" ~1M/ep',x:['20','218K','9']},
+ {k:'Thriller (domestic)',v:5.9e6,s:'2.4%',t:'8 posts · median 899K · several US-made serials',x:['8','899K','4']},
+ {k:'Horror',v:3.4e6,s:'1.4%',t:'Only 3 serialized posts · median 1.1M · supply gap',x:['3','1.1M','2']},
+],['Genre group','Views (90 days)','Posts','Median views','10x+ breakouts']);
 bars('m','mt',[
  {k:'Queer / BL / sapphic',v:1275,s:'+878% YoY',t:'Top: bl short drama 355 · gay short drama 320 · gay vertical drama 260',x:['bl short drama','+878%']},
  {k:'Werewolf / alpha',v:240,s:'+75% (alpha)',t:'Top: werewolf short drama 140 · alpha short drama 60',x:['werewolf short drama','flat / +75%']},

@@ -124,6 +124,36 @@ Outlier score = the post's views ÷ the creator's median views.
 - "**the hunting wives**" / "hunting wives": +585–645%, US the top market. A steamy suburban psychological thriller is rising.
 - The rest of the list is dominated by Pakistani TV dramas, which aren't relevant to our US target. Worth noting as a separate South Asian diaspora market.
 
+## View-based check: what US audiences actually watch (added 2026-12-03)
+
+Search volume for genre terms is low because microdrama is found through ads and feeds, not search. So this check measures **views** instead.
+
+**Method:**
+- 10 genre searches on vidIQ over the last 90 days: TikTok and Instagram scored for a US audience, plus YouTube Shorts from English-language, US-based channels.
+- Top 30 posts per platform per genre, pooled and de-duplicated: 600 posts.
+- Kept **253 serialized microdrama posts** (episodes and app clips). Dropped trailers, film recaps, book promos and one-off skits.
+- Tagged each post's genre from its caption and description, with manual fixes.
+- Data: [`data/microdrama-views-by-genre-us-2026-12.csv`](data/microdrama-views-by-genre-us-2026-12.csv) and the post list in [`data/microdrama-posts-us-2026-12.csv`](data/microdrama-posts-us-2026-12.csv).
+
+| Genre group | Serialized posts | Views (90 days) | Share | Median views | 10×+ breakouts |
+|---|---|---|---|---|---|
+| Romance: CEO, revenge, family, taboo, mafia, untagged | 188 | 212.5M | 87.3% | 472K | 90 |
+| Paranormal & fantasy romance (dragon/fae 7.1M, werewolf 6.2M, vampire 0.4M) | 34 | 13.8M | 5.7% | 224K | 15 |
+| Queer / BL / sapphic | 20 | 7.9M | 3.2% | 218K | 9 |
+| Thriller (domestic / psychological) | 8 | 5.9M | 2.4% | 899K | 4 |
+| **Horror** | **3** | **3.4M** | **1.4%** | 1.1M | 2 |
+
+Named romance subgenres: revenge/cheating 22.0M (26 posts), billionaire/CEO 21.2M (28), taboo 6.6M (4), mafia 5.9M (18). 64% of all views come from app clips whose captions give no genre ("Tap to watch the full episode").
+
+**What it means:**
+1. **Romance is about 93% of US microdrama views.** This confirms the search data: horror is not the lead.
+2. **Horror is a supply gap, not proven demand.** The horror search returned 60+ posts with 73M views, but almost all were Netflix/HBO/Peacock trailers, horror short films, recaps and doorbell-camera skits. Only 3 were serialized, and they each did about 1M views ("The Last Stop" Part 6, 241×; "still creepy… part 5", 103×; "Only I Can See My Dead Daughter" EP1). Serialized horror on TikTok is worth a **low-cost test**, but whether viewers would pay per episode is still unknown.
+3. **Thriller has the same pattern** (few posts, 899K median), with US-made domestic-thriller serials such as "Episode 9 · Thursdays" (1M) and "The Mirror – Part 15" (1M). This supports **Pilot #2 as a revenge/toxic-marriage thriller**, because revenge/cheating is also the largest named romance subgenre (22M).
+4. **Paranormal romance is smaller than revenge or CEO, but nearly all Western-made** (31 of 34 posts not imported), with a 10×+ breakout rate of 44%. It's the niche where an AI-native US studio can stand out, so it stays Pilot #1. Expect a smaller but more distinct audience than revenge melodrama.
+5. **Queer:** the biggest views are Asian imports (iQIYI, GMMTV, Youku). The US sapphic series "What If" S2 gets about 1M per episode. Keep it as a test.
+
+**Limits:** semantic search returns the top 30 most relevant posts per query, so this is a sample of breakout content, not a market census. Genre tags come from captions.
+
 ## Microdrama-only check: should horror lead? (added 2026-12-03)
 
 **Short answer: no.** The earlier horror numbers measured the **horror fan base** (books, films, scary-story narration), not demand for **horror microdrama**. When the search is limited to microdrama, horror barely registers.
@@ -216,7 +246,7 @@ Visual board with charts and US frames: [`us-visual-board/index.html`](us-visual
 | **Pilot #2** | **Revenge / toxic-marriage thriller, Lifetime-style for women 25–54** ("my perfect husband", the other woman, the new neighbor) | Revenge and toxic-relationship phrases are among the top US microdrama searches on YouTube (40–50K/mo each). It's the apps' core audience. A thriller look plus a romance-revenge arc sets us apart from the flat melodrama. |
 | **Test** | **Queer / BL romance** | Largest and fastest-growing explicit microdrama genre on US Google ("bl short drama" +878% YoY, "gay vertical drama" +256%); little competition. |
 | Format test | **Interactive "what if" / choose-your-path** episodes | Clear outlier on YouTube and Instagram; works with any genre. |
-| Not a microdrama lead | **Horror** | Huge fan base, but microdrama searches are almost zero ("horror short drama" ~10/mo on Google, <750/mo worldwide on YouTube). Use supernatural elements inside romance; treat straight horror as a separate YouTube short-film play. |
+| Test (supply gap) | **Serialized horror on TikTok** | Almost no microdrama searches (~10/mo), and only 3 serialized horror posts in the view sample, though each did about 1M views. Cheap to test; whether viewers will pay is unproven. |
 | Later | Mafia romance (+189% YoY), Spanish dubs, hockey romance, male power fantasy | Cheap to add once the pipeline exists. |
 
 **Avoid leading with:** generic billionaire/CEO and cheating melodrama. Demand is big, but so is supply from every app; ~30% of app titles are billionaire.
