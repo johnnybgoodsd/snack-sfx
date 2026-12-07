@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>California Accounting Pay</title>
-<meta name="claude:search" content="A one-page website for California accountants and finance staff, styled like green-bar ledger paper. A visitor picks a metro area and a job category, types their pay, and sees a large percentage and a ledger line marked with a red audit tick showing where that pay sits against government wage data. Below are a pay table by city and a three-step sign-up form for hearing about better-paid roles. Pay checker, salary comparison, accounting salary landing page.">
+<meta name="claude:search" content="A one-page website for California accountants and finance staff, styled like a printed ledger sheet in black ink on white. A visitor picks a metro area and a job category, types their pay, and sees a large percentage and a ledger line marked with a red audit tick showing where that pay sits against government wage data. Below are a pay table by city and a three-step sign-up form for hearing about better-paid roles. Pay checker, salary comparison, accounting salary landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: a sheet of green-bar ledger paper. The hero sits on the bars; the result is a printed sheet with feed holes down its edge.
+/* Layout idea: a sheet of striped ledger paper, black ink on white. The hero sits on the bars; the result is a printed sheet with feed holes down its edge.
    One loud element: the big percentage and the red audit tick on the pay line. Everything else is quiet rules and columns. */
 :root{
-  --paper:#f5f8f0;
-  --bar:#e2ecd9;
-  --ink:#13241a;
-  --ink-soft:#44584c;
-  --rule:#b4c6b1;
-  --tick:#c0261c;
+  --paper:#fafaf8;
+  --bar:#efefeb;
+  --ink:#141414;
+  --ink-soft:#575754;
+  --rule:#cdcdc7;
+  --tick:#c8281d;
   --field:#ffffff;
-  --band:#d3e2c8;
+  --band:#e0e0da;
   --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;
   --body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -27,12 +27,12 @@
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --paper:#0f1913;--bar:#1c2e23;--ink:#e7f0e4;--ink-soft:#a3b8a9;--rule:#34503f;--tick:#ff7566;--field:#131f18;--band:#2b4636;
+    --paper:#121212;--bar:#1c1c1b;--ink:#eeeeea;--ink-soft:#a9a9a4;--rule:#3b3b39;--tick:#ff6b5c;--field:#181817;--band:#333331;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#0f1913;--bar:#1c2e23;--ink:#e7f0e4;--ink-soft:#a3b8a9;--rule:#34503f;--tick:#ff7566;--field:#131f18;--band:#2b4636;
+  --paper:#121212;--bar:#1c1c1b;--ink:#eeeeea;--ink-soft:#a9a9a4;--rule:#3b3b39;--tick:#ff6b5c;--field:#181817;--band:#333331;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -58,7 +58,7 @@ textarea{min-height:92px;resize:vertical}
 .mast{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:14px 0}
 .mast .name{font-family:var(--display);font-weight:800;font-size:1.05rem;letter-spacing:.01em}
 
-/* hero on green-bar paper */
+/* hero on striped paper */
 .bars{background:repeating-linear-gradient(to bottom,var(--bar) 0 46px,var(--paper) 46px 92px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px 44px;align-items:end;padding:46px 0 30px}
 .hero h1{font-weight:800;font-size:clamp(2.9rem,9.4vw,6rem);line-height:.92;letter-spacing:-.028em}
