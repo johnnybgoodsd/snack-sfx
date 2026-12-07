@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>California Accounting Pay</title>
+<meta name="claude:search" content="A one-page website for California accountants and finance staff. A visitor picks a metro area and a job category, types their pay, and sees where it sits against government wage data on a ledger-style line marked with a red audit tick. Below are a full pay table by city and a short sign-up form for hearing about better-paid roles. Pay checker, salary comparison, accounting salary landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a green-bar ledger sheet. One loud element (the pay line with a red audit tick); everything else is quiet rules and columns. */
+:root{
+  --paper:#f5f8f0;
+  --bar:#e2ecd9;
+  --ink:#13241a;
+  --ink-soft:#4b5f53;
+  --rule:#b4c6b1;
+  --tick:#c0261c;
+  --field:#ffffff;
+  --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1913;--bar:#18271e;--ink:#e7f0e4;--ink-soft:#9fb5a5;--rule:#34503f;--tick:#ff7566;--field:#14211a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1913;--bar:#18271e;--ink:#e7f0e4;--ink-soft:#9fb5a5;--rule:#34503f;--tick:#ff7566;--field:#14211a;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* masthead */
+.mast{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--rule)}
+.mast .name{font-family:var(--display);font-weight:800;font-size:1.05rem;letter-spacing:.01em}
+.mast .promise{font-family:var(--mono);font-size:.78rem;color:var(--ink-soft)}
+
+/* hero */
+.hero{padding:44px 0 28px}
+.hero h1{font-weight:800;font-size:clamp(2.7rem,9vw,5.6rem);line-height:.93;letter-spacing:-.025em}
+.hero h1 span{box-shadow:inset 0 -.09em 0 var(--paper),inset 0 -.16em 0 var(--tick)}
+.hero .lede{max-width:34rem;margin:18px 0 0;font-size:1.1rem;color:var(--ink-soft)}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.ctl{display:flex;flex-direction:column;gap:6px;min-width:0}
+label,.lab{font-family:var(--mono);font-size:.74rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+select,input[type="text"],input[type="email"],input[type="url"],textarea{
+  width:100%;font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--rule);border-radius:3px;padding:11px 12px;min-height:46px
+}
+textarea{min-height:92px;resize:vertical}
+.pay{position:relative}
+.pay input{padding-left:26px;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.pay::before{content:"$";position:absolute;left:12px;top:50%;transform:translateY(-50%);font-family:var(--mono);color:var(--ink-soft)}
+
+/* the pay line */
+.sheet{margin-top:26px;background:var(--field);border:1px solid var(--rule);border-left:5px double var(--rule);border-radius:3px;padding:22px 22px 20px}
+.sheet-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
+.sheet-head h2{font-weight:500;font-size:1.05rem}
+.chip{font-family:var(--mono);font-size:.72rem;border:1px solid var(--rule);border-radius:99px;padding:2px 9px;color:var(--ink-soft)}
+.chip[hidden]{display:none}
+.line{position:relative;height:150px;margin:6px 34px 0}
+.line .band{position:absolute;top:74px;height:22px;background:var(--bar)}
+.line .axis{position:absolute;left:-34px;right:-34px;top:96px;border-top:2px solid var(--ink)}
+.line .t{position:absolute;top:66px;height:30px;border-left:1px solid var(--ink)}
+.line .t b{position:absolute;bottom:34px;left:0;transform:translateX(-50%);font-family:var(--mono);font-weight:500;font-size:.8rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.line .t i{position:absolute;top:38px;left:0;transform:translateX(-50%);font-style:normal;font-family:var(--mono);font-size:.7rem;color:var(--ink-soft);white-space:nowrap}
+.me{position:absolute;top:0;left:0;width:0;transition:left .5s cubic-bezier(.2,.8,.2,1)}
+.me svg{position:absolute;left:-13px;top:52px;width:34px;height:34px;overflow:visible}
+.me path{fill:none;stroke:var(--tick);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:0;animation:draw .7s ease-out .15s backwards}
+.me .tag{position:absolute;top:0;left:0;transform:translateX(-50%);white-space:nowrap;font-family:var(--mono);font-weight:600;font-size:.82rem;color:var(--ink);background:var(--field);padding:1px 6px;border:1px solid var(--tick);border-radius:3px}
+.me.left .tag{transform:translateX(-18px)}
+.me.right .tag{transform:translateX(calc(-100% + 18px))}
+@keyframes draw{from{stroke-dashoffset:60}}
+.axis-note{font-family:var(--mono);font-size:.7rem;color:var(--ink-soft);margin:0 0 2px}
+.verdict{margin:14px 0 0;font-size:1.12rem;max-width:44rem}
+.verdict strong{font-weight:600}
+.fine{font-size:.82rem;color:var(--ink-soft);margin:8px 0 0}
+
+/* sections */
+section{padding:44px 0;border-top:1px solid var(--rule)}
+.hero + section{margin-top:26px}
+section > h2{font-weight:800;font-size:clamp(1.6rem,4.4vw,2.3rem);letter-spacing:-.015em;line-height:1.05}
+section > p.intro{max-width:40rem;color:var(--ink-soft);margin:10px 0 0}
+
+/* table */
+.swipe{display:none;font-family:var(--mono);font-size:.72rem;color:var(--ink-soft);margin:0 0 8px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}
+.tabs button{font:inherit;font-size:.9rem;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:3px;padding:8px 12px;cursor:pointer;min-height:40px}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:3px;background:var(--field)}
+table{border-collapse:collapse;width:100%;min-width:660px;font-size:.92rem}
+th,td{padding:10px 14px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);border-bottom:2px solid var(--ink)}
+tbody tr:nth-child(odd){background:var(--bar)}
+tbody tr:nth-child(even),thead tr{background:var(--field)}
+th:first-child,td:first-child{position:sticky;left:0;background:inherit}
+tbody td{font-family:var(--mono);font-variant-numeric:tabular-nums}
+tbody td:first-child{font-family:var(--body)}
+tbody td.med{font-weight:600}
+tbody tr.sel td:first-child::before{content:"";display:inline-block;width:.5em;height:.85em;margin-right:.5em;border:solid var(--tick);border-width:0 3px 3px 0;transform:rotate(40deg) translateY(-2px)}
+tbody tr.wide td{border-top:1px solid var(--rule)}
+
+/* form */
+form{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:780px}
+.full{grid-column:1/-1}
+.opt{font-family:var(--mono);font-size:.7rem;text-transform:none;letter-spacing:0;color:var(--ink-soft)}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:.95rem}
+.agree input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--ink)}
+.agree label{font-family:var(--body);font-size:.95rem;letter-spacing:0;text-transform:none;color:var(--ink)}
+.go{font:inherit;font-family:var(--display);font-weight:800;font-size:1.05rem;color:var(--paper);background:var(--ink);border:0;border-radius:3px;padding:14px 22px;cursor:pointer;min-height:50px}
+.go[disabled]{opacity:.6;cursor:default}
+.msg{padding:12px 14px;border:1px solid var(--rule);border-left:5px double var(--tick);border-radius:3px;background:var(--field)}
+.msg[hidden]{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* answers */
+.qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;margin-top:24px}
+.qa h3{font-weight:800;font-size:1.08rem;margin-bottom:6px}
+.qa p{margin:0;color:var(--ink-soft);font-size:.96rem}
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;font-size:.82rem;color:var(--ink-soft)}
+footer p{margin:0 0 6px;max-width:52rem}
+
+@media (max-width:760px){
+  .swipe{display:block}
+  th,td{padding:10px 11px}
+  .controls,.qa{grid-template-columns:1fr}
+  form{grid-template-columns:1fr}
+  .hero{padding-top:30px}
+  .sheet{padding:18px 14px 16px}
+  .line{margin:6px 26px 0}
+  .line .axis{left:-26px;right:-26px}
+  .line .t b{font-size:.72rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .me{transition:none}
+  .me path{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <span class="name">California Accounting Pay</span>
+  <span class="promise">Free for accountants. Employers pay us, never you.</span>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Find your <span>line.</span></h1>
+  <p class="lede">See where your pay sits among accountants and finance staff in your part of California, using government wage data.</p>
+
+  <div class="controls">
+    <div class="ctl">
+      <label for="area">Where you work</label>
+      <select id="area"></select>
+    </div>
+    <div class="ctl">
+      <label for="occ">Your kind of job</label>
+      <select id="occ"></select>
+    </div>
+    <div class="ctl">
+      <label for="pay">Your yearly pay before tax</label>
+      <div class="pay"><input id="pay" type="text" inputmode="numeric" autocomplete="off" value="90,000"></div>
+    </div>
+  </div>
+
+  <div class="sheet" aria-live="polite">
+    <div class="sheet-head">
+      <h2 id="sheet-title"></h2>
+      <span class="chip" id="example-chip">Example figure: type your own</span>
+    </div>
+    <div class="line" id="line" role="img" aria-labelledby="verdict"></div>
+    <p class="axis-note">Left to right: share of people in this job who earn less.</p>
+    <p class="verdict" id="verdict"></p>
+    <p class="fine" id="occ-note"></p>
+  </div>
+</div>
+
+<section id="table">
+  <h2>The full California pay table</h2>
+  <p class="intro">Yearly wages by area. The row for your area carries the red tick.</p>
+  <div class="tabs" id="tabs" role="group" aria-label="Job category"></div>
+  <p class="swipe">Slide the table sideways to see every column.</p>
+  <div class="scroll">
+    <table>
+      <thead>
+        <tr><th scope="col">Area</th><th scope="col">Bottom 10%</th><th scope="col">Lower quarter</th><th scope="col">Median</th><th scope="col">Upper quarter</th><th scope="col">Top 10%</th><th scope="col">People employed</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="fine">"Bottom 10%" means one in ten people earns less than this figure; "top 10%" means one in ten earns more.</p>
+</section>
+
+<section id="join">
+  <h2>Tell us what would make you move</h2>
+  <p class="intro">Two minutes. When a California role matches what you're after, we email you. Nothing goes to an employer until you say yes to that employer.</p>
+
+  <form id="intake" novalidate>
+    <div class="ctl full">
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <div class="ctl">
+      <label for="f-employer">Where you work now</label>
+      <select id="f-employer" name="employer_type" required>
+        <option value="">Choose one</option>
+        <option>Big 4 firm</option>
+        <option>National or regional accounting firm</option>
+        <option>Local accounting firm</option>
+        <option>Company (not an accounting firm)</option>
+        <option>Government or nonprofit</option>
+        <option>Not working now</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-level">Current level</label>
+      <select id="f-level" name="level" required>
+        <option value="">Choose one</option>
+        <option>Staff or associate</option>
+        <option>Senior</option>
+        <option>Supervisor or manager</option>
+        <option>Senior manager or director</option>
+        <option>Controller, VP or CFO</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-specialty">Main specialty</label>
+      <select id="f-specialty" name="specialty" required>
+        <option value="">Choose one</option>
+        <option>Audit</option>
+        <option>Tax</option>
+        <option>General accounting and month-end close</option>
+        <option>Financial reporting</option>
+        <option>Financial planning and analysis</option>
+        <option>Internal audit</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-years">Years of experience</label>
+      <select id="f-years" name="years" required>
+        <option value="">Choose one</option>
+        <option>Under 2</option>
+        <option>2 to 4</option>
+        <option>5 to 8</option>
+        <option>9 to 15</option>
+        <option>Over 15</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-cpa">CPA status</label>
+      <select id="f-cpa" name="cpa" required>
+        <option value="">Choose one</option>
+        <option>Licensed</option>
+        <option>Passed all exam sections, not yet licensed</option>
+        <option>Sitting for exams</option>
+        <option>Not pursuing</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-where">Where you're based</label>
+      <select id="f-where" name="location" required>
+        <option value="">Choose one</option>
+        <option>San Diego</option>
+        <option>Los Angeles or Orange County</option>
+        <option>Bay Area</option>
+        <option>Sacramento</option>
+        <option>Inland Empire</option>
+        <option>Elsewhere in California</option>
+        <option>Outside California</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-pay-now">Current base pay</label>
+      <select id="f-pay-now" name="pay_now" required></select>
+    </div>
+    <div class="ctl">
+      <label for="f-pay-want">Pay that would make you move</label>
+      <select id="f-pay-want" name="pay_wanted" required></select>
+    </div>
+    <div class="ctl">
+      <label for="f-when">How soon you'd consider a new role</label>
+      <select id="f-when" name="timing" required>
+        <option value="">Choose one</option>
+        <option>Now</option>
+        <option>Within 3 months</option>
+        <option>Within 6 months</option>
+        <option>Just watching</option>
+      </select>
+    </div>
+    <div class="ctl">
+      <label for="f-setup">Work setup <span class="opt">(optional)</span></label>
+      <select id="f-setup" name="work_setup">
+        <option value="">No preference</option>
+        <option>On-site is fine</option>
+        <option>Hybrid</option>
+        <option>Remote only</option>
+      </select>
+    </div>
+    <div class="ctl full">
+      <label for="f-next">What you'd want next <span class="opt">(optional)</span></label>
+      <select id="f-next" name="next_role">
+        <option value="">Not sure yet</option>
+        <option>Company accounting</option>
+        <option>Financial planning and analysis</option>
+        <option>A different public accounting firm</option>
+        <option>In-house tax</option>
+        <option>Controller track</option>
+      </select>
+    </div>
+    <div class="ctl full">
+      <label for="f-linkedin">LinkedIn profile link <span class="opt">(optional)</span></label>
+      <input id="f-linkedin" name="linkedin" type="url" autocomplete="url" placeholder="https://www.linkedin.com/in/">
+    </div>
+    <div class="ctl full">
+      <label for="f-notes">Anything a recruiter should know <span class="opt">(optional)</span></label>
+      <textarea id="f-notes" name="notes"></textarea>
+    </div>
+    <div class="hp" aria-hidden="true">
+      <label for="f-company">Company</label>
+      <input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="agree full">
+      <input id="f-agree" name="agree" type="checkbox" required>
+      <label for="f-agree">Email me about roles that match. Don't share my details with any employer unless I say yes to that employer.</label>
+    </div>
+    <div class="full">
+      <button class="go" id="send" type="submit">Put me on the list</button>
+    </div>
+    <p class="msg full" id="form-msg" role="status" hidden></p>
+  </form>
+</section>
+
+<section id="answers">
+  <h2>Straight answers</h2>
+  <div class="qa">
+    <div>
+      <h3>Does this cost me anything?</h3>
+      <p>No. An employer pays a fee when it hires someone we introduced. You are never charged, at any stage.</p>
+    </div>
+    <div>
+      <h3>Who sees my details?</h3>
+      <p>Only us. Before any introduction we email you the employer's name and the role, and nothing is sent unless you reply yes.</p>
+    </div>
+    <div>
+      <h3>Where do the numbers come from?</h3>
+      <p>The US Bureau of Labor Statistics wage survey for May 2025. It counts wages only, with no bonuses or stock, and it groups whole job categories, so it can't tell a senior from a staff accountant.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Wage figures: US Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025. This site is not affiliated with the Bureau.</p>
+  <p>The pay checker estimates your position from five published pay points for each job and area, so treat it as approximate.</p>
+</footer>
+</div>
+
+<script>
+/* Where the sign-up form sends its answers. Leave empty and the form runs in preview mode and saves nothing.
+   Set it to the address your form service gives you (any service that accepts a JSON POST). */
+const FORM_ENDPOINT = "";
+
+const DATA = {"occupations":[{"id":"acct","label":"Accountants and auditors","plural":"accountants and auditors","note":"This category covers accountants and auditors at every level, in accounting firms and in companies."},{"id":"fin","label":"Financial managers","plural":"financial managers","note":"This category includes controllers and finance directors, along with other finance management jobs such as bank branch managers."},{"id":"ana","label":"Financial and investment analysts","plural":"financial and investment analysts","note":"This category covers company financial planning and analysis roles along with investment analysts."},{"id":"bud","label":"Budget analysts","plural":"budget analysts","note":"A small category: fewer than 5,000 people in California."}],"areas":[{"id":"sd","label":"San Diego"},{"id":"la","label":"Los Angeles and Orange County"},{"id":"sf","label":"San Francisco and Oakland"},{"id":"sj","label":"San Jose"},{"id":"sac","label":"Sacramento"},{"id":"riv","label":"Riverside and San Bernardino"},{"id":"ca","label":"California (statewide)"}],"tableOrder":["sj","sf","sd","la","sac","riv","ca","us"],"rows":{"acct|us":{"emp":1449500,"p10":56020,"p25":67020,"p50":83680,"p75":109810,"p90":144090},"fin|us":{"emp":841710,"p10":94310,"p25":125490,"p50":166570,"p75":219980,"p90":323270},"ana|us":{"emp":361980,"p10":63720,"p25":79290,"p50":102740,"p75":133340,"p90":180860},"bud|us":{"emp":47160,"p10":62250,"p25":75320,"p50":91640,"p75":114220,"p90":136660},"acct|ca":{"emp":175360,"p10":61770,"p25":75810,"p50":97050,"p75":125850,"p90":160520},"fin|ca":{"emp":93310,"p10":101820,"p25":136030,"p50":180770,"p75":269990,"p90":341670},"ana|ca":{"emp":45380,"p10":72840,"p25":86440,"p50":109110,"p75":146840,"p90":198280},"bud|ca":{"emp":4160,"p10":69170,"p25":80860,"p50":99520,"p75":129140,"p90":149650},"acct|la":{"emp":70640,"p10":60310,"p25":74060,"p50":94360,"p75":122290,"p90":154630},"fin|la":{"emp":34480,"p10":102360,"p25":136100,"p50":175310,"p75":251430,"p90":337680},"ana|la":{"emp":19600,"p10":67500,"p25":82990,"p50":102260,"p75":134150,"p90":181190},"bud|la":{"emp":1070,"p10":64930,"p25":79520,"p50":96870,"p75":121210,"p90":141050},"acct|sd":{"emp":13450,"p10":62520,"p25":76690,"p50":96340,"p75":125190,"p90":157720},"fin|sd":{"emp":7350,"p10":100950,"p25":133960,"p50":174210,"p75":235400,"p90":326930},"ana|sd":{"emp":3830,"p10":66830,"p25":81400,"p50":106040,"p75":131860,"p90":173670},"bud|sd":{"emp":290,"p10":73960,"p25":82450,"p50":107010,"p75":134580,"p90":149800},"acct|sf":{"emp":25170,"p10":73420,"p25":88820,"p50":110730,"p75":143590,"p90":180060},"fin|sf":{"emp":17040,"p10":123280,"p25":166790,"p50":216150,"p75":314940,"p90":356070},"ana|sf":{"emp":9910,"p10":82570,"p25":97490,"p50":130520,"p75":166350,"p90":217160},"bud|sf":{"emp":760,"p10":78800,"p25":88240,"p50":117360,"p75":137330,"p90":169380},"acct|sj":{"emp":13180,"p10":78440,"p25":96430,"p50":121700,"p75":156700,"p90":196890},"fin|sj":{"emp":7970,"p10":134010,"p25":176900,"p50":225280,"p75":327840,"p90":447580},"ana|sj":{"emp":3880,"p10":93190,"p25":121920,"p50":144910,"p75":179150,"p90":220280},"bud|sj":{"emp":340,"p10":86000,"p25":95270,"p50":131730,"p75":161620,"p90":171270},"acct|sac":{"emp":13170,"p10":61350,"p25":74550,"p50":92110,"p75":108950,"p90":131840},"fin|sac":{"emp":4840,"p10":96990,"p25":126590,"p50":163090,"p75":212610,"p90":304580},"ana|sac":{"emp":1590,"p10":74170,"p25":83310,"p50":103980,"p75":131290,"p90":177470},"bud|sac":{"emp":500,"p10":70250,"p25":80790,"p50":95620,"p75":122780,"p90":143500},"acct|riv":{"emp":9240,"p10":57260,"p25":69840,"p50":83920,"p75":105580,"p90":135140},"fin|riv":{"emp":4120,"p10":89080,"p25":120130,"p50":160230,"p75":208880,"p90":283940},"ana|riv":{"emp":1050,"p10":65640,"p25":80690,"p50":101150,"p75":126680,"p90":170390},"bud|riv":{"emp":320,"p10":61590,"p25":72310,"p50":87860,"p75":113630,"p90":133890}}};
+
+const $ = id => document.getElementById(id);
+const usd = n => "$" + Math.round(n).toLocaleString("en-US");
+const kusd = n => "$" + Math.round(n / 1000) + "k";
+const row = (occ, area) => DATA.rows[occ + "|" + area];
+const occOf = id => DATA.occupations.find(o => o.id === id);
+const areaOf = id => DATA.areas.find(a => a.id === id);
+
+const state = { area: "sd", occ: "acct", pay: 90000, touched: false };
+
+/* Position on the line: the estimated share of people earning less, 0 to 100. */
+function place(pay, r) {
+  const pts = [[10, r.p10], [25, r.p25], [50, r.p50], [75, r.p75], [90, r.p90]];
+  if (pay < r.p10) return { side: "low", x: 5 };
+  if (pay >= r.p90) return { side: "high", x: 95 };
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [pa, va] = pts[i], [pb, vb] = pts[i + 1];
+    if (pay < vb) {
+      const pct = pa + (pay - va) / (vb - va) * (pb - pa);
+      return { side: "mid", x: pct, pct: Math.round(pct) };
+    }
+  }
+  return { side: "high", x: 95 };
+}
+
+function buildLine() {
+  const ticks = [[10, "10%"], [25, "25%"], [50, "Median"], [75, "75%"], [90, "90%"]];
+  const line = $("line");
+  line.innerHTML =
+    '<div class="band" style="left:25%;width:50%"></div><div class="axis"></div>' +
+    ticks.map(([p, name]) => '<div class="t" style="left:' + p + '%"><b data-p="' + p + '"></b><i>' + name + '</i></div>').join("") +
+    '<div class="me" id="me"><span class="tag" id="me-tag"></span>' +
+    '<svg viewBox="0 0 34 34" aria-hidden="true"><path d="M4 20 L13 30 L31 5"/></svg></div>';
+}
+
+function render() {
+  const r = row(state.occ, state.area), occ = occOf(state.occ), area = areaOf(state.area);
+  $("sheet-title").textContent = occ.label + " in " + area.label;
+  $("occ-note").textContent = occ.note;
+  $("example-chip").hidden = state.touched;
+  const vals = { 10: r.p10, 25: r.p25, 50: r.p50, 75: r.p75, 90: r.p90 };
+  $("line").querySelectorAll("b").forEach(b => { b.textContent = kusd(vals[b.dataset.p]); });
+
+  const me = $("me"), verdict = $("verdict");
+  if (!state.pay) {
+    me.style.display = "none";
+    verdict.textContent = "Type your yearly pay above to see where it sits. The middle earner here makes " + usd(r.p50) + ".";
+  } else {
+    const pos = place(state.pay, r);
+    me.style.display = "";
+    me.style.left = pos.x + "%";
+    me.className = "me" + (pos.x < 18 ? " left" : pos.x > 82 ? " right" : "");
+    $("me-tag").textContent = "You: " + usd(state.pay);
+    const who = occ.plural + " in " + area.label, diff = state.pay - r.p50;
+    let s;
+    if (pos.side === "low") s = "<strong>Fewer than 1 in 10</strong> " + who + " earn less than " + usd(state.pay) + ".";
+    else if (pos.side === "high") s = "<strong>More than 9 in 10</strong> " + who + " earn less than " + usd(state.pay) + ".";
+    else s = "<strong>About " + pos.pct + "%</strong> of " + who + " earn less than " + usd(state.pay) + ".";
+    if (diff < 0) s += " That is " + usd(-diff) + " below the median of " + usd(r.p50) + ".";
+    else if (diff > 0) s += " That is " + usd(diff) + " above the median of " + usd(r.p50) + ".";
+    else s += " That is exactly the median.";
+    verdict.innerHTML = s;
+  }
+
+  $("tabs").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.occ === state.occ)));
+  $("rows").innerHTML = DATA.tableOrder.map(id => {
+    const a = id === "us" ? { label: "United States" } : areaOf(id), x = row(state.occ, id);
+    const cls = [id === state.area ? "sel" : "", id === "ca" ? "wide" : ""].join(" ").trim();
+    return '<tr class="' + cls + '"><td>' + a.label + "</td><td>" + usd(x.p10) + "</td><td>" + usd(x.p25) + '</td><td class="med">' + usd(x.p50) +
+      "</td><td>" + usd(x.p75) + "</td><td>" + usd(x.p90) + "</td><td>" + x.emp.toLocaleString("en-US") + "</td></tr>";
+  }).join("");
+}
+
+function start(saved) {
+  $("area").innerHTML = DATA.areas.map(a => '<option value="' + a.id + '">' + a.label + "</option>").join("");
+  $("occ").innerHTML = DATA.occupations.map(o => '<option value="' + o.id + '">' + o.label + "</option>").join("");
+  $("tabs").innerHTML = DATA.occupations.map(o => '<button type="button" data-occ="' + o.id + '">' + o.label + "</button>").join("");
+
+  const bands = ['<option value="">Choose one</option>', "<option>Under $60,000</option>"];
+  for (let v = 60; v < 250; v += 10) bands.push("<option>$" + v + ",000 to $" + (v + 9) + ",999</option>");
+  bands.push("<option>$250,000 or more</option>");
+  $("f-pay-now").innerHTML = $("f-pay-want").innerHTML = bands.join("");
+
+  if (saved && saved.state) Object.assign(state, saved.state);
+  if (saved && saved.form) for (const [id, v] of Object.entries(saved.form)) {
+    const el = $(id); if (!el) continue;
+    if (el.type === "checkbox") el.checked = !!v; else el.value = v;
+  }
+  $("area").value = state.area; $("occ").value = state.occ;
+  $("pay").value = state.pay ? state.pay.toLocaleString("en-US") : "";
+
+  buildLine();
+  render();
+
+  $("area").addEventListener("change", e => { state.area = e.target.value; render(); });
+  $("occ").addEventListener("change", e => { state.occ = e.target.value; render(); });
+  $("tabs").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    state.occ = b.dataset.occ; $("occ").value = state.occ; render();
+  });
+  $("pay").addEventListener("input", e => {
+    const digits = e.target.value.replace(/[^0-9]/g, "").slice(0, 7);
+    state.pay = digits ? parseInt(digits, 10) : 0;
+    state.touched = true;
+    e.target.value = digits ? state.pay.toLocaleString("en-US") : "";
+    render();
+  });
+  $("intake").addEventListener("submit", send);
+}
+
+function say(text) { const m = $("form-msg"); m.textContent = text; m.hidden = false; m.scrollIntoView({ block: "nearest" }); }
+
+async function send(e) {
+  e.preventDefault();
+  const form = e.target;
+  const missing = [...form.querySelectorAll("[required]")].filter(el => el.type === "checkbox" ? !el.checked : !el.value.trim());
+  if (missing.length) {
+    missing[0].focus();
+    const lab = form.querySelector('label[for="' + missing[0].id + '"]');
+    say(missing[0].type === "checkbox" ? "Tick the box at the bottom so we know we may email you." : "One answer is missing: " + lab.childNodes[0].textContent.trim() + ".");
+    return;
+  }
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("f-email").value.trim())) { $("f-email").focus(); say("That email address doesn't look complete. Check it and try again."); return; }
+  if ($("f-company").value) return; /* filled only by bots */
+
+  const answers = Object.fromEntries(new FormData(form).entries());
+  delete answers.company;
+  answers.checker_area = areaOf(state.area).label;
+  answers.checker_job = occOf(state.occ).label;
+
+  if (!FORM_ENDPOINT) { say("Preview only: this form isn't connected yet, so nothing was saved or sent."); return; }
+  const btn = $("send"); btn.disabled = true;
+  try {
+    const res = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(answers) });
+    if (!res.ok) throw new Error(String(res.status));
+    form.reset();
+    say("You're on the list. We'll email you when a role matches, and only then.");
+  } catch (err) {
+    say("That didn't go through, and nothing was saved. Check your connection and press the button again.");
+  } finally { btn.disabled = false; }
+}
+
+function snapshot() {
+  const form = {};
+  document.querySelectorAll("#intake [id]").forEach(el => {
+    if (!("value" in el) || el.id === "send") return;
+    form[el.id] = el.type === "checkbox" ? el.checked : el.value;
+  });
+  return { state, form };
+}
+window.claude?.hot?.snapshot?.(snapshot);
+if (window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
+</script>
+</body>
+</html>
