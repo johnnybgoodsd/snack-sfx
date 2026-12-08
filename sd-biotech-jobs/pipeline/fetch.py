@@ -28,6 +28,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -36,7 +37,7 @@ UA = "sd-jobs-aggregator/0.1"
 SEC_CONTACT = os.environ.get("SEC_CONTACT", "").strip()
 _ca = os.environ.get("SSL_CERT_FILE") or ("/root/.ccr/ca-bundle.crt" if os.path.exists("/root/.ccr/ca-bundle.crt") else None)
 CTX = ssl.create_default_context(cafile=_ca)
-TODAY = dt.date.today()
+TODAY = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date()  # the site's day is San Diego's day
 
 
 def get(url, ua=UA, tries=6):

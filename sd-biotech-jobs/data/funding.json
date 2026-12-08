@@ -13,7 +13,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1732150/000173215026000003/",
-  "days_ago": 4,
+  "days_ago": 3,
   "amount_sold": 36797740,
   "amount_offered": 47750380,
   "industry": "Other"
@@ -32,7 +32,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1748143/000174814326000002/",
-  "days_ago": 5,
+  "days_ago": 4,
   "amount_sold": 16009996,
   "amount_offered": 16009996,
   "industry": "Other Health Care"
@@ -51,7 +51,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2168047/000123191926001665/",
-  "days_ago": 6,
+  "days_ago": 5,
   "amount_sold": 15000000,
   "amount_offered": 15000000,
   "industry": "Other Health Care"
@@ -70,7 +70,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2023638/000202363826000003/",
-  "days_ago": 7,
+  "days_ago": 6,
   "amount_sold": 4000000,
   "amount_offered": 5000000,
   "industry": "Biotechnology"
@@ -89,7 +89,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/",
-  "days_ago": 11,
+  "days_ago": 10,
   "amount_sold": 2140260,
   "amount_offered": 26555869,
   "industry": "Biotechnology"
@@ -108,7 +108,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2159946/000215994626000001/",
-  "days_ago": 13,
+  "days_ago": 12,
   "amount_sold": 4680000,
   "amount_offered": 4680000,
   "industry": "Other Technology"
@@ -127,7 +127,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2162498/000216249826000001/",
-  "days_ago": 14,
+  "days_ago": 13,
   "amount_sold": 0,
   "amount_offered": 5150000,
   "industry": "Insurance"
@@ -146,7 +146,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2166927/000216692726000001/",
-  "days_ago": 14,
+  "days_ago": 13,
   "amount_sold": 250000,
   "amount_offered": 11905000,
   "industry": "Other"
@@ -165,7 +165,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1737271/000173727126000001/",
-  "days_ago": 15,
+  "days_ago": 14,
   "amount_sold": 41266720,
   "amount_offered": 56366841,
   "industry": "Other Technology"
@@ -184,7 +184,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2166021/000216602126000001/",
-  "days_ago": 18,
+  "days_ago": 17,
   "amount_sold": 45000,
   "amount_offered": 100000,
   "industry": "Other Health Care"
@@ -203,7 +203,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2131889/000213188926000002/",
-  "days_ago": 19,
+  "days_ago": 18,
   "amount_sold": 250000,
   "amount_offered": null,
   "industry": "Other"
@@ -222,7 +222,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000123191926001602/",
-  "days_ago": 20,
+  "days_ago": 19,
   "amount_sold": 5000000,
   "amount_offered": 25000000,
   "industry": "Biotechnology"
@@ -241,7 +241,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2160846/000216084626000001/",
-  "days_ago": 25,
+  "days_ago": 24,
   "amount_sold": 1899998,
   "amount_offered": 2500000,
   "industry": "Other Technology"
@@ -260,7 +260,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2002904/000200290426000004/",
-  "days_ago": 26,
+  "days_ago": 25,
   "amount_sold": 95000,
   "amount_offered": 95000,
   "industry": "Biotechnology"
@@ -279,7 +279,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1930994/000193099426000001/",
-  "days_ago": 32,
+  "days_ago": 31,
   "amount_sold": 280000,
   "amount_offered": 1000000,
   "industry": "Biotechnology"
@@ -298,7 +298,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2160224/000216022426000002/",
-  "days_ago": 32,
+  "days_ago": 31,
   "amount_sold": 50000,
   "amount_offered": 50000,
   "industry": "Other Health Care"
@@ -317,7 +317,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2157133/000215713326000001/",
-  "days_ago": 34,
+  "days_ago": 33,
   "amount_sold": 2941600,
   "amount_offered": 4000000,
   "industry": "Retailing"
@@ -336,7 +336,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1791860/000179186026000001/",
-  "days_ago": 46,
+  "days_ago": 45,
   "amount_sold": 110000,
   "amount_offered": 3000000,
   "industry": "Other Health Care"
@@ -355,7 +355,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2082025/000143774926033251/",
-  "days_ago": 47,
+  "days_ago": 46,
   "amount_sold": 3000000,
   "amount_offered": 3000000,
   "industry": "Other Technology"
@@ -374,7 +374,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1892786/000189278626000001/",
-  "days_ago": 48,
+  "days_ago": 47,
   "amount_sold": 5115268,
   "amount_offered": 8000000,
   "industry": "Other"
@@ -393,7 +393,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2160768/000216076826000001/",
-  "days_ago": 50,
+  "days_ago": 49,
   "amount_sold": 750000,
   "amount_offered": 2250000,
   "industry": "Biotechnology"
@@ -412,7 +412,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2061566/000206156626000001/",
-  "days_ago": 54,
+  "days_ago": 53,
   "amount_sold": 8300000,
   "amount_offered": 8300000,
   "industry": "Other Technology"
@@ -431,7 +431,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2158000/000149315226046112/",
-  "days_ago": 62,
+  "days_ago": 61,
   "amount_sold": 100000,
   "amount_offered": 1000000,
   "industry": "Pharmaceuticals"
@@ -450,7 +450,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2088412/000208841226000001/",
-  "days_ago": 67,
+  "days_ago": 66,
   "amount_sold": 277559,
   "amount_offered": 617737,
   "industry": "Other Technology"
@@ -469,7 +469,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1932050/000193205026000002/",
-  "days_ago": 70,
+  "days_ago": 69,
   "amount_sold": 11439990,
   "amount_offered": 11944990,
   "industry": "Biotechnology"
@@ -488,7 +488,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1793573/000179357326000002/",
-  "days_ago": 75,
+  "days_ago": 74,
   "amount_sold": 170000000,
   "amount_offered": null,
   "industry": "REITS and Finance"
@@ -507,7 +507,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2156247/000123191926001219/",
-  "days_ago": 76,
+  "days_ago": 75,
   "amount_sold": 50000000,
   "amount_offered": 50000000,
   "industry": "Biotechnology"
@@ -526,7 +526,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2155133/000215513326000001/",
-  "days_ago": 81,
+  "days_ago": 80,
   "amount_sold": 25000,
   "amount_offered": 15000000,
   "industry": "Telecommunications"
@@ -545,7 +545,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1716191/000171619126000003/",
-  "days_ago": 84,
+  "days_ago": 83,
   "amount_sold": 1000000,
   "amount_offered": 1000000,
   "industry": "Other Real Estate"
@@ -564,7 +564,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2027716/000202771626000001/",
-  "days_ago": 84,
+  "days_ago": 83,
   "amount_sold": 2208750,
   "amount_offered": 3000000,
   "industry": "Other Health Care"
@@ -583,7 +583,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1813688/000181368826000003/",
-  "days_ago": 88,
+  "days_ago": 87,
   "amount_sold": 14000000,
   "amount_offered": 14500000,
   "industry": "Biotechnology"
@@ -602,7 +602,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000199703826000002/",
-  "days_ago": 90,
+  "days_ago": 89,
   "amount_sold": 65965000,
   "amount_offered": 66500000,
   "industry": "Biotechnology"
@@ -621,7 +621,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000088/",
-  "days_ago": 95,
+  "days_ago": 94,
   "amount_sold": 25000000,
   "amount_offered": 150000000,
   "industry": "Biotechnology"
@@ -640,7 +640,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2152948/000215294826000002/",
-  "days_ago": 97,
+  "days_ago": 96,
   "amount_sold": 100000,
   "amount_offered": 1500000,
   "industry": "Computers"
@@ -659,7 +659,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2127436/000212743626000002/",
-  "days_ago": 97,
+  "days_ago": 96,
   "amount_sold": 25000,
   "amount_offered": 1500000,
   "industry": "Biotechnology"
@@ -678,7 +678,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2152019/000215201926000001/",
-  "days_ago": 104,
+  "days_ago": 103,
   "amount_sold": 25000,
   "amount_offered": 200000,
   "industry": "Other Technology"
@@ -697,7 +697,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226039295/",
-  "days_ago": 110,
+  "days_ago": 109,
   "amount_sold": 12375054,
   "amount_offered": 12375054,
   "industry": "Biotechnology"
@@ -716,7 +716,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226039439/",
-  "days_ago": 110,
+  "days_ago": 109,
   "amount_sold": 77200000,
   "amount_offered": 77200000,
   "industry": "Other Health Care"
@@ -735,7 +735,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2072119/000089225126000115/",
-  "days_ago": 112,
+  "days_ago": 111,
   "amount_sold": 135343,
   "amount_offered": 1875000,
   "industry": "Other Health Care"
@@ -754,7 +754,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2150891/000215089126000001/",
-  "days_ago": 112,
+  "days_ago": 111,
   "amount_sold": 925000,
   "amount_offered": 1200000,
   "industry": "Biotechnology"
@@ -773,7 +773,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2055053/000205505326000003/",
-  "days_ago": 118,
+  "days_ago": 117,
   "amount_sold": 8902204,
   "amount_offered": 10402704,
   "industry": "Pharmaceuticals"
@@ -792,7 +792,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2144112/000214411226000002/",
-  "days_ago": 119,
+  "days_ago": 118,
   "amount_sold": 13382776,
   "amount_offered": 13382776,
   "industry": "Other Technology"
@@ -811,7 +811,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2029240/000123191926000849/",
-  "days_ago": 120,
+  "days_ago": 119,
   "amount_sold": 40226932,
   "amount_offered": 40226932,
   "industry": "Biotechnology"
@@ -830,7 +830,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2014714/000201471426000005/",
-  "days_ago": 124,
+  "days_ago": 123,
   "amount_sold": 1843000,
   "amount_offered": 1843000,
   "industry": "Other Health Care"
@@ -849,7 +849,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2141440/000214144026000001/",
-  "days_ago": 127,
+  "days_ago": 126,
   "amount_sold": 833225,
   "amount_offered": 1699500,
   "industry": "Other Energy"
@@ -868,7 +868,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2147452/000214745226000001/",
-  "days_ago": 127,
+  "days_ago": 126,
   "amount_sold": 500000,
   "amount_offered": 500000,
   "industry": "Other Technology"
@@ -887,7 +887,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2148431/000214843126000001/",
-  "days_ago": 130,
+  "days_ago": 129,
   "amount_sold": 0,
   "amount_offered": 200000,
   "industry": "Other"
@@ -906,7 +906,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1629564/000162956426000002/",
-  "days_ago": 133,
+  "days_ago": 132,
   "amount_sold": 30439738,
   "amount_offered": 50015700,
   "industry": "Biotechnology"
@@ -925,7 +925,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2143359/000214335926000001/",
-  "days_ago": 134,
+  "days_ago": 133,
   "amount_sold": 10000,
   "amount_offered": 250000,
   "industry": "Other Technology"
@@ -944,7 +944,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1972845/000197284526000001/",
-  "days_ago": 138,
+  "days_ago": 137,
   "amount_sold": 3267467,
   "amount_offered": 5999928,
   "industry": "Other Health Care"
@@ -963,7 +963,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2145244/000214524426000001/",
-  "days_ago": 140,
+  "days_ago": 139,
   "amount_sold": 8411219,
   "amount_offered": 10411219,
   "industry": "Biotechnology"
@@ -982,7 +982,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2040548/000204054826000001/",
-  "days_ago": 141,
+  "days_ago": 140,
   "amount_sold": 6590000,
   "amount_offered": 15000000,
   "industry": "Other Energy"
@@ -1001,7 +1001,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2145708/000214570826000001/",
-  "days_ago": 145,
+  "days_ago": 144,
   "amount_sold": 2818079,
   "amount_offered": 4253094,
   "industry": "Biotechnology"
@@ -1020,7 +1020,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1705381/000170538126000006/",
-  "days_ago": 152,
+  "days_ago": 151,
   "amount_sold": 11856325,
   "amount_offered": 15000000,
   "industry": "Pharmaceuticals"
@@ -1039,7 +1039,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2143996/000214399626000001/",
-  "days_ago": 153,
+  "days_ago": 152,
   "amount_sold": 675000,
   "amount_offered": 2000000,
   "industry": "Biotechnology"
@@ -1058,7 +1058,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1579451/000157945126000005/",
-  "days_ago": 161,
+  "days_ago": 160,
   "amount_sold": 3725001,
   "amount_offered": 3725001,
   "industry": "Other"
@@ -1077,7 +1077,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2093846/000209384626000001/",
-  "days_ago": 161,
+  "days_ago": 160,
   "amount_sold": 720000,
   "amount_offered": 1800000,
   "industry": "Other Technology"
@@ -1096,7 +1096,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2008372/000200837226000002/",
-  "days_ago": 165,
+  "days_ago": 164,
   "amount_sold": 19112746,
   "amount_offered": 24999999,
   "industry": "Biotechnology"
@@ -1115,7 +1115,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2141626/000214162626000001/",
-  "days_ago": 166,
+  "days_ago": 165,
   "amount_sold": 500000,
   "amount_offered": 8000000,
   "industry": "Other Technology"
@@ -1134,7 +1134,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1822585/000182258526000003/",
-  "days_ago": 166,
+  "days_ago": 165,
   "amount_sold": 250000,
   "amount_offered": 3000000,
   "industry": "Other"
@@ -1153,7 +1153,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2128404/000212840426000001/",
-  "days_ago": 167,
+  "days_ago": 166,
   "amount_sold": 607000,
   "amount_offered": 607000,
   "industry": "Other Health Care"
@@ -1172,7 +1172,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1970102/000197010226000008/",
-  "days_ago": 168,
+  "days_ago": 167,
   "amount_sold": 5479887,
   "amount_offered": 5479887,
   "industry": "Other Technology"
@@ -1191,7 +1191,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1671748/000167174826000003/",
-  "days_ago": 169,
+  "days_ago": 168,
   "amount_sold": 30300008,
   "amount_offered": 30300008,
   "industry": "Other"
@@ -1210,7 +1210,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1859067/000185906726000006/",
-  "days_ago": 173,
+  "days_ago": 172,
   "amount_sold": 19471354,
   "amount_offered": 27049354,
   "industry": "Biotechnology"
@@ -1229,7 +1229,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2139812/000213471826000046/",
-  "days_ago": 180,
+  "days_ago": 179,
   "amount_sold": 275000,
   "amount_offered": 1000000,
   "industry": "Other Technology"
@@ -1248,7 +1248,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1829522/000182952226000003/",
-  "days_ago": 186,
+  "days_ago": 185,
   "amount_sold": 6000000,
   "amount_offered": 20000000,
   "industry": "Biotechnology"
@@ -1267,7 +1267,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2045979/000204597926000002/",
-  "days_ago": 188,
+  "days_ago": 187,
   "amount_sold": 4718586,
   "amount_offered": 4718586,
   "industry": "Other Health Care"
@@ -1286,7 +1286,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1478263/000147826326000003/",
-  "days_ago": 190,
+  "days_ago": 189,
   "amount_sold": 3138080,
   "amount_offered": null,
   "industry": "Other"
@@ -1305,7 +1305,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2136217/000213621726000001/",
-  "days_ago": 194,
+  "days_ago": 193,
   "amount_sold": 1000000,
   "amount_offered": 1000000,
   "industry": "Other Technology"
@@ -1324,7 +1324,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1966781/000196678126000003/",
-  "days_ago": 195,
+  "days_ago": 194,
   "amount_sold": 6549990,
   "amount_offered": 9999998,
   "industry": "Other Technology"
@@ -1343,7 +1343,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2132841/000213284126000002/",
-  "days_ago": 208,
+  "days_ago": 207,
   "amount_sold": 60000,
   "amount_offered": 250000,
   "industry": "Biotechnology"
@@ -1362,7 +1362,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1715630/000181455426000090/",
-  "days_ago": 210,
+  "days_ago": 209,
   "amount_sold": 175000,
   "amount_offered": 500000,
   "industry": "Other Technology"
@@ -1381,7 +1381,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2133474/000213347426000001/",
-  "days_ago": 211,
+  "days_ago": 210,
   "amount_sold": 200000,
   "amount_offered": 200000,
   "industry": "Other"
@@ -1400,7 +1400,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1782348/000178234826000006/",
-  "days_ago": 214,
+  "days_ago": 213,
   "amount_sold": 2160000,
   "amount_offered": 8000000,
   "industry": "Biotechnology"
@@ -1419,7 +1419,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226021452/",
-  "days_ago": 216,
+  "days_ago": 215,
   "amount_sold": 678000,
   "amount_offered": 750000,
   "industry": "Other"
@@ -1438,7 +1438,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2133316/000213331626000001/",
-  "days_ago": 217,
+  "days_ago": 216,
   "amount_sold": 30000,
   "amount_offered": null,
   "industry": "Other Technology"
@@ -1457,7 +1457,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2129277/000212927726000001/",
-  "days_ago": 218,
+  "days_ago": 217,
   "amount_sold": 6799995,
   "amount_offered": 12000000,
   "industry": "Other Technology"
@@ -1476,7 +1476,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1675769/000167576926000001/",
-  "days_ago": 221,
+  "days_ago": 220,
   "amount_sold": 591806870,
   "amount_offered": 591806870,
   "industry": "Other Technology"
@@ -1495,7 +1495,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2132299/000213229926000001/",
-  "days_ago": 224,
+  "days_ago": 223,
   "amount_sold": 0,
   "amount_offered": 1000000,
   "industry": "Other"
@@ -1514,7 +1514,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2093250/000209325026000001/",
-  "days_ago": 228,
+  "days_ago": 227,
   "amount_sold": 31888146,
   "amount_offered": 31888146,
   "industry": "Pharmaceuticals"
@@ -1533,7 +1533,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000038/",
-  "days_ago": 231,
+  "days_ago": 230,
   "amount_sold": 5000000,
   "amount_offered": 5000000,
   "industry": "Pharmaceuticals"
@@ -1552,7 +1552,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2129643/000212964326000001/",
-  "days_ago": 236,
+  "days_ago": 235,
   "amount_sold": 4139984,
   "amount_offered": 4500000,
   "industry": "Other Health Care"
@@ -1571,7 +1571,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2129760/000212976026000002/",
-  "days_ago": 236,
+  "days_ago": 235,
   "amount_sold": 660000,
   "amount_offered": 1600000,
   "industry": "Other Technology"
@@ -1590,7 +1590,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2097229/000209722926000002/",
-  "days_ago": 237,
+  "days_ago": 236,
   "amount_sold": 1900000,
   "amount_offered": 2000000,
   "industry": "Other Technology"
@@ -1609,7 +1609,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2128134/000212813426000001/",
-  "days_ago": 243,
+  "days_ago": 242,
   "amount_sold": 4120829,
   "amount_offered": 4120829,
   "industry": "Other Health Care"
@@ -1628,7 +1628,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1621221/000162122126000005/",
-  "days_ago": 246,
+  "days_ago": 245,
   "amount_sold": 10996903,
   "amount_offered": 10996903,
   "industry": "Biotechnology"
@@ -1647,7 +1647,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1863004/000186300426000004/",
-  "days_ago": 246,
+  "days_ago": 245,
   "amount_sold": 25696090,
   "amount_offered": 25696090,
   "industry": "Other Health Care"
@@ -1666,7 +1666,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2106994/000210699426000002/",
-  "days_ago": 252,
+  "days_ago": 251,
   "amount_sold": 21000000,
   "amount_offered": 21000000,
   "industry": "Manufacturing"
@@ -1685,7 +1685,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1947322/000194732226000001/",
-  "days_ago": 267,
+  "days_ago": 266,
   "amount_sold": 19999956,
   "amount_offered": 19999956,
   "industry": "Other"
@@ -1704,7 +1704,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2115201/000211520126000001/",
-  "days_ago": 272,
+  "days_ago": 271,
   "amount_sold": 1176300,
   "amount_offered": 1176300,
   "industry": "Pharmaceuticals"
@@ -1723,7 +1723,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2054706/000205470626000003/",
-  "days_ago": 273,
+  "days_ago": 272,
   "amount_sold": 75000,
   "amount_offered": 1000000,
   "industry": "Other Technology"
@@ -1742,7 +1742,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2112539/000121465926002903/",
-  "days_ago": 277,
+  "days_ago": 276,
   "amount_sold": 300000,
   "amount_offered": null,
   "industry": "Other"
@@ -1761,7 +1761,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2109274/000210927426000001/",
-  "days_ago": 277,
+  "days_ago": 276,
   "amount_sold": 6680994,
   "amount_offered": 6881746,
   "industry": "Biotechnology"
@@ -1780,7 +1780,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1792642/000179264226000001/",
-  "days_ago": 280,
+  "days_ago": 279,
   "amount_sold": 3627001,
   "amount_offered": 5000000,
   "industry": "Other"
@@ -1799,7 +1799,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2108897/000210889726000002/",
-  "days_ago": 302,
+  "days_ago": 301,
   "amount_sold": 75000,
   "amount_offered": 2500000,
   "industry": "Other"
@@ -1818,7 +1818,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1285550/000168316826000772/",
-  "days_ago": 306,
+  "days_ago": 305,
   "amount_sold": 17892698,
   "amount_offered": 17892698,
   "industry": "Biotechnology"
@@ -1837,7 +1837,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2108429/000121390026010988/",
-  "days_ago": 308,
+  "days_ago": 307,
   "amount_sold": 700000,
   "amount_offered": 700000,
   "industry": "Other Technology"
@@ -1856,7 +1856,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2108983/000210898326000001/",
-  "days_ago": 308,
+  "days_ago": 307,
   "amount_sold": 559328,
   "amount_offered": 900000,
   "industry": "Biotechnology"
@@ -1875,7 +1875,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2107977/000210797726000001/",
-  "days_ago": 312,
+  "days_ago": 311,
   "amount_sold": 1300000,
   "amount_offered": 2500000,
   "industry": "Biotechnology"
@@ -1894,7 +1894,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2107793/000210779326000002/",
-  "days_ago": 312,
+  "days_ago": 311,
   "amount_sold": 2932932,
   "amount_offered": null,
   "industry": "Other Technology"
@@ -1913,7 +1913,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2107883/000210788326000001/",
-  "days_ago": 314,
+  "days_ago": 313,
   "amount_sold": 200000,
   "amount_offered": 260000,
   "industry": "Other"
@@ -1932,7 +1932,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1743062/000174306226000001/",
-  "days_ago": 315,
+  "days_ago": 314,
   "amount_sold": 55988154,
   "amount_offered": 56499968,
   "industry": "Other Technology"
@@ -1951,7 +1951,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2105017/000210501726000001/",
-  "days_ago": 316,
+  "days_ago": 315,
   "amount_sold": 5000000,
   "amount_offered": 5000000,
   "industry": "Biotechnology"
@@ -1970,7 +1970,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1813941/000181394126000001/",
-  "days_ago": 322,
+  "days_ago": 321,
   "amount_sold": 500000,
   "amount_offered": 4500000,
   "industry": "Other Technology"
@@ -1989,7 +1989,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1786416/000123191926000050/",
-  "days_ago": 328,
+  "days_ago": 327,
   "amount_sold": 10544123,
   "amount_offered": 27596587,
   "industry": "Other"
@@ -2008,7 +2008,7 @@
   "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2104899/000210489926000001/",
-  "days_ago": 328,
+  "days_ago": 327,
   "amount_sold": 50000,
   "amount_offered": 1000000,
   "industry": "Biotechnology"
@@ -2027,7 +2027,7 @@
   "sector": "Other",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2100474/000210047426000001/",
-  "days_ago": 330,
+  "days_ago": 329,
   "amount_sold": 4445000,
   "amount_offered": 5000000,
   "industry": "Other Technology"
@@ -2046,7 +2046,7 @@
   "sector": "Life sciences",
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226000797/",
-  "days_ago": 335,
+  "days_ago": 334,
   "amount_sold": 4124591,
   "amount_offered": 4124591,
   "industry": "Biotechnology"
