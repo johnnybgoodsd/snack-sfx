@@ -87,8 +87,10 @@ def classify(title, dept=""):
     return fn, lvl
 
 
-MONEY = r"\$\s?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{2,3}(?:\.\d+)?\s?[kK]|\d{2,3}(?:\.\d{1,2})?)"
-RANGE = re.compile(MONEY + r"\s*(?:-|–|—|to|and)\s*(?:USD\s*)?" + MONEY, re.I)
+NUM = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{2,3}(?:\.\d+)?\s?[kK]|\d{2,3}(?:\.\d{1,2})?)"
+# The second figure sometimes has no dollar sign ("$275,065 - 303,232").
+RANGE = re.compile(r"\$\s?" + NUM + r"\s*(?:USD\s*)?(?:-|–|—|‑|−|to|and)\s*(?:USD\s*)?\$?\s?" + NUM, re.I)
+PAY_WORDS = re.compile(r"hour|/\s?hr|pay range|pay scale|salary|wage|base pay|compensation|rate", re.I)
 
 
 def _num(s):
@@ -109,7 +111,8 @@ def pay_from_text(text):
         tail = text[m.end(): m.end() + 40].lower()
         if lo >= 30000 and hi <= 900000:
             return int(lo), int(hi), "year"
-        if 15 <= lo <= 200 and hi <= 300 and re.search(r"hour|/\s?hr|hourly", tail + text[max(0, m.start() - 60): m.start()].lower()):
+        # A range this small can only be an hourly rate, as long as the words around it are about pay.
+        if 15 <= lo <= 200 and hi <= 300 and PAY_WORDS.search(text[max(0, m.start() - 120): m.start()] + tail):
             return round(lo, 2), round(hi, 2), "hour"
     return None
 
@@ -177,7 +180,8 @@ def lever(b):
         if sr.get("min") and sr.get("max"):
             unit = "hour" if "hour" in (sr.get("interval") or "") else "year"
             pay = (sr["min"], sr["max"], unit)
-        text = " ".join(filter(None, [j.get("descriptionPlain"), j.get("additionalPlain"), j.get("salaryDescriptionPlain")]))
+        text = " ".join(filter(None, [j.get("descriptionPlain"), j.get("additionalPlain"), j.get("salaryDescriptionPlain")]
+                               + [strip_html(l.get("content")) for l in j.get("lists") or []]))
         out.append(dict(
             title=j.get("text", "").strip(),
             location=(c.get("location") or "").strip(),

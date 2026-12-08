@@ -181,9 +181,9 @@
   "url": "https://veracyte.com/job-detail?gh_jid=5302557007",
   "posted": "2026-12-01",
   "age": 7,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 18.0,
+  "pay_max": 20.0,
+  "pay_unit": "hour",
   "source": "Greenhouse"
  },
  {
@@ -572,9 +572,9 @@
   "url": "https://jobs.lever.co/fatetherapeutics/bc358bf1-c4b0-4da0-907f-aaccd39f49d7",
   "posted": "2026-11-10",
   "age": 28,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 280000,
+  "pay_max": 300000,
+  "pay_unit": "year",
   "source": "Lever"
  },
  {
@@ -742,9 +742,9 @@
   "url": "https://jobs.ashbyhq.com/TyraBiosciences/b5c767ad-0217-4eb8-9ffc-2c8a176a84ba",
   "posted": "2026-11-06",
   "age": 32,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 275065,
+  "pay_max": 303232,
+  "pay_unit": "year",
   "source": "Ashby"
  },
  {
@@ -759,9 +759,9 @@
   "url": "https://job-boards.greenhouse.io/singulargenomics/jobs/8045277003",
   "posted": "2026-11-05",
   "age": 33,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 20.0,
+  "pay_max": 24.47,
+  "pay_unit": "hour",
   "source": "Greenhouse"
  },
  {
@@ -827,9 +827,9 @@
   "url": "https://jobs.lever.co/fatetherapeutics/d8368e1a-4fb0-4bf8-8196-13841ffa39dd",
   "posted": "2026-11-03",
   "age": 35,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 90000,
+  "pay_max": 105000,
+  "pay_unit": "year",
   "source": "Lever"
  },
  {
@@ -1099,9 +1099,9 @@
   "url": "https://jobs.lever.co/fatetherapeutics/a1005bdc-6ee9-45a2-9572-eae241bd53b0",
   "posted": "2026-10-13",
   "age": 56,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 250000,
+  "pay_max": 280000,
+  "pay_unit": "year",
   "source": "Lever"
  },
  {
@@ -1422,9 +1422,9 @@
   "url": "https://jobs.lever.co/fatetherapeutics/0e6cd2aa-39b9-41ea-b972-318a70243851",
   "posted": "2026-09-18",
   "age": 81,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 135000,
+  "pay_max": 180000,
+  "pay_unit": "year",
   "source": "Lever"
  },
  {
@@ -1728,9 +1728,9 @@
   "url": "https://jobs.lever.co/fatetherapeutics/474cca02-941d-4d26-bf75-e4563cc19b2b",
   "posted": "2026-03-11",
   "age": 272,
-  "pay_min": null,
-  "pay_max": null,
-  "pay_unit": null,
+  "pay_min": 290000,
+  "pay_max": 310000,
+  "pay_unit": "year",
   "source": "Lever"
  },
  {

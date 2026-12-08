@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T03:36Z",
+ "built": "2026-12-08T04:04Z",
  "date": "2026-12-08",
  "region": "San Diego County",
  "jobs": 105,
@@ -168,7 +168,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 97,
+ "with_pay": 105,
  "funding_companies": 108,
  "funding_life": 58,
  "funding_start": "2026-01-01",

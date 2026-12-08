@@ -393,7 +393,7 @@ const built = new Date(meta.date + "T12:00:00").toLocaleDateString("en-US", { mo
 const yearly = jobs.filter((j) => j.pay_unit === "year");
 const overall = median(yearly.map(mid));
 $("kicker").textContent = `READ FROM EMPLOYER CAREERS FEEDS · ${built.toUpperCase()}`;
-$("lede").innerHTML = `<b>${meta.jobs} open roles</b> at <b>${meta.employers} employers</b>, taken from each company's own careers feed. ${meta.with_pay} of them publish a pay range. The middle role pays about <b>${k(overall)}</b> a year.`;
+$("lede").innerHTML = `<b>${meta.jobs} open roles</b> at <b>${meta.employers} employers</b>, taken from each company's own careers feed. ${meta.with_pay === meta.jobs ? "Every one publishes a pay range." : meta.with_pay + " of them publish a pay range."} The middle salaried role pays about <b>${k(overall)}</b> a year.`;
 $("facts").innerHTML = [
   [meta.jobs, "open roles tracked"],
   [Math.round((meta.with_pay / meta.jobs) * 100) + "%", "list a pay range"],
