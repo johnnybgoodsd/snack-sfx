@@ -159,6 +159,55 @@
       "kind": "Biotech"
     },
     {
+      "company": "Janux Therapeutics",
+      "ats": "lever",
+      "token": "januxrx",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Boundless Bio",
+      "ats": "greenhouse",
+      "token": "boundlessbio",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Bright Peak Therapeutics",
+      "ats": "greenhouse",
+      "token": "brightpeaktherapeutics",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Plexium",
+      "ats": "greenhouse",
+      "token": "plexium",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Empirico",
+      "ats": "lever",
+      "token": "empiricotx",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Kyowa Kirin",
+      "ats": "greenhouse",
+      "token": "kyowakirinusa90",
+      "hq_local": false,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Cellanome",
+      "ats": "greenhouse",
+      "token": "cellanome",
+      "hq_local": false,
+      "kind": "Life science tools"
+    },
+    {
       "company": "Illumina",
       "ats": "workday",
       "token": "illumina",
