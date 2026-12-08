@@ -2,7 +2,8 @@
 """Pull live San Diego life science jobs, funding filings and trial counts.
 
 Sources (all public, no keys):
-  - Greenhouse, Lever and Ashby job-board feeds (the employer's own postings)
+  - Employers' own careers systems: Workday, Greenhouse, Lever, Ashby, UKG, Paylocity,
+    SmartRecruiters, Workable and Oracle Recruiting
   - SEC EDGAR full-text search for Form D filings (new private funding)
   - ClinicalTrials.gov (recruiting trials by lead sponsor)
 
@@ -66,15 +67,16 @@ def get(url, ua=UA, tries=6):
 # ---------- classification ----------
 
 FUNCTIONS = [
-    ("Corporate", r"accountant|accounting|\bfinance|financial|fp&a|payroll|receptionist|executive assistant|human resources|\bhr\b|hrbp|recruit|talent acquisition|counsel|paralegal|legal|investor relations|treasury|\btax\b|transfer pricing|business systems|\bit\b|information security|cyber"),
+    ("Research", r"(?<!clinical )research (technician|assistant|associate|scientist)|postdoc|staff scientist|animal (care|health)|vivarium"),
+    ("Corporate", r"accounts? (receivable|payable)|grants?\b|accountant|accounting|\bfinance|financial|fp&a|payroll|receptionist|executive assistant|human resources|\bhr\b|hrbp|recruit|talent acquisition|counsel|paralegal|legal|investor relations|treasury|\btax\b|transfer pricing|business systems|\bit\b|information security|cyber"),
     ("Regulatory", r"regulatory"),
     ("Quality", r"\bquality\b|\bqa\b|\bqc\b|gmp|validation|compliance|post market surveillance|complaint"),
     ("Medical affairs", r"medical affairs|medical science liaison|\bmsl\b|medical director|medical information|heor|real-world evidence|medical communications|medical writer"),
     ("Clinical", r"clinical|clin ops|trial|biostat|statistic|pharmacovigilance|\bpv\b|drug safety|\bsafety\b|medical monitor|data management|statistical programm|translational medicine"),
-    ("Manufacturing & supply", r"manufactur|\bcmc\b|process develop|supply ?chain|sourcing|production|formulation|drug product|analytical develop|facilit|maintenance|logistics|material|warehouse|procurement|technical operations|planner|planning|global trade|product support|repair|operator|assembler|technician"),
-    ("Commercial", r"sales|marketing|commercial|account (manager|director|executive)|national account|business development|business manager|market access|territory|customer|field|genomic specialist|product manage|brand|reimbursement|payer|payor|patient (access|support)|family support|service solutions|lead development"),
-    ("Engineering & data", r"software|data scien|data analy|machine learning|\bml\b|\bai\b|bioinformat|computational|engineer|devops|informatics|platform|developer|lab-in-the-loop|ehr|automation|architect|hardware|user experience|\bux\b|designer|generative design|sentiment intelligence"),
-    ("Research", r"scientist|scientific|research|biology|chemist|discovery|pharmacolog|toxicolog|\bdmpk\b|assay|immunolog|genomic|laboratory|lab |in vivo|in vitro|protein|antibod|sequencing|r&d|ligand|small molecule|fellow|innovation"),
+    ("Manufacturing & supply", r"manufactur|\bcmc\b|process develop|supply ?chain|sourcing|production|formulation|drug product|analytical develop|facilit|maintenance|logistics|material|warehouse|procurement|technical operations|planner|planning|global trade|product support|repair|operator|assembler|technician|inventory|shipping|receiving"),
+    ("Commercial", r"sales|marketing|commercial|account (manager|director|executive)|national account|business development|business manager|market access|territory|customer|field|genomic specialist|product manage|brand|reimbursement|payer|payor|patient (access|support)|family support|service solutions|lead development|market development|technical support|solutions design|patient advocacy"),
+    ("Engineering & data", r"software|data scien|data analy|machine learning|\bml\b|\bai\b|bioinformat|computational|engineer|devops|informatics|platform|developer|lab-in-the-loop|ehr|automation|architect|hardware|user experience|\bux\b|designer|generative design|sentiment intelligence|analytics|insights"),
+    ("Research", r"scientist|scientific|research|biology|chemist|discovery|pharmacolog|toxicolog|\bdmpk\b|assay|immunolog|genomic|laboratory|lab |in vivo|in vitro|protein|antibod|sequencing|r&d|ligand|small molecule|fellow|innovation|genetic"),
     ("Corporate", r"people|administrat|communications|contracts|program manage|project manage|alliance|portfolio|strategy|operations|g&a|technology"),
 ]
 LEVELS = [
@@ -254,7 +256,7 @@ def workday(b):
         return is_local(l) or any(t in l for t in extra)
 
     # Employers based here: read every listing. Others: search by city, then check the place.
-    terms = [""] if b["hq_local"] else ["San Diego", "La Jolla", "Carlsbad", "Oceanside"]
+    terms = [""] if b["hq_local"] else ["San Diego", "La Jolla", "Carlsbad", "Oceanside", "Vista, CA", "Poway"]
     cands, total, ok = {}, 0, False
     for term in terms:
         offset = 0
@@ -310,7 +312,204 @@ def workday(b):
     return rows
 
 
-FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday}
+def text_of(url):
+    raw = get(url)
+    return raw.decode("utf-8", "replace") if raw else ""
+
+
+def fill_pay(rows, read):
+    """Each role's own page carries the pay range; read them a few at a time."""
+    def one(r):
+        time.sleep(0.2)
+        try:
+            r["pay"] = r.get("pay") or read(r)
+        except Exception as e:  # one unreadable page must not lose the employer
+            print(f"  ! pay not read for {r['url']}: {e}", file=sys.stderr)
+        return r
+    with cf.ThreadPoolExecutor(3) as ex:
+        return list(ex.map(one, rows))
+
+
+def ukg(b):
+    """UKG (UltiPro) job boards. An employer can run more than one board."""
+    out, ok = [], False
+    for board in b["boards"]:
+        base = f"https://{b['host']}/{b['token']}/JobBoard/{board}"
+        skip = 0
+        while True:
+            body = {"opportunitySearch": {"Top": 50, "Skip": skip, "QueryString": "", "Filters": [],
+                                          "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]},
+                    "matchCriteria": {"PreferredJobs": [], "Educations": [], "LicenseAndCertifications": [], "Skills": [],
+                                      "hasNoLicenses": False, "SkippedSkills": []}}
+            d = post_json(base + "/JobBoardView/LoadSearchResults", body)
+            if not d:
+                break
+            ok = True
+            ops = d.get("opportunities") or []
+            for o in ops:
+                places = []
+                for l in o.get("Locations") or []:
+                    a = l.get("Address") or {}
+                    city, st = a.get("City"), (a.get("State") or {}).get("Code")
+                    if city:
+                        places.append(f"{city}, {st}" if st else city)
+                loc = "; ".join(dict.fromkeys(places)) or "Remote"
+                out.append(dict(title=(o.get("Title") or "").strip().title() if (o.get("Title") or "").isupper() else (o.get("Title") or "").strip(),
+                                location=loc, dept=o.get("JobCategoryName") or "",
+                                url=f"{base}/OpportunityDetail?opportunityId={o['Id']}", posted=iso(o.get("PostedDate")), pay=None))
+            skip += len(ops)
+            if len(ops) < 50 or skip >= (d.get("totalCount") or 0):
+                break
+    if not ok:
+        return None
+    b["_listed"] = len(out)
+    out = [r for r in out if is_local(r["location"]) or (b["hq_local"] and is_open_remote(r["location"]))]
+
+    def read(r):
+        m = re.search(r"CandidateOpportunityDetail\((\{.*?\})\);", text_of(r["url"]), re.S)
+        det = json.loads(m.group(1)) if m else {}
+        lo, hi = det.get("CompensationAnnualMinimum"), det.get("CompensationAnnualMaximum")
+        if lo and hi:
+            return int(lo), int(hi), "year"
+        return pay_from_text(strip_html(det.get("Description")))
+    return fill_pay(out, read)
+
+
+def paylocity(b):
+    page = text_of(f"https://recruiting.paylocity.com/recruiting/jobs/All/{b['token']}/{b['slug']}")
+    m = re.search(r"window\.pageData\s*=\s*(\{.*?\});\s*</script>", page, re.S)
+    if not m:
+        return None
+    out = []
+    for j in json.loads(m.group(1)).get("Jobs") or []:
+        a = j.get("JobLocation") or {}
+        loc = ", ".join(x for x in (a.get("City"), a.get("State")) if x) or (j.get("LocationName") or "")
+        if j.get("IsRemote"):
+            loc = f"{loc} (remote possible)" if loc else "Remote"
+        out.append(dict(title=(j.get("JobTitle") or "").strip(), location=loc, dept=j.get("HiringDepartment") or "",
+                        url=f"https://recruiting.paylocity.com/Recruiting/Jobs/Details/{j['JobId']}",
+                        posted=iso(j.get("PublishedDate")), pay=None))
+    b["_listed"] = len(out)
+    out = [r for r in out if is_local(r["location"]) or (b["hq_local"] and is_open_remote(r["location"]))]
+    return fill_pay(out, lambda r: pay_from_text(strip_html(text_of(r["url"]))))
+
+
+def smartrecruiters(b):
+    """SmartRecruiters. Large employers are searched city by city."""
+    base = f"https://api.smartrecruiters.com/v1/companies/{b['token']}/postings"
+    found, ok = {}, False
+    for city in CFG["funding_cities"]:
+        offset = 0
+        while True:
+            raw = get(f"{base}?limit=100&offset={offset}&country=us&city={urllib.parse.quote(city)}")
+            if not raw:
+                break
+            ok = True
+            d = json.loads(raw)
+            for j in d.get("content") or []:
+                found[j["id"]] = j
+            offset += 100
+            if offset >= (d.get("totalFound") or 0):
+                break
+    if not ok:
+        return None
+    out = []
+    for j in found.values():
+        l = j.get("location") or {}
+        if (l.get("region") or "").upper() not in ("CA", "CALIFORNIA"):
+            continue
+        loc = ", ".join(x for x in (l.get("city"), l.get("region")) if x) + (" (remote possible)" if l.get("remote") else "")
+        out.append(dict(title=(j.get("name") or "").strip(), location=loc, dept=(j.get("function") or {}).get("label") or "",
+                        url=f"https://jobs.smartrecruiters.com/{b['token']}/{j['id']}", posted=iso(j.get("releasedDate")), pay=None, _id=j["id"]))
+    b["_listed"] = len(out)
+
+    def read(r):
+        det = json.loads(get(f"{base}/{r['_id']}") or b"{}")
+        r["url"] = det.get("postingUrl") or r["url"]
+        c = det.get("compensation") or {}
+        if c.get("min") and c.get("max") and c.get("currency", "USD") == "USD":
+            return (c["min"], c["max"], "hour") if "HOUR" in (c.get("period") or "").upper() else (int(c["min"]), int(c["max"]), "year")
+        secs = ((det.get("jobAd") or {}).get("sections") or {}).values()
+        return pay_from_text(strip_html(" ".join((x or {}).get("text") or "" for x in secs)))
+    rows = fill_pay(out, read)
+    for r in rows:
+        r.pop("_id", None)
+    return rows
+
+
+def workable(b):
+    base = f"https://apply.workable.com/api/v3/accounts/{b['token']}/jobs"
+    out, token = [], None
+    while True:
+        body = {"query": "", "location": [], "department": [], "worktype": [], "remote": []}
+        if token:
+            body["token"] = token
+        d = post_json(base, body)
+        if not d:
+            if not out:
+                return None
+            break
+        for j in d.get("results") or []:
+            places = [", ".join(x for x in (l.get("city"), l.get("region")) if x) for l in (j.get("locations") or [j.get("location") or {}])]
+            loc = "; ".join(dict.fromkeys(x for x in places if x)) or ("Remote" if j.get("remote") else "")
+            out.append(dict(title=(j.get("title") or "").strip(), location=loc, dept=", ".join(j.get("department") or []),
+                            url=f"https://apply.workable.com/{b['token']}/j/{j['shortcode']}/", posted=iso(j.get("published")), pay=None,
+                            _code=j["shortcode"]))
+        token = d.get("nextPage")
+        if not token or len(out) >= 1000:
+            break
+    b["_listed"] = len(out)
+    out = [r for r in out if is_local(r["location"]) or (b["hq_local"] and is_open_remote(r["location"]))]
+
+    def read(r):
+        det = json.loads(get(f"https://apply.workable.com/api/v2/accounts/{b['token']}/jobs/{r['_code']}") or b"{}")
+        return pay_from_text(strip_html(" ".join(str(det.get(k) or "") for k in ("description", "requirements", "benefits"))))
+    rows = fill_pay(out, read)
+    for r in rows:
+        r.pop("_code", None)
+    return rows
+
+
+def oracle(b):
+    """Oracle Recruiting. Searched by city name, then checked against the role's stated place."""
+    api = f"https://{b['host']}/hcmRestApi/resources/latest"
+    found, ok = {}, False
+    for city in ["San Diego", "La Jolla", "Carlsbad", "Oceanside", "Vista", "Poway"]:
+        finder = (f"findReqs;siteNumber={b['site']},facetsList=LOCATIONS%3BTITLES%3BCATEGORIES%3BPOSTING_DATES,limit=200,"
+                  f"keyword=%22{urllib.parse.quote(city)}%22,sortBy=POSTING_DATES_DESC")
+        raw = get(f"{api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder={finder}")
+        if not raw:
+            continue
+        ok = True
+        for r in ((json.loads(raw).get("items") or [{}])[0].get("requisitionList") or []):
+            found[r["Id"]] = r
+    if not ok:
+        return None
+    out = []
+    for r in found.values():
+        places = [r.get("PrimaryLocation") or ""] + [x.get("Name") or "" for x in r.get("secondaryLocations") or []]
+        local = [x for x in places if is_local(x)]
+        if not local:
+            continue
+        rest = [x for x in places if x and x != local[0]]
+        loc = local[0] + (f" + {len(rest)} more" if len(rest) > 2 else "".join("; " + x for x in rest))
+        out.append(dict(title=(r.get("Title") or "").strip(), location=loc, dept=r.get("JobFamily") or r.get("JobFunction") or "",
+                        url=f"https://{b['host']}/hcmUI/CandidateExperience/en/sites/{b['site']}/job/{r['Id']}",
+                        posted=iso(r.get("PostedDate")), pay=None, _id=r["Id"]))
+    b["_listed"] = len(found)
+
+    def read(r):
+        raw = get(f"{api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22{r['_id']}%22,siteNumber={b['site']}")
+        det = (json.loads(raw or b"{}").get("items") or [{}])[0]
+        return pay_from_text(strip_html(" ".join(str(v) for k, v in det.items() if v and k.endswith("Str"))))
+    rows = fill_pay(out, read)
+    for r in rows:
+        r.pop("_id", None)
+    return rows
+
+
+FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday, "ukg": ukg, "paylocity": paylocity,
+         "smartrecruiters": smartrecruiters, "workable": workable, "oracle": oracle}
 
 
 def pull_jobs():
@@ -329,7 +528,7 @@ def pull_jobs():
                 # Keep roles based here, plus remote/field roles at companies headquartered here.
                 if not (local or (b["hq_local"] and is_open_remote(r["location"]))):
                     continue
-                if re.search(r"talent community|general interest|future opportunit", r["title"], re.I):
+                if re.search(r"talent community|general interest|future opportunit|open application|symposium|non-?paid|unpaid", r["title"], re.I):
                     continue  # a sign-up form, not an open role
                 key = (re.sub(r"[^a-z0-9]", "", r["title"].lower()), r["location"].lower(), r["posted"])
                 if key in seen_keys:

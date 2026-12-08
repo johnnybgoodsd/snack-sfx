@@ -1,9 +1,9 @@
 {
- "built": "2026-12-08T10:38Z",
+ "built": "2026-12-08T12:51Z",
  "date": "2026-12-08",
  "region": "San Diego County",
- "jobs": 506,
- "employers": 32,
+ "jobs": 807,
+ "employers": 54,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
@@ -252,7 +252,7 @@
    "company": "Neurocrine Biosciences",
    "ats": "workday",
    "status": "ok",
-   "total": 145,
+   "total": 146,
    "kept": 92,
    "kind": "Pharma",
    "hq_local": true
@@ -270,7 +270,7 @@
    "company": "ResMed",
    "ats": "workday",
    "status": "ok",
-   "total": 249,
+   "total": 250,
    "kept": 23,
    "kind": "Medical devices",
    "hq_local": true
@@ -288,7 +288,7 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 66,
+   "total": 623,
    "kept": 50,
    "kind": "Medical devices",
    "hq_local": false
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 32,
+   "total": 754,
    "kept": 28,
    "kind": "Pharma",
    "hq_local": false
@@ -315,7 +315,7 @@
    "company": "Takeda",
    "ats": "workday",
    "status": "ok",
-   "total": 1,
+   "total": 2,
    "kept": 1,
    "kind": "Pharma",
    "hq_local": false
@@ -324,7 +324,7 @@
    "company": "Pfizer",
    "ats": "workday",
    "status": "ok",
-   "total": 17,
+   "total": 38,
    "kept": 15,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 19,
+   "total": 306,
    "kept": 18,
    "kind": "Pharma",
    "hq_local": false
@@ -346,9 +346,207 @@
    "kept": 4,
    "kind": "Pharma",
    "hq_local": false
+  },
+  {
+   "company": "Halozyme",
+   "ats": "workday",
+   "status": "ok",
+   "total": 17,
+   "kept": 9,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Crinetics Pharmaceuticals",
+   "ats": "workday",
+   "status": "ok",
+   "total": 1,
+   "kept": 1,
+   "kind": "Pharma",
+   "hq_local": true
+  },
+  {
+   "company": "Travere Therapeutics",
+   "ats": "workday",
+   "status": "ok",
+   "total": 38,
+   "kept": 25,
+   "kind": "Pharma",
+   "hq_local": true
+  },
+  {
+   "company": "Thermo Fisher Scientific",
+   "ats": "workday",
+   "status": "ok",
+   "total": 40,
+   "kept": 35,
+   "kind": "Life science tools",
+   "hq_local": false
+  },
+  {
+   "company": "Novartis",
+   "ats": "workday",
+   "status": "ok",
+   "total": 87,
+   "kept": 7,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Johnson & Johnson",
+   "ats": "workday",
+   "status": "ok",
+   "total": 31,
+   "kept": 22,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Genentech",
+   "ats": "workday",
+   "status": "ok",
+   "total": 7,
+   "kept": 7,
+   "kind": "Biotech",
+   "hq_local": false
+  },
+  {
+   "company": "Merck",
+   "ats": "workday",
+   "status": "ok",
+   "total": 3,
+   "kept": 3,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Abbott",
+   "ats": "workday",
+   "status": "ok",
+   "total": 52,
+   "kept": 18,
+   "kind": "Medical devices",
+   "hq_local": false
+  },
+  {
+   "company": "Agilent",
+   "ats": "workday",
+   "status": "ok",
+   "total": 5,
+   "kept": 2,
+   "kind": "Life science tools",
+   "hq_local": false
+  },
+  {
+   "company": "Insulet",
+   "ats": "workday",
+   "status": "ok",
+   "total": 38,
+   "kept": 16,
+   "kind": "Medical devices",
+   "hq_local": false
+  },
+  {
+   "company": "Enovis",
+   "ats": "workday",
+   "status": "ok",
+   "total": 14,
+   "kept": 2,
+   "kind": "Medical devices",
+   "hq_local": false
+  },
+  {
+   "company": "Globus Medical",
+   "ats": "workday",
+   "status": "ok",
+   "total": 2,
+   "kept": 2,
+   "kind": "Medical devices",
+   "hq_local": false
+  },
+  {
+   "company": "Ionis Pharmaceuticals",
+   "ats": "ukg",
+   "status": "ok",
+   "total": 42,
+   "kept": 39,
+   "kind": "Pharma",
+   "hq_local": true
+  },
+  {
+   "company": "Scripps Research",
+   "ats": "ukg",
+   "status": "ok",
+   "total": 53,
+   "kept": 46,
+   "kind": "Research institute",
+   "hq_local": true
+  },
+  {
+   "company": "Salk Institute",
+   "ats": "ukg",
+   "status": "ok",
+   "total": 9,
+   "kept": 8,
+   "kind": "Research institute",
+   "hq_local": true
+  },
+  {
+   "company": "Viking Therapeutics",
+   "ats": "paylocity",
+   "status": "ok",
+   "total": 12,
+   "kept": 11,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "AnaptysBio",
+   "ats": "paylocity",
+   "status": "ok",
+   "total": 1,
+   "kept": 1,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Neurelis",
+   "ats": "paylocity",
+   "status": "ok",
+   "total": 5,
+   "kept": 4,
+   "kind": "Pharma",
+   "hq_local": true
+  },
+  {
+   "company": "AbbVie",
+   "ats": "smartrecruiters",
+   "status": "ok",
+   "total": 4,
+   "kept": 4,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Alphatec Spine",
+   "ats": "workable",
+   "status": "ok",
+   "total": 40,
+   "kept": 27,
+   "kind": "Medical devices",
+   "hq_local": true
+  },
+  {
+   "company": "Hologic",
+   "ats": "oracle",
+   "status": "ok",
+   "total": 12,
+   "kept": 12,
+   "kind": "Diagnostics",
+   "hq_local": false
   }
  ],
- "with_pay": 496,
+ "with_pay": 780,
  "funding_companies": 108,
  "funding_life": 58,
  "funding_start": "2026-01-01",

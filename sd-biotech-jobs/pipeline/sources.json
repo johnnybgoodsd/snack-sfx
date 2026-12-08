@@ -326,6 +326,204 @@
       "site": "gileadcareers",
       "hq_local": false,
       "kind": "Pharma"
+    },
+    {
+      "company": "Halozyme",
+      "ats": "workday",
+      "token": "halozyme",
+      "host": "halozyme.wd115",
+      "site": "halozymecareers",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Crinetics Pharmaceuticals",
+      "ats": "workday",
+      "token": "crinetics",
+      "host": "crinetics.wd12",
+      "site": "CrineticsCareers",
+      "hq_local": true,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Travere Therapeutics",
+      "ats": "workday",
+      "token": "travere",
+      "host": "travere.wd1",
+      "site": "TravereCareers",
+      "hq_local": true,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "ats": "workday",
+      "token": "thermofisher",
+      "host": "thermofisher.wd5",
+      "site": "ThermoFisherCareers",
+      "hq_local": false,
+      "kind": "Life science tools"
+    },
+    {
+      "company": "Novartis",
+      "ats": "workday",
+      "token": "novartis",
+      "host": "novartis.wd3",
+      "site": "Novartis_Careers",
+      "hq_local": false,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "ats": "workday",
+      "token": "jj",
+      "host": "jj.wd5",
+      "site": "JJ",
+      "hq_local": false,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Genentech",
+      "ats": "workday",
+      "token": "roche",
+      "host": "roche.wd3",
+      "site": "ROG-A2O-GENE",
+      "hq_local": false,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Merck",
+      "ats": "workday",
+      "token": "msd",
+      "host": "msd.wd5",
+      "site": "SearchJobs",
+      "hq_local": false,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Abbott",
+      "ats": "workday",
+      "token": "abbott",
+      "host": "abbott.wd5",
+      "site": "abbottcareers",
+      "hq_local": false,
+      "kind": "Medical devices"
+    },
+    {
+      "company": "Agilent",
+      "ats": "workday",
+      "token": "agilent",
+      "host": "agilent.wd5",
+      "site": "Agilent_Careers",
+      "hq_local": false,
+      "kind": "Life science tools"
+    },
+    {
+      "company": "Insulet",
+      "ats": "workday",
+      "token": "insulet",
+      "host": "insulet.wd5",
+      "site": "insuletcareers",
+      "hq_local": false,
+      "kind": "Medical devices"
+    },
+    {
+      "company": "Enovis",
+      "ats": "workday",
+      "token": "enovis",
+      "host": "enovis.wd5",
+      "site": "enovis",
+      "hq_local": false,
+      "kind": "Medical devices"
+    },
+    {
+      "company": "Globus Medical",
+      "ats": "workday",
+      "token": "globusmedical",
+      "host": "globusmedical.wd5",
+      "site": "GMED_Careers",
+      "hq_local": false,
+      "kind": "Medical devices"
+    },
+    {
+      "company": "Ionis Pharmaceuticals",
+      "ats": "ukg",
+      "host": "recruiting.ultipro.com",
+      "token": "ISI1000ISIS",
+      "boards": [
+        "14a66400-68fa-4847-8593-af776328cfd2"
+      ],
+      "hq_local": true,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Scripps Research",
+      "ats": "ukg",
+      "host": "recruiting2.ultipro.com",
+      "token": "SCR1003TSRI",
+      "boards": [
+        "98759e7d-7ede-4c0b-ac7b-2c6293c7b522",
+        "5a2b5c2e-5e7c-43c7-a1c9-ea69e44b03f4"
+      ],
+      "hq_local": true,
+      "kind": "Research institute"
+    },
+    {
+      "company": "Salk Institute",
+      "ats": "ukg",
+      "host": "recruiting2.ultipro.com",
+      "token": "SAL1013SIBS",
+      "boards": [
+        "e9f055e1-a105-4f91-9a67-21aea61655fa"
+      ],
+      "hq_local": true,
+      "kind": "Research institute"
+    },
+    {
+      "company": "Viking Therapeutics",
+      "ats": "paylocity",
+      "token": "a5482aa1-9082-41fd-9437-e958794a4393",
+      "slug": "VIKING-THERAPEUTICS-INC",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "AnaptysBio",
+      "ats": "paylocity",
+      "token": "d1d20c2d-0e1d-4869-820d-a5b454cfba0b",
+      "slug": "ANAPTYSBIO-INC",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Neurelis",
+      "ats": "paylocity",
+      "token": "80aa55f6-7356-49c4-85ed-191447008b7d",
+      "slug": "Neurelis-Inc",
+      "hq_local": true,
+      "kind": "Pharma"
+    },
+    {
+      "company": "AbbVie",
+      "ats": "smartrecruiters",
+      "token": "AbbVie",
+      "hq_local": false,
+      "kind": "Pharma"
+    },
+    {
+      "company": "Alphatec Spine",
+      "ats": "workable",
+      "token": "atec-spine",
+      "hq_local": true,
+      "kind": "Medical devices"
+    },
+    {
+      "company": "Hologic",
+      "ats": "oracle",
+      "host": "ebwb.fa.us2.oraclecloud.com",
+      "site": "CX",
+      "token": "hologic",
+      "hq_local": false,
+      "kind": "Diagnostics"
     }
   ],
   "reported_rounds": [
