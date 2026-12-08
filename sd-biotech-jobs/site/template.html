@@ -96,7 +96,7 @@ section{padding:56px 0}
 .sec-head p{margin:6px 0 0;color:var(--soft);max-width:62ch}
 
 /* filters */
-.filters{display:grid;grid-template-columns:minmax(180px,1.4fr) repeat(5,minmax(120px,1fr));gap:10px;margin-bottom:14px}
+.filters{display:grid;grid-template-columns:minmax(170px,1.4fr) repeat(6,minmax(104px,1fr));gap:10px;margin-bottom:14px}
 .f{display:flex;flex-direction:column;gap:4px;min-width:0}
 .f label{font-size:12px;font-weight:600;color:var(--soft)}
 .f select,.f input{font:inherit;font-size:15px;padding:9px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);min-width:0;width:100%}
@@ -105,7 +105,7 @@ section{padding:56px 0}
 
 /* job rows */
 .jobs{list-style:none;margin:0;padding:0}
-.job{display:grid;grid-template-columns:minmax(0,1fr) 250px 150px 96px;gap:6px 18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--rule)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) 250px 150px 112px;gap:6px 18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--rule)}
 .job h3{font-size:16px;font-weight:600;letter-spacing:-.005em}
 .job h3 a{color:var(--ink);text-decoration:none}
 .job h3 a:hover{color:var(--link);text-decoration:underline}
@@ -119,6 +119,12 @@ section{padding:56px 0}
 .pay.none{color:var(--soft);font-family:var(--body);font-size:13px}
 .age{font-size:13px;color:var(--soft);text-align:right;white-space:nowrap}
 .age.new{color:var(--good);font-weight:600}
+.newtag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;background:var(--tape);color:#111418;font-size:11px;font-weight:600;letter-spacing:.01em;vertical-align:2px;white-space:nowrap}
+.grp{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:22px 0 6px;border-bottom:1px solid var(--ink);font-size:13px;font-weight:600}
+.grp span{font-weight:400;color:var(--soft)}
+.sortby{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.sortby select,.cotools input{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
+.cotools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;color:var(--soft)}
 .more{margin-top:18px}
 .empty{padding:28px 0;color:var(--soft)}
 
@@ -249,14 +255,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
         <div class="f"><label for="f-where">Place</label><select id="f-where"></select></div>
         <div class="f"><label for="f-pay">Pay reaches</label><select id="f-pay"></select></div>
         <div class="f"><label for="f-co">Company</label><select id="f-co"></select></div>
+        <div class="f"><label for="f-age">Posted</label><select id="f-age"></select></div>
       </div>
       <div class="count">
         <span id="count" aria-live="polite"></span>
-        <span>
-          <label for="sort" class="sr">Sort</label>
-          <select id="sort" style="font:inherit;font-size:14px;padding:4px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink)">
+        <span class="sortby">
+          <label for="sort">Sort by</label>
+          <select id="sort">
             <option value="new">Newest first</option>
             <option value="pay">Highest pay first</option>
+            <option value="co">Company, A to Z</option>
+            <option value="title">Job title, A to Z</option>
           </select>
           &nbsp; <button class="linkbtn" id="reset" type="button">Clear filters</button>
         </span>
@@ -310,7 +319,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <div class="sec-head">
         <div>
           <h2>Companies</h2>
-          <p>Three signs a company is growing: open roles, new funding, and clinical trials that are enrolling patients. Companies with the most signs come first.</p>
+          <p>Three signs a company is growing: open roles, new funding, and clinical trials that are enrolling patients.</p>
+        </div>
+        <div class="cotools">
+          <label for="co-q" class="sr">Find a company</label>
+          <input id="co-q" type="search" placeholder="Find a company">
+          <span class="sortby"><label for="co-sort">Sort by</label>
+            <select id="co-sort">
+              <option value="az">Name, A to Z</option>
+              <option value="roles">Most open roles first</option>
+              <option value="signs">Most signs of growth first</option>
+            </select></span>
         </div>
       </div>
       <div class="cos" id="cos"></div>
@@ -387,6 +406,8 @@ const mid = (j) => (j.pay_unit === "year" ? (j.pay_min + j.pay_max) / 2 : null);
 const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const payText = (j) => !j.pay_min ? "" : j.pay_unit === "hour" ? `$${j.pay_min} – $${j.pay_max} / hr` : `${k(j.pay_min)} – ${k(j.pay_max)}`;
 const ageText = (d) => d == null ? "" : d <= 0 ? "Today" : d === 1 ? "1 day ago" : d < 60 ? `${d} days ago` : `${Math.round(d / 30)} months ago`;
+const openText = (j) => { const d = j.age, p = j.age_min ? "+" : ""; return d == null ? "" : d <= 0 ? "Posted today" : d === 1 ? `Open 1${p} day` : d < 60 ? `Open ${d}${p} days` : `Open ${Math.round(d / 30)}${p} months`; };
+const az = (a, b) => a.localeCompare(b, "en", { sensitivity: "base" });
 
 /* ---------- hero ---------- */
 const built = new Date(meta.date + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
@@ -447,7 +468,7 @@ const state = { shown: PAGE };
 const opt = (v, l) => `<option value="${esc(v)}">${esc(l)}</option>`;
 const counted = (key, order) => {
   const c = {}; jobs.forEach((j) => (c[j[key]] = (c[j[key]] || 0) + 1));
-  const keys = order ? order.filter((o) => c[o]) : Object.keys(c).sort((a, b) => c[b] - c[a] || a.localeCompare(b));
+  const keys = order ? order.filter((o) => c[o]) : Object.keys(c).sort(az);
   return keys.map((v) => opt(v, `${v} (${c[v]})`)).join("");
 };
 $("f-fn").innerHTML = opt("", "All teams") + counted("fn");
@@ -455,35 +476,54 @@ $("f-level").innerHTML = opt("", "All levels") + counted("level", ["Executive", 
 $("f-where").innerHTML = opt("", "Anywhere") + counted("where", ["San Diego", "San Diego or remote", "Remote"]);
 $("f-pay").innerHTML = opt("", "Any pay") + [100, 150, 200, 250].map((n) => opt(n * 1000, `$${n}K or more`)).join("");
 $("f-co").innerHTML = opt("", "All companies") + counted("company");
+const newCount = jobs.filter((j) => j.new).length;
+$("f-age").innerHTML = opt("", "Any time") + (newCount ? opt("new", `New today (${newCount})`) : "") + opt("7", "Past 7 days") + opt("30", "Past 30 days") + opt("60+", "Open 60 days or more");
 $("s-fn").innerHTML = opt("", "All teams") + [...new Set(jobs.map((j) => j.fn))].sort().map((v) => opt(v, v)).join("");
 
+const byAge = (a, b) => (a.age ?? 1e6) - (b.age ?? 1e6) || az(a.company, b.company) || az(a.title, b.title);
+const SORTS = {
+  new: (a, b) => (b.new ? 1 : 0) - (a.new ? 1 : 0) || byAge(a, b),
+  pay: (a, b) => (mid(b) || 0) - (mid(a) || 0) || az(a.company, b.company) || az(a.title, b.title),
+  co: (a, b) => az(a.company, b.company) || byAge(a, b),
+  title: (a, b) => az(a.title, b.title) || az(a.company, b.company),
+};
+/* The heading a row sits under, so the order of the list is visible. */
+const GROUPS = {
+  new: (j) => j.new ? "New today" : j.age == null ? "Posting date not given" : j.age <= 7 ? "Posted in the past 7 days" : j.age <= 30 ? "Posted in the past 30 days" : j.age <= 90 ? "Open 1 to 3 months" : "Open more than 3 months",
+  co: (j) => j.company,
+};
 function filtered() {
-  const q = $("q").value.trim().toLowerCase(), fn = $("f-fn").value, lv = $("f-level").value, wh = $("f-where").value, co = $("f-co").value, pay = +$("f-pay").value;
-  let rows = jobs.filter((j) =>
+  const q = $("q").value.trim().toLowerCase(), fn = $("f-fn").value, lv = $("f-level").value, wh = $("f-where").value, co = $("f-co").value, pay = +$("f-pay").value, age = $("f-age").value;
+  const rows = jobs.filter((j) =>
     (!q || (j.title + " " + j.company + " " + j.location).toLowerCase().includes(q)) &&
     (!fn || j.fn === fn) && (!lv || j.level === lv) && (!wh || j.where === wh) && (!co || j.company === co) &&
-    (!pay || (j.pay_unit === "year" && j.pay_max >= pay)));
-  if ($("sort").value === "pay") rows = [...rows].sort((a, b) => (mid(b) || 0) - (mid(a) || 0));
-  return rows;
+    (!pay || (j.pay_unit === "year" && j.pay_max >= pay)) &&
+    (!age || (age === "new" ? j.new : age === "60+" ? j.age != null && j.age >= 60 : j.age != null && j.age <= +age)));
+  return rows.sort(SORTS[$("sort").value]);
 }
 function renderJobs() {
-  const rows = filtered(), show = rows.slice(0, state.shown);
-  $("count").textContent = rows.length === jobs.length ? `${jobs.length} open roles` : `${rows.length} of ${jobs.length} open roles match`;
-  $("joblist").innerHTML = show.length ? show.map((j) => `
+  const rows = filtered(), show = rows.slice(0, state.shown), group = GROUPS[$("sort").value];
+  const sizes = {}; if (group) rows.forEach((j) => { const g = group(j); sizes[g] = (sizes[g] || 0) + 1; });
+  $("count").textContent = (rows.length === jobs.length ? `${jobs.length} open roles` : `${rows.length} of ${jobs.length} open roles match`) + (newCount ? ` · ${newCount} new today` : "");
+  let last = null;
+  $("joblist").innerHTML = show.length ? show.map((j) => {
+    const g = group ? group(j) : null, head = g !== last ? `<li class="grp">${esc(g)}<span>${sizes[g]} ${sizes[g] === 1 ? "role" : "roles"}</span></li>` : "";
+    last = g;
+    return head + `
     <li class="job">
-      <div><h3><a href="${esc(j.url)}">${esc(j.title)}</a></h3>
+      <div><h3><a href="${esc(j.url)}">${esc(j.title)}</a>${j.new ? '<span class="newtag">New today</span>' : ""}</h3>
         <div class="co"><b>${esc(j.company)}</b> · ${esc(j.location)}</div></div>
       <div class="tags"><span class="chip">${esc(j.fn)}</span><span class="chip lvl">${esc(j.level)}</span></div>
       <div class="pay${j.pay_min ? "" : " none"}">${j.pay_min ? payText(j) : "See posting for pay"}</div>
-      <div class="age${j.age != null && j.age <= 7 ? " new" : ""}">${ageText(j.age)}</div>
-    </li>`).join("") : `<li class="empty">No roles match these filters. Clear a filter to see more.</li>`;
+      <div class="age${j.age != null && j.age <= 7 ? " new" : ""}">${openText(j)}</div>
+    </li>`; }).join("") : `<li class="empty">No roles match these filters. Clear a filter to see more.</li>`;
   const left = rows.length - show.length;
   $("more").style.display = left > 0 ? "" : "none";
   $("more").textContent = `Show ${Math.min(left, 50)} more of ${rows.length}`;
 }
-["q", "f-fn", "f-level", "f-where", "f-pay", "f-co", "sort"].forEach((id) => $(id).addEventListener("input", () => { state.shown = PAGE; renderJobs(); }));
+["q", "f-fn", "f-level", "f-where", "f-pay", "f-co", "f-age", "sort"].forEach((id) => $(id).addEventListener("input", () => { state.shown = PAGE; renderJobs(); }));
 $("more").addEventListener("click", () => { state.shown += 50; renderJobs(); });
-$("reset").addEventListener("click", () => { ["q", "f-fn", "f-level", "f-where", "f-pay", "f-co"].forEach((id) => ($(id).value = "")); state.shown = PAGE; renderJobs(); });
+$("reset").addEventListener("click", () => { ["q", "f-fn", "f-level", "f-where", "f-pay", "f-co", "f-age"].forEach((id) => ($(id).value = "")); state.shown = PAGE; renderJobs(); });
 renderJobs();
 
 /* ---------- funding ---------- */
@@ -523,9 +563,16 @@ $("fund-note").textContent = meta.amounts_from_sec
 $("reported").innerHTML = meta.reported_rounds.map((r) => `<li><span>${esc(r.company)}<br><span style="color:var(--soft);font-size:12px">${esc(r.round)}</span></span><span>${k(r.amount_usd)}</span></li>`).join("");
 
 /* ---------- companies ---------- */
-const cstate = { shown: 18 };
+const cstate = { shown: 24 };
+const CO_SORTS = {
+  az: (a, b) => az(a.company, b.company),
+  roles: (a, b) => b.roles - a.roles || az(a.company, b.company),
+  signs: (a, b) => b.signals - a.signals || b.roles - a.roles || az(a.company, b.company),
+};
 function renderCos() {
-  $("cos").innerHTML = companies.slice(0, cstate.shown).map((c) => {
+  const cq = $("co-q").value.trim().toLowerCase();
+  const list = companies.filter((c) => !cq || c.company.toLowerCase().includes(cq)).sort(CO_SORTS[$("co-sort").value]);
+  $("cos").innerHTML = !list.length ? `<div class="empty">No company by that name is tracked yet.</div>` : list.slice(0, cstate.shown).map((c) => {
     const fund = c.reported ? `${k(c.reported)} ${esc(c.round)} reported` : c.filing ? (c.amount_sold ? `${money(c.amount_sold)} raised, filed ${dateFmt(c.filing)}` : `Funding filed ${dateFmt(c.filing)}`) : "";
     const chips = [
       c.roles ? `<button type="button" class="chip on" data-co="${esc(c.company)}">${c.roles} open ${c.roles === 1 ? "role" : "roles"}</button>` : "",
@@ -535,15 +582,16 @@ function renderCos() {
     ].join("");
     return `<div class="corow"><div class="n">${esc(c.company)}${c.kind ? `<span>${esc(c.kind)}</span>` : c.city ? `<span>${esc(c.city)}</span>` : ""}</div><div class="sig">${chips}</div></div>`;
   }).join("");
-  const left = companies.length - cstate.shown;
+  const left = list.length - cstate.shown;
   $("comore").style.display = left > 0 ? "" : "none";
-  $("comore").textContent = `Show all ${companies.length} companies`;
+  $("comore").textContent = `Show all ${list.length} companies`;
 }
 $("cos").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-co]"); if (!b) return;
   $("reset").click(); $("f-co").value = b.dataset.co; renderJobs(); $("jobs").scrollIntoView();
 });
 $("comore").addEventListener("click", () => { cstate.shown = 999; renderCos(); });
+["co-q", "co-sort"].forEach((id) => $(id).addEventListener("input", renderCos));
 renderCos();
 
 /* ---------- sign-up and employer actions ---------- */
@@ -566,6 +614,7 @@ $("method-grid").innerHTML = [
   ["Pay", "The range is the one the employer wrote in the posting. Nothing is estimated. Roles with no published range say so."],
   ["Funding", "Form D notices filed with the SEC since January by companies with a San Diego County address, with the amount each one reports as sold. Investment funds are left out."],
   ["Trials", "Counts of studies marked as recruiting on ClinicalTrials.gov where the company is the lead sponsor."],
+  ["New and open", "A role is marked new today if it was not on the employer's site at the last read. Open days are counted from the date the employer gives for the posting. The date at the top of the page is when the data was last read."],
   ["What is missing", "Some employers are not read yet, including Halozyme, Ionis, Crinetics and Thermo Fisher. Their trials and funding still appear. Where no pay range could be read, the row says to check the posting."],
 ].map(([h, p]) => `<div><h3>${h}</h3><p>${p}</p></div>`).join("");
 $("foot").textContent = `Data read ${built}. Check each posting with the employer before you apply.`;

@@ -7,12 +7,15 @@ Sources (all public, no keys):
   - ClinicalTrials.gov (recruiting trials by lead sponsor)
 
 Writes data/jobs.json, data/funding.json, data/companies.json, data/meta.json.
+Also keeps data/seen.json (when each posting was first and last seen) and
+data/history.json (one line of totals per day), so the page can mark new roles.
 
 Optional: set SEC_CONTACT to a contact email to also read each filing's amount.
 The SEC's document server refuses automated requests that do not name a contact.
 """
 import concurrent.futures as cf
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -335,7 +338,7 @@ def pull_jobs():
                 where = "San Diego" if local and not remote else ("San Diego or remote" if local else "Remote")
                 age = (TODAY - dt.date.fromisoformat(r["posted"])).days if r["posted"] else None
                 jobs.append(dict(
-                    id=f"{b['token']}-{len(jobs)}", company=b["company"], title=r["title"], location=r["location"],
+                    id=hashlib.sha1(r["url"].encode()).hexdigest()[:10], company=b["company"], title=r["title"], location=r["location"],
                     where=where, dept=r["dept"], fn=fn, level=lvl, url=r["url"], posted=r["posted"], age=age,
                     pay_min=r["pay"][0] if r["pay"] else None, pay_max=r["pay"][1] if r["pay"] else None,
                     pay_unit=r["pay"][2] if r["pay"] else None, source=b["ats"].capitalize(),
@@ -343,8 +346,58 @@ def pull_jobs():
                 kept += 1
             boards.append(dict(company=b["company"], ats=b["ats"], status=status, total=b.pop("_listed", len(rows or [])), kept=kept, kind=b["kind"], hq_local=b["hq_local"]))
             print(f"  {b['company']:28} {status:6} {len(rows or []):4} postings, {kept:3} kept", file=sys.stderr)
-    jobs.sort(key=lambda j: (j["posted"] or ""), reverse=True)
     return jobs, boards
+
+
+def carry_over(jobs, boards, prev_jobs):
+    """If an employer's site could not be read today, keep its roles from the last pull rather than drop them."""
+    for b in boards:
+        if b["status"] != "failed":
+            continue
+        rows = [j for j in prev_jobs if j["company"] == b["company"]]
+        if rows:
+            jobs.extend(rows)
+            b["status"], b["kept"] = "stale", len(rows)
+            print(f"  {b['company']}: not readable today, kept {len(rows)} roles from the last pull", file=sys.stderr)
+
+
+def track(jobs, boards):
+    """Record when each posting was first seen. Marks roles new today and counts roles that closed."""
+    path, today = DATA / "seen.json", TODAY.isoformat()
+    seen = json.loads(path.read_text()) if path.exists() else {"since": today, "last_pull": None, "prev_pull": None, "roles": {}}
+    if seen["last_pull"] != today:
+        seen["prev_pull"], seen["last_pull"] = seen["last_pull"], today
+    roles, since = seen["roles"], seen["since"]
+    current = set()
+    for j in jobs:
+        current.add(j["url"])
+        e = roles.setdefault(j["url"], dict(first=today, company=j["company"], title=j["title"], posted=j["posted"]))
+        e["last"] = today
+        e.pop("closed", None)
+        j["first_seen"] = e["first"]
+        # Roles already open on the first day of tracking are not "new".
+        j["new"] = e["first"] == today and today != since
+        if j["posted"]:
+            j["age"] = max(0, (TODAY - dt.date.fromisoformat(j["posted"])).days)
+        elif e["first"] != since:
+            j["age"], j["age_min"] = (TODAY - dt.date.fromisoformat(e["first"])).days, True  # open at least this long
+        else:
+            j["age"] = None
+    read_ok = {b["company"] for b in boards if b["status"] == "ok"}
+    for url, e in roles.items():
+        if url not in current and "closed" not in e and e["company"] in read_ok:
+            e["closed"] = today
+    cutoff = (TODAY - dt.timedelta(days=365)).isoformat()
+    seen["roles"] = {u: e for u, e in roles.items() if e.get("closed", today) >= cutoff}
+    path.write_text(json.dumps(seen, indent=1))
+    new = sum(1 for j in jobs if j["new"])
+    closed = sum(1 for e in seen["roles"].values() if e.get("closed") == today)
+    jobs.sort(key=lambda j: (j["age"] if j["age"] is not None else 10**6, j["company"].lower(), j["title"].lower()))
+    hpath = DATA / "history.json"
+    hist = [h for h in (json.loads(hpath.read_text()) if hpath.exists() else []) if h["date"] != today]
+    hist.append(dict(date=today, jobs=len(jobs), new=new, closed=closed, with_pay=sum(1 for j in jobs if j["pay_min"])))
+    hpath.write_text(json.dumps(hist, indent=1))
+    return dict(new_today=new, closed_today=closed, tracking_since=since, prev_pull=seen["prev_pull"])
 
 
 # ---------- funding (SEC Form D) ----------
@@ -531,6 +584,13 @@ def main():
     DATA.mkdir(exist_ok=True)
     print("jobs", file=sys.stderr)
     jobs, boards = pull_jobs()
+    prev_path = DATA / "jobs.json"
+    prev_jobs = json.loads(prev_path.read_text()) if prev_path.exists() else []
+    carry_over(jobs, boards, prev_jobs)
+    if prev_jobs and len(jobs) < 0.8 * len(prev_jobs) and "--force" not in sys.argv:
+        sys.exit(f"stopped: only {len(jobs)} roles read against {len(prev_jobs)} last time. Nothing was saved. "
+                 "Run again, or pass --force if the drop is real.")
+    tracked = track(jobs, boards)
     print("funding", file=sys.stderr)
     funding = pull_funding()
     print("trials", file=sys.stderr)
@@ -542,10 +602,12 @@ def main():
         with_pay=sum(1 for j in jobs if j["pay_min"]), funding_companies=len(funding),
         funding_life=sum(1 for f in funding if f["life"]), funding_start=CFG["funding_start"],
         amounts_from_sec=any(f.get("amount_sold") for f in funding), reported_rounds=CFG["reported_rounds"],
+        **tracked,
     )
     for name, obj in (("jobs", jobs), ("funding", funding), ("companies", companies), ("meta", meta)):
         (DATA / f"{name}.json").write_text(json.dumps(obj, indent=1))
-    print(f"done: {len(jobs)} jobs, {len(funding)} funded companies, {len(companies)} companies", file=sys.stderr)
+    print(f"done: {len(jobs)} jobs ({tracked['new_today']} new, {tracked['closed_today']} closed since the last pull), "
+          f"{len(funding)} funded companies, {len(companies)} companies", file=sys.stderr)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T04:25Z",
+ "built": "2026-12-08T04:32Z",
  "date": "2026-12-08",
  "region": "San Diego County",
  "jobs": 493,
@@ -351,5 +351,9 @@
    "round": "Series B",
    "year": 2026
   }
- ]
+ ],
+ "new_today": 0,
+ "closed_today": 0,
+ "tracking_since": "2026-12-08",
+ "prev_pull": null
 }

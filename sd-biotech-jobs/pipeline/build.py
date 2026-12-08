@@ -7,7 +7,8 @@ ROOT = Path(__file__).resolve().parent.parent
 data = {name: json.loads((ROOT / "data" / f"{name}.json").read_text()) for name in ("jobs", "funding", "companies", "meta")}
 # Keep the page small: drop fields the page does not read.
 for j in data["jobs"]:
-    j.pop("dept", None)
+    for k in ("dept", "first_seen", "posted", "source"):
+        j.pop(k, None)
 for f in data["funding"]:
     for k in ("adsh", "first", "raw_name"):
         f.pop(k, None)
