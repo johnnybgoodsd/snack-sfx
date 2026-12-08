@@ -524,6 +524,93 @@
       "token": "hologic",
       "hq_local": false,
       "kind": "Diagnostics"
+    },
+    {
+      "company": "BioLegend",
+      "ats": "workday",
+      "token": "revvity",
+      "host": "revvity.wd103",
+      "site": "External",
+      "hq_local": false,
+      "kind": "Life science tools"
+    },
+    {
+      "company": "Catalent",
+      "ats": "workday",
+      "token": "catalent",
+      "host": "catalent.wd1",
+      "site": "External",
+      "hq_local": false,
+      "kind": "Contract manufacturing"
+    },
+    {
+      "company": "Orthofix",
+      "ats": "workday",
+      "token": "orthofix",
+      "host": "orthofix.wd1",
+      "site": "External_Careers",
+      "hq_local": false,
+      "kind": "Medical devices"
+    },
+    {
+      "company": "Abzena",
+      "ats": "lever",
+      "token": "abzena",
+      "api": "api.eu.lever.co",
+      "hq_local": false,
+      "kind": "Contract manufacturing"
+    },
+    {
+      "company": "Werfen",
+      "ats": "icims",
+      "token": "werfen",
+      "host": "careers-werfen.icims.com",
+      "hq_local": false,
+      "kind": "Diagnostics"
+    },
+    {
+      "company": "Exagen",
+      "ats": "icims",
+      "token": "exagen",
+      "host": "careers-exagen.icims.com",
+      "hq_local": true,
+      "kind": "Diagnostics"
+    },
+    {
+      "company": "Bachem",
+      "ats": "successfactors",
+      "token": "bachem",
+      "host": "careers.bachem.com",
+      "search": [
+        "Vista",
+        "San Diego",
+        "Carlsbad"
+      ],
+      "hq_local": false,
+      "kind": "Contract manufacturing"
+    },
+    {
+      "company": "Arcturus Therapeutics",
+      "ats": "adp",
+      "token": "13467e50-14e0-4ae3-b7af-fa2196c7c382",
+      "cc": "273966895617_8123",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "Artiva Biotherapeutics",
+      "ats": "bamboohr",
+      "token": "artivabio",
+      "hq_local": true,
+      "kind": "Biotech"
+    },
+    {
+      "company": "aTyr Pharma",
+      "ats": "paylocity",
+      "token": "4541f7db-71f6-478f-b65a-7b5260c80b8d",
+      "slug": "aTyr-Pharma",
+      "hq_local": true,
+      "kind": "Biotech"
     }
   ],
   "reported_rounds": [

@@ -1,9 +1,9 @@
 {
- "built": "2026-12-08T12:51Z",
+ "built": "2026-12-08T14:11Z",
  "date": "2026-12-08",
  "region": "San Diego County",
- "jobs": 807,
- "employers": 54,
+ "jobs": 868,
+ "employers": 62,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
@@ -99,7 +99,7 @@
    "company": "Twist Bioscience",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 71,
+   "total": 70,
    "kept": 3,
    "kind": "Genomics tools",
    "hq_local": false
@@ -243,7 +243,7 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 289,
+   "total": 290,
    "kept": 59,
    "kind": "Medical devices",
    "hq_local": true
@@ -270,7 +270,7 @@
    "company": "ResMed",
    "ats": "workday",
    "status": "ok",
-   "total": 250,
+   "total": 249,
    "kept": 23,
    "kind": "Medical devices",
    "hq_local": true
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 754,
+   "total": 756,
    "kept": 28,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 306,
+   "total": 314,
    "kept": 18,
    "kind": "Pharma",
    "hq_local": false
@@ -387,7 +387,7 @@
    "company": "Novartis",
    "ats": "workday",
    "status": "ok",
-   "total": 87,
+   "total": 85,
    "kept": 7,
    "kind": "Pharma",
    "hq_local": false
@@ -396,8 +396,8 @@
    "company": "Johnson & Johnson",
    "ats": "workday",
    "status": "ok",
-   "total": 31,
-   "kept": 22,
+   "total": 29,
+   "kept": 20,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -544,9 +544,99 @@
    "kept": 12,
    "kind": "Diagnostics",
    "hq_local": false
+  },
+  {
+   "company": "BioLegend",
+   "ats": "workday",
+   "status": "ok",
+   "total": 19,
+   "kept": 18,
+   "kind": "Life science tools",
+   "hq_local": false
+  },
+  {
+   "company": "Catalent",
+   "ats": "workday",
+   "status": "ok",
+   "total": 13,
+   "kept": 5,
+   "kind": "Contract manufacturing",
+   "hq_local": false
+  },
+  {
+   "company": "Orthofix",
+   "ats": "workday",
+   "status": "ok",
+   "total": 4,
+   "kept": 3,
+   "kind": "Medical devices",
+   "hq_local": false
+  },
+  {
+   "company": "Abzena",
+   "ats": "lever",
+   "status": "ok",
+   "total": 26,
+   "kept": 4,
+   "kind": "Contract manufacturing",
+   "hq_local": false
+  },
+  {
+   "company": "Werfen",
+   "ats": "icims",
+   "status": "ok",
+   "total": 110,
+   "kept": 11,
+   "kind": "Diagnostics",
+   "hq_local": false
+  },
+  {
+   "company": "Exagen",
+   "ats": "icims",
+   "status": "ok",
+   "total": 3,
+   "kept": 3,
+   "kind": "Diagnostics",
+   "hq_local": true
+  },
+  {
+   "company": "Bachem",
+   "ats": "successfactors",
+   "status": "ok",
+   "total": 26,
+   "kept": 16,
+   "kind": "Contract manufacturing",
+   "hq_local": false
+  },
+  {
+   "company": "Arcturus Therapeutics",
+   "ats": "adp",
+   "status": "ok",
+   "total": 3,
+   "kept": 3,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Artiva Biotherapeutics",
+   "ats": "bamboohr",
+   "status": "ok",
+   "total": 0,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "aTyr Pharma",
+   "ats": "paylocity",
+   "status": "ok",
+   "total": 0,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
   }
  ],
- "with_pay": 780,
+ "with_pay": 838,
  "funding_companies": 108,
  "funding_life": 58,
  "funding_start": "2026-01-01",
@@ -614,7 +704,7 @@
   }
  ],
  "new_today": 1,
- "closed_today": 0,
+ "closed_today": 2,
  "tracking_since": "2026-12-07",
  "prev_pull": "2026-12-07"
 }

@@ -4215,14 +4215,16 @@
    "company": "Johnson & Johnson",
    "title": "Director, Technical Product Management - Small Molecule Discovery",
    "posted": "2026-12-04",
-   "last": "2026-12-08"
+   "last": "2026-12-08",
+   "closed": "2026-12-08"
   },
   "https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Director-Technical-Product-Management--Predictive-Discovery_R-110612-1": {
    "first": "2026-12-08",
    "company": "Johnson & Johnson",
    "title": "Director Technical Product Management, Predictive Discovery",
    "posted": "2026-12-04",
-   "last": "2026-12-08"
+   "last": "2026-12-08",
+   "closed": "2026-12-08"
   },
   "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Director--Clinical-Pharmacology_R-107486-1": {
    "first": "2026-12-08",
@@ -5651,6 +5653,447 @@
    "title": "Equipment Mechanic 3",
    "posted": "2026-09-29",
    "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Technical-Application-Scientist---BioLegend--San-Diego-_JR-046135": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Technical Application Scientist - BioLegend (San Diego)",
+   "posted": "2026-12-03",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Value-Stream-Planner-II_JR-045288-1": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Value Stream Planner II",
+   "posted": "2026-08-31",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Facilities-Engineer_JR-045711": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Facilities Engineer",
+   "posted": "2026-10-09",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Shipping---Receiving-Specialist-I_JR-045869": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Shipping & Receiving Specialist I",
+   "posted": "2026-10-22",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Quality-Control-Associate-I---Bioassay_JR-045908": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Quality Control Associate I - Bioassay",
+   "posted": "2026-11-02",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Biochemist-I---GMP_JR-045981": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Biochemist I \u2013 GMP",
+   "posted": "2026-11-04",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Research-Associate-II---Bioassay_JR-046003": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Research Associate II - Bioassay",
+   "posted": "2026-11-09",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Biochemist-I-II---Recombinant-Protein-Manufacturing_JR-045979": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Biochemist I/II - Recombinant Protein Manufacturing",
+   "posted": "2026-11-09",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Warehouse-Lead--PM-Shift-_JR-045995": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Warehouse Lead (PM Shift)",
+   "posted": "2026-11-09",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Scientist---Immunoassay_JR-046027": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Scientist - Immunoassay",
+   "posted": "2026-11-10",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Packaging-Technician-I-II_JR-045996": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Packaging Technician I/II",
+   "posted": "2026-11-11",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Bottling-Technician-I-II_JR-046042": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Bottling Technician I/II",
+   "posted": "2026-11-17",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Research-Associate-I-II---Exploratory-R-D_JR-046048": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Research Associate I/II - Exploratory R&D",
+   "posted": "2026-11-19",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Packaging-Technician-I-II_JR-046046": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Packaging Technician I/II",
+   "posted": "2026-11-19",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Bottling-Technician-I-II_JR-046114": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Bottling Technician I/II",
+   "posted": "2026-12-02",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Research-Associate-I-II---Antibody-Applications_JR-045999": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Research Associate I/II - Antibody Applications",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Bottling-Technician-I-II_JR-046153": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Bottling Technician I/II",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Bottling-Technician-I-II---BMIA_JR-046218": {
+   "first": "2026-12-08",
+   "company": "BioLegend",
+   "title": "Bottling Technician I/II - BMIA",
+   "posted": "2026-12-03",
+   "last": "2026-12-08"
+  },
+  "https://catalent.wd1.myworkdayjobs.com/External/job/San-Diego-CA/Scientist-1--Analytical-Development_0097124-1": {
+   "first": "2026-12-08",
+   "company": "Catalent",
+   "title": "Scientist 1, Analytical Development",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://catalent.wd1.myworkdayjobs.com/External/job/San-Diego-CA/Distribution-Coordinator-I_0097483": {
+   "first": "2026-12-08",
+   "company": "Catalent",
+   "title": "Distribution Coordinator I",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://catalent.wd1.myworkdayjobs.com/External/job/San-Diego-CA/Manufacturing-Engineer-I_0097871": {
+   "first": "2026-12-08",
+   "company": "Catalent",
+   "title": "Manufacturing Engineer I",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://catalent.wd1.myworkdayjobs.com/External/job/San-Diego-CA/QA-Associate-I---Document-Control_0098278-1": {
+   "first": "2026-12-08",
+   "company": "Catalent",
+   "title": "QA Associate I - Document Control",
+   "posted": "2026-12-07",
+   "last": "2026-12-08"
+  },
+  "https://catalent.wd1.myworkdayjobs.com/External/job/Kansas-City-MO/Pre-Production-Specialist_0094105": {
+   "first": "2026-12-08",
+   "company": "Catalent",
+   "title": "Pre-Production Specialist",
+   "posted": "2026-11-11",
+   "last": "2026-12-08"
+  },
+  "https://orthofix.wd1.myworkdayjobs.com/External_Careers/job/Carlsbad/Critical-Facilities-Technician-II_OFX26189": {
+   "first": "2026-12-08",
+   "company": "Orthofix",
+   "title": "Facilities Technician II",
+   "posted": "2026-06-05",
+   "last": "2026-12-08"
+  },
+  "https://orthofix.wd1.myworkdayjobs.com/External_Careers/job/Carlsbad/Design-Engineer_OFX26252": {
+   "first": "2026-12-08",
+   "company": "Orthofix",
+   "title": "Design Engineer",
+   "posted": "2026-05-20",
+   "last": "2026-12-08"
+  },
+  "https://orthofix.wd1.myworkdayjobs.com/External_Careers/job/Carlsbad/Clinical-Appeals-Manager_OFX26383": {
+   "first": "2026-12-08",
+   "company": "Orthofix",
+   "title": "Clinical Appeals Manager",
+   "posted": "2026-12-02",
+   "last": "2026-12-08"
+  },
+  "https://jobs.eu.lever.co/abzena/45122ca9-eee4-4ed7-895f-ca58add4c55b": {
+   "first": "2026-12-08",
+   "company": "Abzena",
+   "title": "Lead, Manufacturing Operations",
+   "posted": "2026-11-13",
+   "last": "2026-12-08"
+  },
+  "https://jobs.eu.lever.co/abzena/3d8f148f-ec8d-4e8d-8313-d45cab20092a": {
+   "first": "2026-12-08",
+   "company": "Abzena",
+   "title": "QA Training Manager",
+   "posted": "2026-10-17",
+   "last": "2026-12-08"
+  },
+  "https://jobs.eu.lever.co/abzena/cc32939f-3155-4da0-b1fc-0ef92e0e323d": {
+   "first": "2026-12-08",
+   "company": "Abzena",
+   "title": "QC Associate I, Microbiology Contractor",
+   "posted": "2026-11-23",
+   "last": "2026-12-08"
+  },
+  "https://jobs.eu.lever.co/abzena/53193d65-4e3b-44a7-950b-fe43d3fc2790": {
+   "first": "2026-12-08",
+   "company": "Abzena",
+   "title": "Sr Associate, Process Development - Downstream",
+   "posted": "2026-11-05",
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11772/research-associate-i-ii/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Research Associate I/II",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11767/quality-assurance-technical-writer/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Quality Assurance Technical Writer",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11494/manufacturing-associate-i---elisa-controls/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Manufacturing Associate I - ELISA Controls",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11393/quality-engineer-iii/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Quality Engineer III",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11390/customer-service-coordinator-i/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Customer Service Coordinator I",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11206/manager%2c-r%26d---assay-feasibility/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Manager, R&D - Assay Feasibility",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11076/product-line-support-manager/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Product Line Support Manager",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/11068/patient-blood-management-sales-consultant-%28west-region%29/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Patient Blood Management Sales Consultant (West Region)",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/10988/qa-complaint-analyst--ii/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "QA Complaint Analyst II",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/10909/senior-staff-software-engineer%2c-r%26d/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Senior Staff Software Engineer, R&D",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-werfen.icims.com/jobs/10487/director-of-product-quality/job": {
+   "first": "2026-12-08",
+   "company": "Werfen",
+   "title": "Director of Product Quality",
+   "posted": null,
+   "last": "2026-12-08"
+  },
+  "https://careers-exagen.icims.com/jobs/1563/biostatistician/job": {
+   "first": "2026-12-08",
+   "company": "Exagen",
+   "title": "Biostatistician",
+   "posted": "2026-11-24",
+   "last": "2026-12-08"
+  },
+  "https://careers-exagen.icims.com/jobs/1530/laboratory-technician-i/job": {
+   "first": "2026-12-08",
+   "company": "Exagen",
+   "title": "Laboratory Technician I",
+   "posted": "2026-11-16",
+   "last": "2026-12-08"
+  },
+  "https://careers-exagen.icims.com/jobs/1526/clinical-laboratory-scientist-ii/job": {
+   "first": "2026-12-08",
+   "company": "Exagen",
+   "title": "Clinical Laboratory Scientist II",
+   "posted": "2026-10-23",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Sr-Principal-Validation-Engineer-CA-92081/1441580433/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Sr / Principal Validation Engineer",
+   "posted": "2026-11-22",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Technical-Writer-III-CA-92081/1456622033/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Technical Writer III",
+   "posted": "2026-11-11",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Sr_-Quality-Assurance-Specialist-CA-92081/1433194533/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Sr. Quality Assurance Specialist",
+   "posted": "2026-11-29",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Facility-Operations-Technician-IIIIIISr_-CA-92081/1412980033/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Facility Operations Technician I/II/III/Sr.",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Project-Engineer-Sr_-Project-Engineer-CA-92081/1456953433/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Project Engineer / Sr. Project Engineer",
+   "posted": "2026-11-12",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Technical-Writer-II-CA-92081/1456994933/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Technical Writer II",
+   "posted": "2026-11-12",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Quality-Control-System-Administrator-CA-92081/1439824633/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Quality Control System Administrator",
+   "posted": "2026-11-18",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Quality-Control-Scientist-CA-92081/1428088033/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Quality Control Scientist",
+   "posted": "2026-11-14",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Sr_-Product-Leader-%28CMC%29-CA-92081/1447794433/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Sr. Product Leader (CMC)",
+   "posted": "2026-11-12",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Sr_-Analytical-Quality-Assurance-Specialist-CA-92081/1452267133/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Sr. Analytical Quality Assurance Specialist",
+   "posted": "2026-11-26",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Manufacturing-Systems-Engineer-CA-92081/1443479633/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Manufacturing Systems Engineer",
+   "posted": "2026-11-28",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Production-Project-Manager-CA-92081/1456526033/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Production Project Manager",
+   "posted": "2026-11-11",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Sr_-Engineering-Project-Manager-CA-92081/1413012533/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Sr. Engineering Project Manager",
+   "posted": "2026-11-30",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-AISQ-Equipment-Specialist-CA-92081/1457743533/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "AISQ Equipment Specialist",
+   "posted": "2026-11-16",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Sr_-Product-Quality-Manager-CA-92081/1448679633/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Sr. Product Quality Manager",
+   "posted": "2026-11-14",
+   "last": "2026-12-08"
+  },
+  "https://careers.bachem.com/job/Vista-Procurement-Project-Manager%2C-CAPEX-Projects-CA-92081/1443482333/": {
+   "first": "2026-12-08",
+   "company": "Bachem",
+   "title": "Procurement Project Manager, CAPEX Projects",
+   "posted": "2026-11-28",
+   "last": "2026-12-08"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13467e50-14e0-4ae3-b7af-fa2196c7c382&ccId=273966895617_8123&lang=en_US&jobId=564324": {
+   "first": "2026-12-08",
+   "company": "Arcturus Therapeutics",
+   "title": "Senior Research Associate II",
+   "posted": "2026-12-03",
+   "last": "2026-12-08"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13467e50-14e0-4ae3-b7af-fa2196c7c382&ccId=273966895617_8123&lang=en_US&jobId=564187": {
+   "first": "2026-12-08",
+   "company": "Arcturus Therapeutics",
+   "title": "Senior Director, Drug Discovery & Target Identification",
+   "posted": "2026-12-02",
+   "last": "2026-12-08"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13467e50-14e0-4ae3-b7af-fa2196c7c382&ccId=273966895617_8123&lang=en_US&jobId=559748": {
+   "first": "2026-12-08",
+   "company": "Arcturus Therapeutics",
+   "title": "Research Assistant / Research Associate I, Molecular Biology",
+   "posted": "2026-09-01",
+   "last": "2026-12-08"
   }
  },
  "companies": {
@@ -5713,6 +6156,16 @@
   "Neurelis": "2026-12-08",
   "AbbVie": "2026-12-08",
   "Alphatec Spine": "2026-12-08",
-  "Hologic": "2026-12-08"
+  "Hologic": "2026-12-08",
+  "BioLegend": "2026-12-08",
+  "Catalent": "2026-12-08",
+  "Orthofix": "2026-12-08",
+  "Abzena": "2026-12-08",
+  "Werfen": "2026-12-08",
+  "Exagen": "2026-12-08",
+  "Bachem": "2026-12-08",
+  "Arcturus Therapeutics": "2026-12-08",
+  "Artiva Biotherapeutics": "2026-12-08",
+  "aTyr Pharma": "2026-12-08"
  }
 }

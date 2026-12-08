@@ -3,7 +3,7 @@
 
 Sources (all public, no keys):
   - Employers' own careers systems: Workday, Greenhouse, Lever, Ashby, UKG, Paylocity,
-    SmartRecruiters, Workable and Oracle Recruiting
+    SmartRecruiters, Workable, Oracle Recruiting, iCIMS, SuccessFactors, ADP and BambooHR
   - SEC EDGAR full-text search for Form D filings (new private funding)
   - ClinicalTrials.gov (recruiting trials by lead sponsor)
 
@@ -179,7 +179,7 @@ def greenhouse(b):
 
 
 def lever(b):
-    raw = get(f"https://api.lever.co/v0/postings/{b['token']}?mode=json")
+    raw = get(f"https://{b.get('api', 'api.lever.co')}/v0/postings/{b['token']}?mode=json")
     if not raw:
         return None
     out = []
@@ -508,8 +508,138 @@ def oracle(b):
     return rows
 
 
+def icims(b):
+    """iCIMS careers sites: a paged list, then each role's own page for date and pay."""
+    base, out, pg, pages = f"https://{b['host']}/jobs/search?ss=1&in_iframe=1", [], 0, 1
+    while pg < pages and pg < 40:
+        t = text_of(f"{base}&pr={pg}")
+        if not t:
+            if pg == 0:
+                return None
+            break
+        m = re.search(r"Page \d+ of (\d+)", t)
+        pages = int(m.group(1)) if m else 1
+        for card in t.split('class="iCIMS_JobCardItem"')[1:]:
+            link = re.search(r'<a href="([^"]+/jobs/\d+/[^"]+)"[^>]*class="iCIMS_Anchor"', card)
+            title = re.search(r"<h3[^>]*>\s*(.*?)\s*</h3>", card, re.S)
+            place = re.search(r"Job Locations\s*</span>\s*<span[^>]*>\s*(.*?)\s*</span>", card, re.S)
+            if not (link and title):
+                continue
+            # "US-CA-San Diego | US-MA-Bedford" -> "San Diego, CA; Bedford, MA"
+            places = []
+            for part in strip_html(place.group(1) if place else "").split("|"):
+                bits = [x.strip() for x in part.strip().split("-", 2)]
+                places.append(f"{bits[2]}, {bits[1]}" if len(bits) == 3 else part.strip())
+            out.append(dict(title=strip_html(title.group(1)), location="; ".join(x for x in places if x), dept="",
+                            url=html.unescape(link.group(1)).split("?")[0], posted=None, pay=None))
+        pg += 1
+        time.sleep(0.3)
+    b["_listed"] = len(out)
+    out = [r for r in out if is_local(r["location"]) or (b["hq_local"] and is_open_remote(r["location"]))]
+
+    def read(r):
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text_of(r["url"] + "?in_iframe=1"), re.S):
+            try:
+                o = json.loads(block)
+            except ValueError:
+                continue
+            # Some sites fill in a made-up date: the moment of the request, moved back whole years.
+            made_up = str(o.get("datePosted"))[4:] == str(o.get("validThrough"))[4:]
+            r["posted"] = None if made_up else iso(o.get("datePosted"))
+            r["dept"] = o.get("occupationalCategory") or ""
+            return pay_from_text(strip_html(o.get("description")))
+        return None
+    return fill_pay(out, read)
+
+
+def successfactors(b):
+    """SAP SuccessFactors careers sites, searched by city."""
+    found, ok = {}, False
+    for city in b.get("search") or ["San Diego", "Carlsbad", "Vista", "Oceanside"]:
+        start = 0
+        while start < 500:
+            t = text_of(f"https://{b['host']}/search/?q=&locationsearch={urllib.parse.quote(city)}&startrow={start}")
+            if not t:
+                break
+            ok = True
+            rows = t.split('<tr class="data-row">')[1:]
+            for row in rows:
+                link = re.search(r'<a href="(/job/[^"]+)" class="jobTitle-link">\s*(.*?)\s*</a>', row, re.S)
+                place = re.search(r'<span class="jobLocation">\s*([^<]+?)\s*</span>', row)
+                when = re.search(r'<span class="jobDate">\s*([^<]+?)\s*</span>', row)
+                if not link:
+                    continue
+                posted = None
+                try:
+                    posted = dt.datetime.strptime(when.group(1), "%b %d, %Y").date().isoformat() if when else None
+                except ValueError:
+                    pass
+                loc = re.sub(r",\s*US\b.*$", "", strip_html(place.group(1))) if place else ""
+                found[link.group(1)] = dict(title=strip_html(link.group(2)), location=loc, dept="",
+                                            url=f"https://{b['host']}{link.group(1)}", posted=posted, pay=None)
+            if len(rows) < 25:
+                break
+            start += 25
+    if not ok:
+        return None
+    b["_listed"] = len(found)
+    out = [r for r in found.values() if is_local(r["location"])]
+    return fill_pay(out, lambda r: pay_from_text(strip_html(text_of(r["url"]))))
+
+
+def adp(b):
+    """ADP Workforce Now career centers. The list already carries the pay range."""
+    q = f"cid={b['token']}&ccId={b['cc']}&lang=en_US"
+    raw = get(f"https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions?{q}&locale=en_US&$top=200")
+    if not raw:
+        return None
+    out = []
+    for r in json.loads(raw).get("jobRequisitions") or []:
+        g = r.get("customFieldGroup") or {}
+        strings = {f["nameCode"]["codeValue"]: f.get("stringValue") for f in g.get("stringFields") or []}
+        codes = {f["nameCode"]["codeValue"]: f.get("shortName") for f in g.get("codeFields") or []}
+        places = [((l.get("nameCode") or {}).get("shortName") or "").strip() for l in r.get("requisitionLocations") or []]
+        loc = "; ".join(re.sub(r",\s*US$", "", x) for x in places if x) or "Remote"
+        pg, pay = r.get("payGradeRange") or {}, None
+        lo, hi = (pg.get("minimumRate") or {}).get("amountValue"), (pg.get("maximumRate") or {}).get("amountValue")
+        if lo and hi:
+            pay = (round(lo, 2), round(hi, 2), "hour") if "hour" in (codes.get("SalaryType") or "").lower() else (int(lo), int(hi), "year")
+        out.append(dict(title=(r.get("requisitionTitle") or "").strip(), location=loc, dept=strings.get("JobClass") or "",
+                        url=f"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?{q}&jobId={strings.get('ExternalJobID')}",
+                        posted=iso(r.get("postDate")), pay=pay))
+    b["_listed"] = len(out)
+    return [r for r in out if is_local(r["location"]) or (b["hq_local"] and is_open_remote(r["location"]))]
+
+
+def bamboohr(b):
+    base = f"https://{b['token']}.bamboohr.com/careers"
+    raw = get(base + "/list")
+    if not raw:
+        return None
+    out = []
+    for j in json.loads(raw).get("result") or []:
+        l = j.get("location") or j.get("atsLocation") or {}
+        loc = ", ".join(x for x in (l.get("city"), l.get("state") or l.get("province")) if x)
+        if j.get("isRemote") or str(j.get("locationType")) == "1":
+            loc = f"{loc} (remote possible)" if loc else "Remote"
+        out.append(dict(title=(j.get("jobOpeningName") or "").strip(), location=loc, dept=j.get("departmentLabel") or "",
+                        url=f"{base}/{j['id']}", posted=None, pay=None, _id=j["id"]))
+    b["_listed"] = len(out)
+    out = [r for r in out if is_local(r["location"]) or (b["hq_local"] and is_open_remote(r["location"]))]
+
+    def read(r):
+        jo = (json.loads(get(f"{base}/{r['_id']}/detail") or b"{}").get("result") or {}).get("jobOpening") or {}
+        r["posted"] = iso(jo.get("datePosted"))
+        return pay_from_text(str(jo.get("compensation") or "")) or pay_from_text(strip_html(jo.get("description")))
+    rows = fill_pay(out, read)
+    for r in rows:
+        r.pop("_id", None)
+    return rows
+
+
 FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday, "ukg": ukg, "paylocity": paylocity,
-         "smartrecruiters": smartrecruiters, "workable": workable, "oracle": oracle}
+         "smartrecruiters": smartrecruiters, "workable": workable, "oracle": oracle, "icims": icims,
+         "successfactors": successfactors, "adp": adp, "bamboohr": bamboohr}
 
 
 def pull_jobs():
@@ -528,7 +658,7 @@ def pull_jobs():
                 # Keep roles based here, plus remote/field roles at companies headquartered here.
                 if not (local or (b["hq_local"] and is_open_remote(r["location"]))):
                     continue
-                if re.search(r"talent community|general interest|future opportunit|open application|symposium|non-?paid|unpaid", r["title"], re.I):
+                if re.search(r"talent community|general interest|future opportunit|open application|general application|symposium|non-?paid|unpaid", r["title"], re.I):
                     continue  # a sign-up form, not an open role
                 key = (re.sub(r"[^a-z0-9]", "", r["title"].lower()), r["location"].lower(), r["posted"])
                 if key in seen_keys:

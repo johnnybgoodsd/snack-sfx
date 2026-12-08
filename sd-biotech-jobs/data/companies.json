@@ -241,6 +241,22 @@
   "hq_local": true
  },
  {
+  "company": "Arcturus Therapeutics",
+  "kind": "Biotech",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 2,
+  "phases": [
+   "Phase 2"
+  ],
+  "signals": 2,
+  "hq_local": true
+ },
+ {
   "company": "Erasca",
   "kind": "Biotech",
   "roles": 3,
@@ -505,7 +521,7 @@
  {
   "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 22,
+  "roles": 20,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -519,6 +535,20 @@
  {
   "company": "Abbott",
   "kind": "Medical devices",
+  "roles": 18,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "BioLegend",
+  "kind": "Life science tools",
   "roles": 18,
   "tracked": true,
   "filing": null,
@@ -557,6 +587,20 @@
   "phases": [],
   "signals": 1,
   "hq_local": true
+ },
+ {
+  "company": "Bachem",
+  "kind": "Contract manufacturing",
+  "roles": 16,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
  },
  {
   "company": "Insulet",
@@ -629,6 +673,20 @@
   "hq_local": false
  },
  {
+  "company": "Werfen",
+  "kind": "Diagnostics",
+  "roles": 11,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Salk Institute",
   "kind": "Research institute",
   "roles": 8,
@@ -685,8 +743,36 @@
   "hq_local": false
  },
  {
+  "company": "Catalent",
+  "kind": "Contract manufacturing",
+  "roles": 5,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "AbbVie",
   "kind": "Pharma",
+  "roles": 4,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Abzena",
+  "kind": "Contract manufacturing",
   "roles": 4,
   "tracked": true,
   "filing": null,
@@ -741,8 +827,36 @@
   "hq_local": true
  },
  {
+  "company": "Exagen",
+  "kind": "Diagnostics",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
   "company": "Merck",
   "kind": "Pharma",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Orthofix",
+  "kind": "Medical devices",
   "roles": 3,
   "tracked": true,
   "filing": null,
@@ -1028,21 +1142,6 @@
   "amount_sold": 100000
  },
  {
-  "company": "Arcturus Therapeutics",
-  "kind": null,
-  "roles": 0,
-  "tracked": false,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": 2,
-  "phases": [
-   "Phase 2"
-  ],
-  "signals": 1
- },
- {
   "company": "Artelo Biosciences",
   "kind": null,
   "roles": 0,
@@ -1059,9 +1158,9 @@
  },
  {
   "company": "aTyr Pharma",
-  "kind": null,
+  "kind": "Biotech",
   "roles": 0,
-  "tracked": false,
+  "tracked": true,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -1070,7 +1169,8 @@
   "phases": [
    "Phase 2"
   ],
-  "signals": 1
+  "signals": 1,
+  "hq_local": true
  },
  {
   "company": "Avidity Biosciences",
@@ -1858,6 +1958,20 @@
    "Phase 3"
   ],
   "signals": 1
+ },
+ {
+  "company": "Artiva Biotherapeutics",
+  "kind": "Biotech",
+  "roles": 0,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 0,
+  "hq_local": true
  },
  {
   "company": "Boundless Bio",
