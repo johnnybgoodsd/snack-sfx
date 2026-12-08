@@ -1,9 +1,9 @@
 {
- "built": "2026-12-08T04:35Z",
- "date": "2026-12-07",
+ "built": "2026-12-08T10:38Z",
+ "date": "2026-12-08",
  "region": "San Diego County",
- "jobs": 493,
- "employers": 29,
+ "jobs": 506,
+ "employers": 32,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
@@ -168,10 +168,73 @@
    "hq_local": true
   },
   {
+   "company": "Janux Therapeutics",
+   "ats": "lever",
+   "status": "ok",
+   "total": 10,
+   "kept": 10,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Boundless Bio",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 0,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Bright Peak Therapeutics",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 0,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Plexium",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 0,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Empirico",
+   "ats": "lever",
+   "status": "ok",
+   "total": 0,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Kyowa Kirin",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 21,
+   "kept": 1,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Cellanome",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 7,
+   "kept": 1,
+   "kind": "Life science tools",
+   "hq_local": false
+  },
+  {
    "company": "Illumina",
    "ats": "workday",
    "status": "ok",
-   "total": 186,
+   "total": 187,
    "kept": 65,
    "kind": "Genomics tools",
    "hq_local": true
@@ -180,7 +243,7 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 282,
+   "total": 289,
    "kept": 59,
    "kind": "Medical devices",
    "hq_local": true
@@ -207,7 +270,7 @@
    "company": "ResMed",
    "ats": "workday",
    "status": "ok",
-   "total": 251,
+   "total": 249,
    "kept": 23,
    "kind": "Medical devices",
    "hq_local": true
@@ -225,7 +288,7 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 69,
+   "total": 66,
    "kept": 50,
    "kind": "Medical devices",
    "hq_local": false
@@ -243,8 +306,8 @@
    "company": "Vertex Pharmaceuticals",
    "ats": "workday",
    "status": "ok",
-   "total": 13,
-   "kept": 12,
+   "total": 14,
+   "kept": 13,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -285,7 +348,7 @@
    "hq_local": false
   }
  ],
- "with_pay": 486,
+ "with_pay": 496,
  "funding_companies": 108,
  "funding_life": 58,
  "funding_start": "2026-01-01",
@@ -352,8 +415,8 @@
    "year": 2026
   }
  ],
- "new_today": 0,
+ "new_today": 1,
  "closed_today": 0,
  "tracking_since": "2026-12-07",
- "prev_pull": null
+ "prev_pull": "2026-12-07"
 }

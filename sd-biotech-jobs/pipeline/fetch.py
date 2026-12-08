@@ -369,6 +369,12 @@ def track(jobs, boards):
     if seen["last_pull"] != today:
         seen["prev_pull"], seen["last_pull"] = seen["last_pull"], today
     roles, since = seen["roles"], seen["since"]
+    # The day each employer was first read. Its roles on that day were already open, so they are not "new".
+    added = seen.setdefault("companies", {})
+    for e in roles.values():
+        added[e["company"]] = min(added.get(e["company"], e["first"]), e["first"])
+    for b in boards:
+        added.setdefault(b["company"], today)
     current = set()
     for j in jobs:
         current.add(j["url"])
@@ -377,10 +383,10 @@ def track(jobs, boards):
         e.pop("closed", None)
         j["first_seen"] = e["first"]
         # Roles already open on the first day of tracking are not "new".
-        j["new"] = e["first"] == today and today != since
+        j["new"] = e["first"] == today and today != since and added[j["company"]] != today
         if j["posted"]:
             j["age"] = max(0, (TODAY - dt.date.fromisoformat(j["posted"])).days)
-        elif e["first"] != since:
+        elif e["first"] not in (since, added[j["company"]]):
             j["age"], j["age_min"] = (TODAY - dt.date.fromisoformat(e["first"])).days, True  # open at least this long
         else:
             j["age"] = None

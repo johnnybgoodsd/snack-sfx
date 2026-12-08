@@ -107,6 +107,23 @@
   "hq_local": true
  },
  {
+  "company": "Janux Therapeutics",
+  "kind": "Biotech",
+  "roles": 10,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 4,
+  "phases": [
+   "Early Phase 1",
+   "Phase 1"
+  ],
+  "signals": 2,
+  "hq_local": true
+ },
+ {
   "company": "Element Biosciences",
   "kind": "Genomics tools",
   "roles": 8,
@@ -402,7 +419,7 @@
  {
   "company": "Vertex Pharmaceuticals",
   "kind": "Pharma",
-  "roles": 12,
+  "roles": 13,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -498,6 +515,20 @@
   "hq_local": false
  },
  {
+  "company": "Cellanome",
+  "kind": "Life science tools",
+  "roles": 1,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Genalyte",
   "kind": "Diagnostics",
   "roles": 1,
@@ -510,6 +541,20 @@
   "phases": [],
   "signals": 1,
   "hq_local": true
+ },
+ {
+  "company": "Kyowa Kirin",
+  "kind": "Pharma",
+  "roles": 1,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
  },
  {
   "company": "Singular Genomics",
@@ -1095,22 +1140,6 @@
   "signals": 1
  },
  {
-  "company": "Janux Therapeutics",
-  "kind": null,
-  "roles": 0,
-  "tracked": false,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": 4,
-  "phases": [
-   "Early Phase 1",
-   "Phase 1"
-  ],
-  "signals": 1
- },
- {
   "company": "KymaThera",
   "kind": null,
   "roles": 0,
@@ -1586,6 +1615,62 @@
    "Phase 3"
   ],
   "signals": 1
+ },
+ {
+  "company": "Boundless Bio",
+  "kind": "Biotech",
+  "roles": 0,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 0,
+  "hq_local": true
+ },
+ {
+  "company": "Bright Peak Therapeutics",
+  "kind": "Biotech",
+  "roles": 0,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 0,
+  "hq_local": true
+ },
+ {
+  "company": "Empirico",
+  "kind": "Biotech",
+  "roles": 0,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 0,
+  "hq_local": true
+ },
+ {
+  "company": "Plexium",
+  "kind": "Biotech",
+  "roles": 0,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 0,
+  "hq_local": true
  },
  {
   "company": "TriLink BioTechnologies",
