@@ -393,10 +393,10 @@ const built = new Date(meta.date + "T12:00:00").toLocaleDateString("en-US", { mo
 const yearly = jobs.filter((j) => j.pay_unit === "year");
 const overall = median(yearly.map(mid));
 $("kicker").textContent = `READ FROM EMPLOYER CAREERS FEEDS · ${built.toUpperCase()}`;
-$("lede").innerHTML = `<b>${meta.jobs} open roles</b> at <b>${meta.employers} employers</b>, taken from each company's own careers feed. ${meta.with_pay === meta.jobs ? "Every one publishes a pay range." : meta.with_pay + " of them publish a pay range."} The middle salaried role pays about <b>${k(overall)}</b> a year.`;
+$("lede").innerHTML = `<b>${meta.jobs} open roles</b> at <b>${meta.employers} employers</b>, taken from each company's own careers feed. ${meta.with_pay === meta.jobs ? "Every one publishes a pay range." : "Pay is shown for " + meta.with_pay + " of them."} The middle salaried role pays about <b>${k(overall)}</b> a year.`;
 $("facts").innerHTML = [
   [meta.jobs, "open roles tracked"],
-  [Math.round((meta.with_pay / meta.jobs) * 100) + "%", "list a pay range"],
+  [Math.round((meta.with_pay / meta.jobs) * 100) + "%", "with the pay range shown"],
   [meta.funding_life, "life science companies filed new funding in 2026"],
   [companies.filter((c) => c.trials).length, "companies with trials enrolling now"],
 ].map(([n, l]) => `<li><span class="n">${n}</span><span class="l">${l}</span></li>`).join("");
@@ -406,7 +406,7 @@ const LO = 40000, HI = 360000, TICKS = [100000, 150000, 200000, 250000, 300000, 
 const x = (v) => ((Math.min(HI, Math.max(LO, v)) - LO) / (HI - LO)) * 100;
 const teams = [...new Set(yearly.map((j) => j.fn))]
   .map((fn) => { const rows = yearly.filter((j) => j.fn === fn); return { fn, rows, med: median(rows.map(mid)) }; })
-  .filter((t) => t.rows.length >= 3)
+  .filter((t) => t.rows.length >= 3 && t.fn !== "Other")
   .sort((a, b) => b.med - a.med);
 const grid = $("lane-grid");
 let lanesHtml = `<span class="sp"></span><div class="axis">${TICKS.map((t) => `<span style="left:${x(t)}%">${k(t)}</span>`).join("")}</div><span class="sp"></span>`;
@@ -474,7 +474,7 @@ function renderJobs() {
       <div><h3><a href="${esc(j.url)}">${esc(j.title)}</a></h3>
         <div class="co"><b>${esc(j.company)}</b> · ${esc(j.location)}</div></div>
       <div class="tags"><span class="chip">${esc(j.fn)}</span><span class="chip lvl">${esc(j.level)}</span></div>
-      <div class="pay${j.pay_min ? "" : " none"}">${j.pay_min ? payText(j) : "Pay not listed"}</div>
+      <div class="pay${j.pay_min ? "" : " none"}">${j.pay_min ? payText(j) : "See posting for pay"}</div>
       <div class="age${j.age != null && j.age <= 7 ? " new" : ""}">${ageText(j.age)}</div>
     </li>`).join("") : `<li class="empty">No roles match these filters. Clear a filter to see more.</li>`;
   const left = rows.length - show.length;
@@ -562,11 +562,11 @@ $("signup-form").addEventListener("submit", async (e) => {
 /* ---------- method ---------- */
 const boardsOk = meta.boards.filter((b) => b.status === "ok").length;
 $("method-grid").innerHTML = [
-  ["Open roles", `Read from ${boardsOk} employers' public careers feeds (Greenhouse, Lever and Ashby). A role is listed if it is based in San Diego County, or is open to remote work at a company headquartered here.`],
+  ["Open roles", `Read from ${boardsOk} employers' public careers systems (Workday, Greenhouse, Lever and Ashby). A role is listed if it is based in San Diego County, or is open to remote work at a company headquartered here.`],
   ["Pay", "The range is the one the employer wrote in the posting. Nothing is estimated. Roles with no published range say so."],
   ["Funding", "Form D notices filed with the SEC since January by companies with a San Diego County address, with the amount each one reports as sold. Investment funds are left out."],
   ["Trials", "Counts of studies marked as recruiting on ClinicalTrials.gov where the company is the lead sponsor."],
-  ["What is missing", "Employers whose careers pages run on other systems, including Illumina, Dexcom, Neurocrine and Crinetics, are not read yet. Their trials and funding still appear."],
+  ["What is missing", "Some employers are not read yet, including Halozyme, Ionis, Crinetics and Thermo Fisher. Their trials and funding still appear. Where no pay range could be read, the row says to check the posting."],
 ].map(([h, p]) => `<div><h3>${h}</h3><p>${p}</p></div>`).join("");
 $("foot").textContent = `Data read ${built}. Check each posting with the employer before you apply.`;
 </script>

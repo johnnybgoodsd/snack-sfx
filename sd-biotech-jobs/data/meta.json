@@ -1,9 +1,9 @@
 {
- "built": "2026-12-08T04:04Z",
+ "built": "2026-12-08T04:25Z",
  "date": "2026-12-08",
  "region": "San Diego County",
- "jobs": 105,
- "employers": 16,
+ "jobs": 493,
+ "employers": 29,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
@@ -166,9 +166,126 @@
    "kept": 12,
    "kind": "Biotech",
    "hq_local": true
+  },
+  {
+   "company": "Illumina",
+   "ats": "workday",
+   "status": "ok",
+   "total": 186,
+   "kept": 65,
+   "kind": "Genomics tools",
+   "hq_local": true
+  },
+  {
+   "company": "Dexcom",
+   "ats": "workday",
+   "status": "ok",
+   "total": 282,
+   "kept": 59,
+   "kind": "Medical devices",
+   "hq_local": true
+  },
+  {
+   "company": "Neurocrine Biosciences",
+   "ats": "workday",
+   "status": "ok",
+   "total": 145,
+   "kept": 92,
+   "kind": "Pharma",
+   "hq_local": true
+  },
+  {
+   "company": "Tandem Diabetes Care",
+   "ats": "workday",
+   "status": "ok",
+   "total": 32,
+   "kept": 18,
+   "kind": "Medical devices",
+   "hq_local": true
+  },
+  {
+   "company": "ResMed",
+   "ats": "workday",
+   "status": "ok",
+   "total": 251,
+   "kept": 23,
+   "kind": "Medical devices",
+   "hq_local": true
+  },
+  {
+   "company": "QuidelOrtho",
+   "ats": "workday",
+   "status": "ok",
+   "total": 15,
+   "kept": 3,
+   "kind": "Diagnostics",
+   "hq_local": true
+  },
+  {
+   "company": "BD",
+   "ats": "workday",
+   "status": "ok",
+   "total": 69,
+   "kept": 50,
+   "kind": "Medical devices",
+   "hq_local": false
+  },
+  {
+   "company": "Eli Lilly",
+   "ats": "workday",
+   "status": "ok",
+   "total": 32,
+   "kept": 28,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Vertex Pharmaceuticals",
+   "ats": "workday",
+   "status": "ok",
+   "total": 13,
+   "kept": 12,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Takeda",
+   "ats": "workday",
+   "status": "ok",
+   "total": 1,
+   "kept": 1,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Pfizer",
+   "ats": "workday",
+   "status": "ok",
+   "total": 17,
+   "kept": 15,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "ats": "workday",
+   "status": "ok",
+   "total": 19,
+   "kept": 18,
+   "kind": "Pharma",
+   "hq_local": false
+  },
+  {
+   "company": "Gilead Sciences",
+   "ats": "workday",
+   "status": "ok",
+   "total": 4,
+   "kept": 4,
+   "kind": "Pharma",
+   "hq_local": false
   }
  ],
- "with_pay": 105,
+ "with_pay": 486,
  "funding_companies": 108,
  "funding_life": 58,
  "funding_start": "2026-01-01",

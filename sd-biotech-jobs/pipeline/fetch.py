@@ -36,7 +36,7 @@ CTX = ssl.create_default_context(cafile=_ca)
 TODAY = dt.date.today()
 
 
-def get(url, ua=UA, tries=3):
+def get(url, ua=UA, tries=6):
     err = None
     for i in range(tries):
         try:
@@ -47,8 +47,13 @@ def get(url, ua=UA, tries=3):
             err = e
             if e.code in (403, 404):
                 break
+            if e.code == 429:  # asked to slow down: wait longer each time
+                time.sleep(6 * (i + 1))
+                continue
         except Exception as e:  # network hiccup: retry
             err = e
+        if i >= 2:
+            break
         time.sleep(1.5 * (i + 1))
     print(f"  ! {url} -> {err}", file=sys.stderr)
     return None
@@ -57,24 +62,23 @@ def get(url, ua=UA, tries=3):
 # ---------- classification ----------
 
 FUNCTIONS = [
-    ("Corporate", r"accountant|accounting|\bfinance|financial|fp&a|payroll|receptionist|executive assistant|human resources|\bhr\b|recruit|talent acquisition|counsel|paralegal|legal|investor relations|treasury|\btax\b|business systems|\bit\b"),
+    ("Corporate", r"accountant|accounting|\bfinance|financial|fp&a|payroll|receptionist|executive assistant|human resources|\bhr\b|hrbp|recruit|talent acquisition|counsel|paralegal|legal|investor relations|treasury|\btax\b|transfer pricing|business systems|\bit\b|information security|cyber"),
     ("Regulatory", r"regulatory"),
-    ("Quality", r"\bquality\b|\bqa\b|\bqc\b|gmp|validation|compliance"),
-    ("Medical affairs", r"medical affairs|medical science liaison|\bmsl\b|medical director|medical information|heor|real-world evidence|medical communications"),
-    ("Clinical", r"clinical|clin ops|trial|biostat|pharmacovigilance|\bpv\b|drug safety|\bsafety\b|medical monitor|data management|statistical programm|translational medicine"),
-    ("Manufacturing & CMC", r"manufactur|\bcmc\b|process develop|supply chain|production|formulation|analytical develop|facilities|logistics|materials|warehouse|procurement|technical operations"),
-    ("Commercial", r"sales|marketing|commercial|account (manager|director|executive)|national account|business development|market access|territory|customer|field application|genomic specialist|product manager|brand|reimbursement|payer|patient access|family support"),
-    ("Engineering & data", r"software|data scien|machine learning|\bml\b|\bai\b|bioinformat|computational|engineer|devops|informatics|platform|developer|lab-in-the-loop|ehr|automation"),
-    ("Research", r"scientist|research|biology|chemist|discovery|pharmacolog|toxicolog|\bdmpk\b|assay|immunolog|genomic|laboratory|lab |in vivo|in vitro|protein|antibod|sequencing|r&d"),
+    ("Quality", r"\bquality\b|\bqa\b|\bqc\b|gmp|validation|compliance|post market surveillance|complaint"),
+    ("Medical affairs", r"medical affairs|medical science liaison|\bmsl\b|medical director|medical information|heor|real-world evidence|medical communications|medical writer"),
+    ("Clinical", r"clinical|clin ops|trial|biostat|statistic|pharmacovigilance|\bpv\b|drug safety|\bsafety\b|medical monitor|data management|statistical programm|translational medicine"),
+    ("Manufacturing & supply", r"manufactur|\bcmc\b|process develop|supply ?chain|sourcing|production|formulation|drug product|analytical develop|facilit|maintenance|logistics|material|warehouse|procurement|technical operations|planner|planning|global trade|product support|repair|operator|assembler|technician"),
+    ("Commercial", r"sales|marketing|commercial|account (manager|director|executive)|national account|business development|business manager|market access|territory|customer|field|genomic specialist|product manage|brand|reimbursement|payer|payor|patient (access|support)|family support|service solutions|lead development"),
+    ("Engineering & data", r"software|data scien|data analy|machine learning|\bml\b|\bai\b|bioinformat|computational|engineer|devops|informatics|platform|developer|lab-in-the-loop|ehr|automation|architect|hardware|user experience|\bux\b|designer|generative design|sentiment intelligence"),
+    ("Research", r"scientist|scientific|research|biology|chemist|discovery|pharmacolog|toxicolog|\bdmpk\b|assay|immunolog|genomic|laboratory|lab |in vivo|in vitro|protein|antibod|sequencing|r&d|ligand|small molecule|fellow|innovation"),
     ("Corporate", r"people|administrat|communications|contracts|program manage|project manage|alliance|portfolio|strategy|operations|g&a|technology"),
 ]
-
 LEVELS = [
-    ("Executive", r"\bchief\b|\bc[efmso]o\b|\bsvp\b|\bevp\b|vice president|\bvp\b|head of|general counsel"),
+    ("Executive", r"\bchief\b|\bc[efmso]o\b|\bciso\b|\bsvp\b|\bevp\b|\bavp\b|vice president|\bvp\b|\bhead\b|general counsel"),
     ("Director", r"director"),
-    ("Manager", r"manager|\blead\b|supervisor"),
-    ("Senior", r"\bsenior\b|\bsr\.?\b|staff|principal|\biii\b|\biv\b"),
-    ("Early career", r"intern|co-op|associate i\b|assistant|technician|coordinator|\bi\b|entry"),
+    ("Manager", r"manager|\blead\b|leader|supervisor"),
+    ("Senior", r"\bsenior\b|\bsr\.?\b|staff|principal|\biii\b|\biv\b|\b[34]\b"),
+    ("Early career", r"intern|co-op|associate i\b|assistant|technician|coordinator|operator|handler|\bi\b|\b[12]\b|entry"),
 ]
 
 
@@ -212,7 +216,97 @@ def ashby(b):
     return out
 
 
-FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby}
+def post_json(url, body, tries=7):
+    err = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers={"User-Agent": UA, "Content-Type": "application/json", "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=45, context=CTX) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            err = e
+            if e.code in (400, 403, 404, 422):
+                break
+            if e.code == 429:  # asked to slow down: wait longer each time
+                time.sleep(6 * (i + 1))
+                continue
+        except Exception as e:
+            err = e
+        if i >= 2:
+            break
+        time.sleep(1.5 * (i + 1))
+    print(f"  ! {url} -> {err}", file=sys.stderr)
+    return None
+
+
+def workday(b):
+    """Workday careers sites. The list gives title and place; each role's own record gives pay and date."""
+    base = f"https://{b['host']}.myworkdayjobs.com/wday/cxs/{b['token']}/{b['site']}"
+    extra = [t.lower() for t in b.get("local_terms", [])]
+
+    def here(loc):
+        l = (loc or "").lower()
+        return is_local(l) or any(t in l for t in extra)
+
+    # Employers based here: read every listing. Others: search by city, then check the place.
+    terms = [""] if b["hq_local"] else ["San Diego", "La Jolla", "Carlsbad", "Oceanside"]
+    cands, total, ok = {}, 0, False
+    for term in terms:
+        offset = 0
+        while True:
+            d = post_json(base + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            if not d:
+                if offset:
+                    print(f"  ! {b['company']}: list stopped early at {offset}; some roles are missing", file=sys.stderr)
+                break
+            ok = True
+            posts = d.get("jobPostings") or []
+            if offset == 0:
+                total += d.get("total") or 0
+            for p in posts:
+                loc = p.get("locationsText") or ""
+                if p.get("externalPath") and (here(loc) or re.search(r"\d+ Locations", loc) or (b["hq_local"] and "remote" in loc.lower())):
+                    cands[p["externalPath"]] = p
+            offset += len(posts)
+            if len(posts) < 20 or offset >= 2000:
+                break
+            time.sleep(0.3)
+    if not ok:
+        return None
+
+    def detail(path):
+        time.sleep(0.25)
+        raw = get(base + path)
+        if not raw:
+            # Could not read the role's own record: keep the role with what the list says.
+            p = cands[path]
+            missed.append(path)
+            return dict(title=(p.get("title") or "").strip(), location=p.get("locationsText") or "", dept="",
+                        url=f"https://{b['host']}.myworkdayjobs.com/{b['site']}{path}", posted=None, pay=None)
+        i = json.loads(raw).get("jobPostingInfo") or {}
+        locs = [i.get("location") or ""] + [l for l in i.get("additionalLocations") or [] if l]
+        local = [l for l in locs if here(l)]
+        if local:
+            # Lead with the local site; office names without a city get the region added.
+            first = local[0] if is_local(local[0]) else f"{local[0]} (San Diego)"
+            rest = [l for l in locs if l != local[0]]
+            loc = first + (f" + {len(rest)} more" if len(rest) > 2 else "".join("; " + l for l in rest))
+        else:
+            loc = locs[0]
+        return dict(title=(i.get("title") or "").strip(), location=loc, dept="", url=i.get("externalUrl"),
+                    posted=iso(i.get("startDate")), pay=pay_from_text(strip_html(i.get("jobDescription"))))
+
+    missed = []
+    with cf.ThreadPoolExecutor(2) as ex:
+        rows = [r for r in ex.map(detail, list(cands)) if r and r["title"]]
+    if missed:
+        print(f"  ! {b['company']}: {len(missed)} roles kept without pay or date (record unreadable)", file=sys.stderr)
+    b["_listed"] = total
+    return rows
+
+
+FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday}
 
 
 def pull_jobs():
@@ -247,7 +341,7 @@ def pull_jobs():
                     pay_unit=r["pay"][2] if r["pay"] else None, source=b["ats"].capitalize(),
                 ))
                 kept += 1
-            boards.append(dict(company=b["company"], ats=b["ats"], status=status, total=len(rows or []), kept=kept, kind=b["kind"], hq_local=b["hq_local"]))
+            boards.append(dict(company=b["company"], ats=b["ats"], status=status, total=b.pop("_listed", len(rows or [])), kept=kept, kind=b["kind"], hq_local=b["hq_local"]))
             print(f"  {b['company']:28} {status:6} {len(rows or []):4} postings, {kept:3} kept", file=sys.stderr)
     jobs.sort(key=lambda j: (j["posted"] or ""), reverse=True)
     return jobs, boards
@@ -329,6 +423,15 @@ def pull_funding():
         r["days_ago"] = (TODAY - dt.date.fromisoformat(r["latest"])).days
         r["amount_sold"] = r["amount_offered"] = None
         rows.append(r)
+    if not SEC_CONTACT and (DATA / "funding.json").exists():
+        # No contact set for this run: carry over what an earlier run read from the same filings.
+        old = {f.get("adsh"): f for f in json.loads((DATA / "funding.json").read_text())}
+        for r in rows:
+            o = old.get(r["adsh"])
+            if o:
+                for k in ("amount_sold", "amount_offered", "industry", "life", "sector"):
+                    if k in o:
+                        r[k] = o[k]
     if SEC_CONTACT:
         ua = f"{UA} {SEC_CONTACT}"
         for r in rows:
@@ -438,7 +541,7 @@ def main():
         jobs=len(jobs), employers=sum(1 for b in boards if b["kept"]), boards=boards,
         with_pay=sum(1 for j in jobs if j["pay_min"]), funding_companies=len(funding),
         funding_life=sum(1 for f in funding if f["life"]), funding_start=CFG["funding_start"],
-        amounts_from_sec=bool(SEC_CONTACT), reported_rounds=CFG["reported_rounds"],
+        amounts_from_sec=any(f.get("amount_sold") for f in funding), reported_rounds=CFG["reported_rounds"],
     )
     for name, obj in (("jobs", jobs), ("funding", funding), ("companies", companies), ("meta", meta)):
         (DATA / f"{name}.json").write_text(json.dumps(obj, indent=1))
