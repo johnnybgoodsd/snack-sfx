@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bench San Diego Jobs</title>
+<meta name="claude:search" content="A jobs board for life science roles in San Diego, read from employers' own careers feeds, with pay ranges shown. Visitors filter open roles by team, level, place and pay, see which local companies filed new funding with the SEC this year, and browse a company directory with open roles and recruiting clinical trials. White page with cobalt links, a yellow marker accent and a strip chart of pay by team. Also called a job aggregator or biotech hiring tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<style>
+/* Layout idea: one quiet column of listings; the only loud thing is a strip
+   chart where every open role is a band on a pay axis, like a gel read on the bench. */
+:root{
+  --paper:#ffffff; --wash:#f4f6f8; --ink:#111418; --soft:#58616c; --rule:#dfe3e8;
+  --link:#2457d6; --tape:#ffd84d; --tape-ink:#3d3000; --good:#0b6343;
+  --display:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#0f1318; --wash:#171c22; --ink:#eceff3; --soft:#a1abb6; --rule:#2b333c;
+    --link:#8fb0ff; --tape:#f2c94c; --tape-ink:#2b2200; --good:#5fd0a2;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0f1318; --wash:#171c22; --ink:#eceff3; --soft:#a1abb6; --rule:#2b333c;
+  --link:#8fb0ff; --tape:#f2c94c; --tape-ink:#2b2200; --good:#5fd0a2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* top bar */
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.brand small{font-weight:500;font-size:13px;color:var(--soft);letter-spacing:0}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;font-size:15px}
+.nav a{color:var(--ink);text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.btn{display:inline-block;font:inherit;font-weight:600;font-size:15px;padding:10px 16px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;cursor:pointer}
+.nav a.btn{color:var(--paper);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+
+/* hero */
+.hero{padding-top:52px;padding-bottom:36px}
+.kicker{font-family:var(--mono);font-size:13px;color:var(--soft);margin:0 0 14px}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.04;letter-spacing:-.035em;font-weight:700;max-width:17ch}
+.mark{background:linear-gradient(transparent 58%,var(--tape) 58%,var(--tape) 92%,transparent 92%)}
+:root[data-theme="dark"] .mark{color:var(--ink);background:linear-gradient(transparent 62%,#6b5600 62%,#6b5600 94%,transparent 94%)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mark{background:linear-gradient(transparent 62%,#6b5600 62%,#6b5600 94%,transparent 94%)}}
+.lede{font-size:18px;color:var(--soft);max-width:60ch;margin:18px 0 0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:10px 36px;margin:28px 0 0;padding:0;list-style:none}
+.facts li{display:flex;flex-direction:column}
+.facts .n{font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:-.02em}
+.facts .l{font-size:13px;color:var(--soft)}
+
+/* strip chart */
+.lanes{margin-top:36px;border:1px solid var(--rule);border-radius:12px;padding:18px 18px 12px;position:relative;background:var(--paper)}
+.lanes-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline;margin-bottom:6px}
+.lanes-head h2{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.lanes-head p{margin:0;font-size:13px;color:var(--soft)}
+.lane-grid{display:grid;grid-auto-flow:row dense;grid-template-columns:minmax(120px,170px) 1fr minmax(96px,auto);column-gap:14px;align-items:center}
+.lane-grid .lane-name{grid-column:1}.lane-grid .lane{grid-column:2}.lane-grid .lane-sum{grid-column:3}
+.lane-grid .axis{grid-column:2;position:relative;height:22px}
+.axis span{position:absolute;top:2px;transform:translateX(-50%);font-family:var(--mono);font-size:11px;color:var(--soft)}
+.lane-name{font:inherit;font-size:14px;font-weight:500;text-align:left;background:none;border:0;padding:6px 0;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.lane-name:hover{text-decoration-color:var(--ink)}
+.lane{position:relative;height:30px;background-image:linear-gradient(to right,var(--rule) 1px,transparent 1px);background-size:var(--step) 100%;background-position:var(--first) 0;background-repeat:repeat-x}
+.band{position:absolute;top:4px;width:11px;height:22px;margin-left:-5.5px;display:block}
+.band::after{content:"";position:absolute;left:4px;top:0;width:3px;height:22px;border-radius:1.5px;background:var(--link);opacity:.62}
+.band:hover::after,.band:focus-visible::after{opacity:1;width:5px;left:3px;background:var(--ink)}
+.med{position:absolute;top:1px;width:9px;height:28px;margin-left:-4.5px;border-radius:2px;background:var(--tape);box-shadow:0 0 0 1px rgba(0,0,0,.18) inset;pointer-events:none}
+.lane-sum{font-family:var(--mono);font-size:12px;color:var(--soft);white-space:nowrap;text-align:right}
+.lane-sum b{color:var(--ink);font-weight:500}
+.lanes-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--soft);margin-top:10px}
+.lanes-key i{display:inline-block;vertical-align:-3px;margin-right:6px}
+.k-band{width:3px;height:14px;border-radius:1.5px;background:var(--link);opacity:.62}
+.k-med{width:9px;height:14px;border-radius:2px;background:var(--tape);box-shadow:0 0 0 1px rgba(0,0,0,.18) inset}
+.tip{position:absolute;z-index:5;pointer-events:none;max-width:280px;background:var(--ink);color:var(--paper);border-radius:8px;padding:9px 11px;font-size:13px;line-height:1.35;display:none}
+.tip b{display:block;font-weight:600}
+.tip span{opacity:.8}
+
+/* sections */
+section{padding:56px 0}
+.band-wash{background:var(--wash);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px 24px;margin-bottom:20px}
+.sec-head h2{font-size:clamp(26px,3.2vw,34px);letter-spacing:-.025em;font-weight:700}
+.sec-head p{margin:6px 0 0;color:var(--soft);max-width:62ch}
+
+/* filters */
+.filters{display:grid;grid-template-columns:minmax(180px,1.4fr) repeat(5,minmax(120px,1fr));gap:10px;margin-bottom:14px}
+.f{display:flex;flex-direction:column;gap:4px;min-width:0}
+.f label{font-size:12px;font-weight:600;color:var(--soft)}
+.f select,.f input{font:inherit;font-size:15px;padding:9px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);min-width:0;width:100%}
+.count{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--soft);padding:8px 0;border-bottom:1px solid var(--rule)}
+.linkbtn{font:inherit;font-size:14px;background:none;border:0;padding:0;color:var(--link);text-decoration:underline;cursor:pointer}
+
+/* job rows */
+.jobs{list-style:none;margin:0;padding:0}
+.job{display:grid;grid-template-columns:minmax(0,1fr) 250px 150px 96px;gap:6px 18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--rule)}
+.job h3{font-size:16px;font-weight:600;letter-spacing:-.005em}
+.job h3 a{color:var(--ink);text-decoration:none}
+.job h3 a:hover{color:var(--link);text-decoration:underline}
+.job .co{font-size:14px;color:var(--soft)}
+.job .co b{color:var(--ink);font-weight:500}
+.chip{display:inline-block;font-size:12px;font-weight:500;padding:2px 8px;border-radius:999px;border:1px solid var(--rule);color:var(--ink);white-space:nowrap}
+.chip.lvl{border-color:transparent;background:var(--wash)}
+.band-wash .chip.lvl{background:var(--paper)}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.pay{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:14px;text-align:right;white-space:nowrap}
+.pay.none{color:var(--soft);font-family:var(--body);font-size:13px}
+.age{font-size:13px;color:var(--soft);text-align:right;white-space:nowrap}
+.age.new{color:var(--good);font-weight:600}
+.more{margin-top:18px}
+.empty{padding:28px 0;color:var(--soft)}
+
+/* tables */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:15px}
+th{font-size:12px;font-weight:600;color:var(--soft);text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--ink);white-space:nowrap}
+td{padding:11px 14px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.name{font-weight:600}
+td .sub{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;font-weight:500;padding:7px 12px;border:0;background:var(--paper);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:40px;align-items:start}
+.side{border:1px solid var(--rule);border-radius:12px;padding:18px;background:var(--paper)}
+.side h3{font-size:16px;font-weight:600}
+.side p{font-size:13px;color:var(--soft);margin:6px 0 10px}
+.side ol{list-style:none;margin:0;padding:0}
+.side li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--rule);font-size:14px}
+.side li span:last-child{font-family:var(--mono);white-space:nowrap}
+.note{font-size:13px;color:var(--soft);margin-top:14px;max-width:70ch}
+
+/* companies */
+.cos{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0 32px}
+.corow{padding:14px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;gap:7px}
+.corow .n{font-weight:600}
+.corow .n span{font-weight:400;font-size:13px;color:var(--soft);margin-left:6px}
+.sig{display:flex;flex-wrap:wrap;gap:5px}
+.sig .chip.on{border-color:var(--ink)}
+.sig button.chip{font:inherit;font-size:12px;font-weight:500;background:none;cursor:pointer}
+.sig .off{font-size:12px;color:var(--soft)}
+
+/* sign-up and employers */
+.cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{border:1px solid var(--rule);border-radius:12px;padding:24px;background:var(--paper);display:flex;flex-direction:column;gap:12px}
+.card.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.card.dark p{color:var(--paper);opacity:.82}
+.card.dark .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.card h2{font-size:24px;letter-spacing:-.02em}
+.card p{margin:0;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.row input,.row select{flex:1 1 180px;min-width:0;font:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
+.msg{font-size:14px;margin:0;min-height:1.4em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* method */
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.method h3{font-size:15px;font-weight:600;margin-bottom:4px}
+.method p{margin:0;font-size:14px;color:var(--soft)}
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;font-size:13px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+@media (max-width:900px){
+  .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .filters .f:first-child{grid-column:1/-1}
+  .job{grid-template-columns:minmax(0,1fr) auto}
+  .job .tags{grid-column:1;grid-row:2}
+  .job .pay{grid-column:2;grid-row:1;align-self:start}
+  .job .age{grid-column:2;grid-row:2}
+  .two,.cta{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .hero{padding-top:36px;padding-bottom:24px}
+  section{padding:40px 0}
+  .lanes{padding:14px 12px 10px}
+  .lane-grid{grid-template-columns:minmax(0,1fr) auto;row-gap:0}
+  .lane-grid .axis{grid-column:1/-1}
+  .lane-grid .sp{display:none}
+  .lane-grid .lane-name{grid-column:1;padding:8px 0 2px}
+  .lane-grid .lane-sum{grid-column:2;align-self:end;padding-bottom:3px}
+  .lane-grid .lane{grid-column:1/-1}
+  .job{grid-template-columns:minmax(0,1fr)}
+  .job .pay,.job .age{grid-column:1;grid-row:auto;text-align:left}
+  .nav a:not(.btn){display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">The Bench <small>San Diego life science jobs</small></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#jobs">Jobs</a>
+      <a href="#funded">Just funded</a>
+      <a href="#companies">Companies</a>
+      <a href="#hiring">For hiring teams</a>
+      <a class="btn" href="#signup">Get the weekly email</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <p class="kicker" id="kicker"></p>
+    <h1>San Diego life science jobs, <span class="mark">with the pay shown.</span></h1>
+    <p class="lede" id="lede"></p>
+    <ul class="facts" id="facts"></ul>
+
+    <div class="lanes" id="lanes">
+      <div class="lanes-head">
+        <h2>Where the pay sits, by team</h2>
+        <p id="lanes-note"></p>
+      </div>
+      <div class="lane-grid" id="lane-grid"></div>
+      <div class="lanes-key">
+        <span><i class="k-band"></i>One open role, at the middle of its posted range</span>
+        <span><i class="k-med"></i>Middle role for the team</span>
+        <span>Pick a team name to filter the list.</span>
+      </div>
+      <div class="tip" id="tip" role="status"></div>
+    </div>
+  </div>
+
+  <section id="jobs" class="band-wash">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Open roles</h2>
+          <p>Each title links to the employer's own posting. Pay is the range the employer published.</p>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="f"><label for="q">Search</label><input id="q" type="search" placeholder="Title or company"></div>
+        <div class="f"><label for="f-fn">Team</label><select id="f-fn"></select></div>
+        <div class="f"><label for="f-level">Level</label><select id="f-level"></select></div>
+        <div class="f"><label for="f-where">Place</label><select id="f-where"></select></div>
+        <div class="f"><label for="f-pay">Pay reaches</label><select id="f-pay"></select></div>
+        <div class="f"><label for="f-co">Company</label><select id="f-co"></select></div>
+      </div>
+      <div class="count">
+        <span id="count" aria-live="polite"></span>
+        <span>
+          <label for="sort" class="sr">Sort</label>
+          <select id="sort" style="font:inherit;font-size:14px;padding:4px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink)">
+            <option value="new">Newest first</option>
+            <option value="pay">Highest pay first</option>
+          </select>
+          &nbsp; <button class="linkbtn" id="reset" type="button">Clear filters</button>
+        </span>
+      </div>
+      <ul class="jobs" id="joblist"></ul>
+      <div class="more"><button class="btn ghost" id="more" type="button"></button></div>
+    </div>
+  </section>
+
+  <section id="funded">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Just funded</h2>
+          <p id="funded-lede"></p>
+        </div>
+        <div class="seg" role="group" aria-label="Sector">
+          <button type="button" id="seg-life" aria-pressed="true">Life sciences</button>
+          <button type="button" id="seg-all" aria-pressed="false">All sectors</button>
+        </div>
+      </div>
+      <div class="two">
+        <div>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Company</th><th>Filed</th><th>What it is</th><th>Also on this page</th><th>Source</th></tr></thead>
+              <tbody id="fundrows"></tbody>
+            </table>
+          </div>
+          <div class="more"><button class="btn ghost" id="fundmore" type="button"></button></div>
+          <p class="note" id="fund-note"></p>
+        </div>
+        <aside class="side">
+          <h3>Large rounds reported this year</h3>
+          <p>Amounts as reported by funding trackers. Not yet checked against the companies' filings.</p>
+          <ol id="reported"></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="companies" class="band-wash">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Companies</h2>
+          <p>Three signs a company is growing: open roles, new funding, and clinical trials that are enrolling patients. Companies with the most signs come first.</p>
+        </div>
+      </div>
+      <div class="cos" id="cos"></div>
+      <div class="more"><button class="btn ghost" id="comore" type="button"></button></div>
+    </div>
+  </section>
+
+  <section id="signup">
+    <div class="wrap cta">
+      <form class="card" id="signup-form" novalidate>
+        <h2>New roles every Tuesday</h2>
+        <p>One email a week with the new San Diego roles for your team, pay included.</p>
+        <div class="row">
+          <label class="sr" for="s-email">Email address</label>
+          <input id="s-email" type="email" placeholder="you@email.com" autocomplete="email">
+          <label class="sr" for="s-fn">Team</label>
+          <select id="s-fn"></select>
+        </div>
+        <div><button class="btn" type="submit">Send me roles</button></div>
+        <p class="msg" id="s-msg" role="status"></p>
+      </form>
+      <div class="card dark" id="hiring">
+        <h2>Hiring in San Diego?</h2>
+        <p>If your roles are missing, we can add your careers feed in a day. If a role has been open for more than a month, a recruiter who works this market can send candidates.</p>
+        <div class="row">
+          <button class="btn" type="button" id="h-add">Add my company</button>
+          <button class="btn" type="button" id="h-talk">Talk to a recruiter</button>
+        </div>
+        <p class="msg" id="h-msg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="band-wash">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>Where this comes from</h2></div></div>
+      <div class="method" id="method-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>The Bench is a working name. San Diego, CA.</span>
+    <span id="foot"></span>
+  </div>
+</footer>
+
+<script>
+const FORM_ENDPOINT = ""; // empty = preview mode: nothing is saved or sent
+const D = /*__DATA__*/;
+const { jobs, funding, companies, meta } = D;
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const k = (n) => "$" + (n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0) + "M" : Math.round(n / 1000) + "K");
+const dateFmt = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+const mid = (j) => (j.pay_unit === "year" ? (j.pay_min + j.pay_max) / 2 : null);
+const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const payText = (j) => !j.pay_min ? "" : j.pay_unit === "hour" ? `$${j.pay_min} – $${j.pay_max} / hr` : `${k(j.pay_min)} – ${k(j.pay_max)}`;
+const ageText = (d) => d == null ? "" : d <= 0 ? "Today" : d === 1 ? "1 day ago" : d < 60 ? `${d} days ago` : `${Math.round(d / 30)} months ago`;
+
+/* ---------- hero ---------- */
+const built = new Date(meta.date + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+const yearly = jobs.filter((j) => j.pay_unit === "year");
+const overall = median(yearly.map(mid));
+$("kicker").textContent = `READ FROM EMPLOYER CAREERS FEEDS · ${built.toUpperCase()}`;
+$("lede").innerHTML = `<b>${meta.jobs} open roles</b> at <b>${meta.employers} employers</b>, taken from each company's own careers feed. ${meta.with_pay} of them publish a pay range. The middle role pays about <b>${k(overall)}</b> a year.`;
+$("facts").innerHTML = [
+  [meta.jobs, "open roles tracked"],
+  [Math.round((meta.with_pay / meta.jobs) * 100) + "%", "list a pay range"],
+  [meta.funding_life, "life science companies filed new funding in 2026"],
+  [companies.filter((c) => c.trials).length, "companies with trials enrolling now"],
+].map(([n, l]) => `<li><span class="n">${n}</span><span class="l">${l}</span></li>`).join("");
+
+/* ---------- strip chart ---------- */
+const LO = 40000, HI = 360000, TICKS = [100000, 150000, 200000, 250000, 300000, 350000];
+const x = (v) => ((Math.min(HI, Math.max(LO, v)) - LO) / (HI - LO)) * 100;
+const teams = [...new Set(yearly.map((j) => j.fn))]
+  .map((fn) => { const rows = yearly.filter((j) => j.fn === fn); return { fn, rows, med: median(rows.map(mid)) }; })
+  .filter((t) => t.rows.length >= 3)
+  .sort((a, b) => b.med - a.med);
+const grid = $("lane-grid");
+let lanesHtml = `<span class="sp"></span><div class="axis">${TICKS.map((t) => `<span style="left:${x(t)}%">${k(t)}</span>`).join("")}</div><span class="sp"></span>`;
+teams.forEach((t) => {
+  lanesHtml += `<button type="button" class="lane-name" data-fn="${esc(t.fn)}">${esc(t.fn)}</button>`;
+  lanesHtml += `<span class="lane-sum"><b>${k(t.med)}</b> · ${t.rows.length}</span>`;
+  lanesHtml += `<div class="lane" style="--step:${x(150000) - x(100000)}%;--first:${x(100000)}%">` +
+    `<span class="med" style="left:${x(t.med)}%"></span>` +
+    t.rows.map((j) => `<a class="band" href="${esc(j.url)}" style="left:${x(mid(j))}%" data-id="${esc(j.id)}" aria-label="${esc(j.title)}, ${esc(j.company)}, ${payText(j)}"></a>`).join("") +
+    `</div>`;
+});
+grid.innerHTML = lanesHtml;
+const hourly = jobs.filter((j) => j.pay_unit === "hour").length;
+$("lanes-note").textContent = `${yearly.length} roles with a yearly range` + (hourly ? `; ${hourly} hourly ${hourly === 1 ? "role is" : "roles are"} left out` : "") + ". Middle pay and role count at right.";
+const tip = $("tip"), lanesBox = $("lanes"), byId = Object.fromEntries(jobs.map((j) => [j.id, j]));
+function showTip(el) {
+  const j = byId[el.dataset.id]; if (!j) return;
+  tip.innerHTML = `<b>${esc(j.title)}</b><span>${esc(j.company)} · ${payText(j)}</span>`;
+  tip.style.display = "block";
+  const b = lanesBox.getBoundingClientRect(), r = el.getBoundingClientRect();
+  const left = Math.min(Math.max(8, r.left - b.left - tip.offsetWidth / 2), b.width - tip.offsetWidth - 8);
+  tip.style.left = left + "px";
+  tip.style.top = r.top - b.top - tip.offsetHeight - 6 + "px";
+}
+grid.addEventListener("mouseover", (e) => e.target.classList.contains("band") && showTip(e.target));
+grid.addEventListener("focusin", (e) => e.target.classList.contains("band") && showTip(e.target));
+grid.addEventListener("mouseout", (e) => e.target.classList.contains("band") && (tip.style.display = "none"));
+grid.addEventListener("focusout", () => (tip.style.display = "none"));
+grid.addEventListener("click", (e) => {
+  const b = e.target.closest(".lane-name"); if (!b) return;
+  $("f-fn").value = b.dataset.fn; state.shown = PAGE; renderJobs();
+  $("jobs").scrollIntoView();
+});
+
+/* ---------- jobs ---------- */
+const PAGE = 25;
+const state = { shown: PAGE };
+const opt = (v, l) => `<option value="${esc(v)}">${esc(l)}</option>`;
+const counted = (key, order) => {
+  const c = {}; jobs.forEach((j) => (c[j[key]] = (c[j[key]] || 0) + 1));
+  const keys = order ? order.filter((o) => c[o]) : Object.keys(c).sort((a, b) => c[b] - c[a] || a.localeCompare(b));
+  return keys.map((v) => opt(v, `${v} (${c[v]})`)).join("");
+};
+$("f-fn").innerHTML = opt("", "All teams") + counted("fn");
+$("f-level").innerHTML = opt("", "All levels") + counted("level", ["Executive", "Director", "Manager", "Senior", "Mid-level", "Early career"]);
+$("f-where").innerHTML = opt("", "Anywhere") + counted("where", ["San Diego", "San Diego or remote", "Remote"]);
+$("f-pay").innerHTML = opt("", "Any pay") + [100, 150, 200, 250].map((n) => opt(n * 1000, `$${n}K or more`)).join("");
+$("f-co").innerHTML = opt("", "All companies") + counted("company");
+$("s-fn").innerHTML = opt("", "All teams") + [...new Set(jobs.map((j) => j.fn))].sort().map((v) => opt(v, v)).join("");
+
+function filtered() {
+  const q = $("q").value.trim().toLowerCase(), fn = $("f-fn").value, lv = $("f-level").value, wh = $("f-where").value, co = $("f-co").value, pay = +$("f-pay").value;
+  let rows = jobs.filter((j) =>
+    (!q || (j.title + " " + j.company + " " + j.location).toLowerCase().includes(q)) &&
+    (!fn || j.fn === fn) && (!lv || j.level === lv) && (!wh || j.where === wh) && (!co || j.company === co) &&
+    (!pay || (j.pay_unit === "year" && j.pay_max >= pay)));
+  if ($("sort").value === "pay") rows = [...rows].sort((a, b) => (mid(b) || 0) - (mid(a) || 0));
+  return rows;
+}
+function renderJobs() {
+  const rows = filtered(), show = rows.slice(0, state.shown);
+  $("count").textContent = rows.length === jobs.length ? `${jobs.length} open roles` : `${rows.length} of ${jobs.length} open roles match`;
+  $("joblist").innerHTML = show.length ? show.map((j) => `
+    <li class="job">
+      <div><h3><a href="${esc(j.url)}">${esc(j.title)}</a></h3>
+        <div class="co"><b>${esc(j.company)}</b> · ${esc(j.location)}</div></div>
+      <div class="tags"><span class="chip">${esc(j.fn)}</span><span class="chip lvl">${esc(j.level)}</span></div>
+      <div class="pay${j.pay_min ? "" : " none"}">${j.pay_min ? payText(j) : "Pay not listed"}</div>
+      <div class="age${j.age != null && j.age <= 7 ? " new" : ""}">${ageText(j.age)}</div>
+    </li>`).join("") : `<li class="empty">No roles match these filters. Clear a filter to see more.</li>`;
+  const left = rows.length - show.length;
+  $("more").style.display = left > 0 ? "" : "none";
+  $("more").textContent = `Show ${Math.min(left, 50)} more of ${rows.length}`;
+}
+["q", "f-fn", "f-level", "f-where", "f-pay", "f-co", "sort"].forEach((id) => $(id).addEventListener("input", () => { state.shown = PAGE; renderJobs(); }));
+$("more").addEventListener("click", () => { state.shown += 50; renderJobs(); });
+$("reset").addEventListener("click", () => { ["q", "f-fn", "f-level", "f-where", "f-pay", "f-co"].forEach((id) => ($(id).value = "")); state.shown = PAGE; renderJobs(); });
+renderJobs();
+
+/* ---------- funding ---------- */
+const norm = (n) => n.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(inc|corp|corporation|co|llc|ltd)\b/g, "").replace(/\s+/g, " ").trim();
+const coBy = Object.fromEntries(companies.map((c) => [norm(c.company), c]));
+const fstate = { life: true, shown: 15 };
+$("funded-lede").textContent = `${meta.funding_companies} San Diego County companies have filed notice of a private fundraising with the SEC since January, ${meta.funding_life} of them in life sciences. The notice, called a Form D, is often the first public sign of new money.`;
+function renderFunding() {
+  const rows = funding.filter((f) => !fstate.life || f.life), show = rows.slice(0, fstate.shown);
+  $("fundrows").innerHTML = show.map((f) => {
+    const c = coBy[norm(f.company)] || {};
+    const also = [c.roles ? `${c.roles} open ${c.roles === 1 ? "role" : "roles"}` : "", c.trials ? `${c.trials} enrolling ${c.trials === 1 ? "trial" : "trials"}` : ""].filter(Boolean).join(" · ");
+    const what = (f.public ? "Public company, private sale" : f.new_filing ? "New raise" : "Update to an earlier raise") + (f.filings > 1 ? ` · ${f.filings} filings this year` : "");
+    return `<tr><td class="name">${esc(f.company)}<span class="sub">${esc(f.city)}${fstate.life ? "" : " · " + esc(f.sector)}</span></td>
+      <td class="mono" style="white-space:nowrap">${dateFmt(f.latest)}<span class="sub" style="font-family:var(--body)">${ageText(f.days_ago)}</span></td>
+      <td>${esc(what)}${f.amount_sold ? `<span class="sub mono">${k(f.amount_sold)} sold so far</span>` : ""}</td>
+      <td>${also ? esc(also) : '<span style="color:var(--soft)">None yet</span>'}</td>
+      <td style="white-space:nowrap"><a href="${esc(f.url)}">SEC filing</a></td></tr>`;
+  }).join("");
+  const left = rows.length - show.length;
+  $("fundmore").style.display = left > 0 ? "" : "none";
+  $("fundmore").textContent = `Show all ${rows.length} companies`;
+  $("seg-life").setAttribute("aria-pressed", fstate.life); $("seg-all").setAttribute("aria-pressed", !fstate.life);
+}
+$("seg-life").addEventListener("click", () => { fstate.life = true; fstate.shown = 15; renderFunding(); });
+$("seg-all").addEventListener("click", () => { fstate.life = false; fstate.shown = 15; renderFunding(); });
+$("fundmore").addEventListener("click", () => { fstate.shown = 999; renderFunding(); });
+renderFunding();
+$("fund-note").textContent = meta.amounts_from_sec
+  ? "Amounts are the total sold so far, as stated in each filing. Investment funds and property vehicles are left out."
+  : "Dollar amounts are inside each filing and are not shown here yet. Investment funds and property vehicles are left out. Sector is sorted by company name and may miss a few.";
+$("reported").innerHTML = meta.reported_rounds.map((r) => `<li><span>${esc(r.company)}<br><span style="color:var(--soft);font-size:12px">${esc(r.round)}</span></span><span>${k(r.amount_usd)}</span></li>`).join("");
+
+/* ---------- companies ---------- */
+const cstate = { shown: 18 };
+function renderCos() {
+  $("cos").innerHTML = companies.slice(0, cstate.shown).map((c) => {
+    const money = c.reported ? `${k(c.reported)} ${esc(c.round)} reported` : c.filing ? `Funding filed ${dateFmt(c.filing)}` : "";
+    const chips = [
+      c.roles ? `<button type="button" class="chip on" data-co="${esc(c.company)}">${c.roles} open ${c.roles === 1 ? "role" : "roles"}</button>` : "",
+      money ? `<span class="chip on">${money}</span>` : "",
+      c.trials ? `<span class="chip on">${c.trials} enrolling ${c.trials === 1 ? "trial" : "trials"}${c.phases.length ? " · " + esc(c.phases.join(", ")) : ""}</span>` : "",
+      !c.tracked ? `<span class="off">Jobs not tracked yet</span>` : (!c.roles ? `<span class="off">No open roles in San Diego today</span>` : ""),
+    ].join("");
+    return `<div class="corow"><div class="n">${esc(c.company)}${c.kind ? `<span>${esc(c.kind)}</span>` : c.city ? `<span>${esc(c.city)}</span>` : ""}</div><div class="sig">${chips}</div></div>`;
+  }).join("");
+  const left = companies.length - cstate.shown;
+  $("comore").style.display = left > 0 ? "" : "none";
+  $("comore").textContent = `Show all ${companies.length} companies`;
+}
+$("cos").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-co]"); if (!b) return;
+  $("reset").click(); $("f-co").value = b.dataset.co; renderJobs(); $("jobs").scrollIntoView();
+});
+$("comore").addEventListener("click", () => { cstate.shown = 999; renderCos(); });
+renderCos();
+
+/* ---------- sign-up and employer actions ---------- */
+$("signup-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = $("s-email").value.trim(), msg = $("s-msg");
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = "Enter an email address like name@example.com."; $("s-email").focus(); return; }
+  if (!FORM_ENDPOINT) { msg.textContent = "Preview only: this form isn't connected yet, so nothing was saved or sent."; return; }
+  try {
+    const r = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, team: $("s-fn").value }) });
+    msg.textContent = r.ok ? "You're on the list. The next email goes out Tuesday." : "That didn't go through. Try again in a minute.";
+  } catch { msg.textContent = "That didn't go through. Check your connection and try again."; }
+});
+["h-add", "h-talk"].forEach((id) => $(id).addEventListener("click", () => { $("h-msg").textContent = "Preview only: no contact details are connected yet."; }));
+
+/* ---------- method ---------- */
+const boardsOk = meta.boards.filter((b) => b.status === "ok").length;
+$("method-grid").innerHTML = [
+  ["Open roles", `Read from ${boardsOk} employers' public careers feeds (Greenhouse, Lever and Ashby). A role is listed if it is based in San Diego County, or is open to remote work at a company headquartered here.`],
+  ["Pay", "The range is the one the employer wrote in the posting. Nothing is estimated. Roles with no published range say so."],
+  ["Funding", "Form D notices filed with the SEC since January by companies with a San Diego County address. Investment funds are left out."],
+  ["Trials", "Counts of studies marked as recruiting on ClinicalTrials.gov where the company is the lead sponsor."],
+  ["What is missing", "Employers whose careers pages run on other systems, including Illumina, Dexcom, Neurocrine and Crinetics, are not read yet. Their trials and funding still appear."],
+].map(([h, p]) => `<div><h3>${h}</h3><p>${p}</p></div>`).join("");
+$("foot").textContent = `Data read ${built}. Check each posting with the employer before you apply.`;
+</script>
+</body>
+</html>

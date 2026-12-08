@@ -1,0 +1,39 @@
+{
+  "region": "San Diego County",
+  "area_terms": ["san diego", "la jolla", "carlsbad", "oceanside", "vista, ca", "poway", "sorrento", "del mar", "solana beach", "encinitas", "san marcos", "escondido", "chula vista", "torrey pines"],
+  "funding_cities": ["San Diego", "La Jolla", "Carlsbad", "Oceanside", "Vista", "Poway", "Del Mar", "Solana Beach", "Encinitas", "San Marcos", "Escondido", "Chula Vista"],
+  "funding_start": "2026-01-01",
+  "job_boards": [
+    {"company": "Acadia Pharmaceuticals", "ats": "greenhouse", "token": "acadiapharmaceuticals", "hq_local": true, "kind": "Pharma"},
+    {"company": "Altos Labs", "ats": "greenhouse", "token": "altoslabs", "hq_local": false, "kind": "Biotech"},
+    {"company": "Element Biosciences", "ats": "greenhouse", "token": "elementbiosciences", "hq_local": true, "kind": "Genomics tools"},
+    {"company": "Erasca", "ats": "greenhouse", "token": "erasca", "hq_local": true, "kind": "Biotech"},
+    {"company": "Gossamer Bio", "ats": "greenhouse", "token": "gossamerbio", "hq_local": true, "kind": "Biotech"},
+    {"company": "Kura Oncology", "ats": "greenhouse", "token": "kuraoncology", "hq_local": true, "kind": "Biotech"},
+    {"company": "Maravai LifeSciences", "ats": "greenhouse", "token": "maravailifesciences", "hq_local": true, "kind": "Life science tools"},
+    {"company": "Singular Genomics", "ats": "greenhouse", "token": "singulargenomics", "hq_local": true, "kind": "Genomics tools"},
+    {"company": "Tr1X", "ats": "greenhouse", "token": "tr1x", "hq_local": true, "kind": "Biotech"},
+    {"company": "TriLink BioTechnologies", "ats": "greenhouse", "token": "trilinkbiotechnologies", "hq_local": true, "kind": "Life science tools"},
+    {"company": "Twist Bioscience", "ats": "greenhouse", "token": "twistbioscience", "hq_local": false, "kind": "Genomics tools"},
+    {"company": "Veracyte", "ats": "greenhouse", "token": "veracyte", "hq_local": false, "kind": "Diagnostics"},
+    {"company": "Zenas BioPharma", "ats": "greenhouse", "token": "zenasbio", "hq_local": false, "kind": "Biotech"},
+    {"company": "Atrium Therapeutics", "ats": "lever", "token": "atrium-therapeutics", "hq_local": true, "kind": "Biotech"},
+    {"company": "Fate Therapeutics", "ats": "lever", "token": "fatetherapeutics", "hq_local": true, "kind": "Biotech"},
+    {"company": "Genalyte", "ats": "lever", "token": "genalyte", "hq_local": true, "kind": "Diagnostics"},
+    {"company": "Iambic Therapeutics", "ats": "ashby", "token": "iambic-therapeutics", "hq_local": true, "kind": "Biotech"},
+    {"company": "Tyra Biosciences", "ats": "ashby", "token": "tyrabiosciences", "hq_local": true, "kind": "Biotech"}
+  ],
+  "reported_rounds": [
+    {"company": "Atrium Therapeutics", "amount_usd": 270000000, "round": "Financing", "year": 2026},
+    {"company": "Mirador Therapeutics", "amount_usd": 250000000, "round": "Financing", "year": 2026},
+    {"company": "cAMPfield Therapeutics", "amount_usd": 180000000, "round": "Series A", "year": 2026},
+    {"company": "Element Biosciences", "amount_usd": 175000000, "round": "Series E", "year": 2026},
+    {"company": "Sidewinder Therapeutics", "amount_usd": 137000000, "round": "Series B", "year": 2026},
+    {"company": "Crystalys Therapeutics", "amount_usd": 130000000, "round": "Series B", "year": 2026},
+    {"company": "Protego Biopharma", "amount_usd": 130000000, "round": "Series B", "year": 2026},
+    {"company": "Neomorph", "amount_usd": 100000000, "round": "Series B", "year": 2026},
+    {"company": "Setara Biosciences", "amount_usd": 90000000, "round": "Series A", "year": 2026},
+    {"company": "KymaThera", "amount_usd": 80000000, "round": "Series B", "year": 2026}
+  ],
+  "trial_sponsors": ["Acadia Pharmaceuticals", "Erasca", "Gossamer Bio", "Kura Oncology", "Tr1X", "Atrium Therapeutics", "Fate Therapeutics", "Iambic Therapeutics", "Tyra Biosciences", "Crinetics Pharmaceuticals", "Neurocrine Biosciences", "Avidity Biosciences", "Aspen Neuroscience", "Janux Therapeutics", "Mirador Therapeutics", "Crystalys Therapeutics", "Protego Biopharma", "Neomorph", "Lineage Cell Therapeutics", "Artelo Biosciences", "Dare Bioscience", "Dermata Therapeutics", "Halozyme", "Ionis Pharmaceuticals", "Arcturus Therapeutics", "Travere Therapeutics", "Viking Therapeutics", "Zentalis Pharmaceuticals", "Capstan Therapeutics", "Belite Bio", "aTyr Pharma", "AnaptysBio", "Heron Therapeutics", "BioAtla", "Cardiff Oncology", "Kiora Pharmaceuticals", "Ensysce Biosciences"]
+}

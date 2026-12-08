@@ -1,0 +1,238 @@
+{
+ "built": "2026-12-08T01:14Z",
+ "date": "2026-12-08",
+ "region": "San Diego County",
+ "jobs": 105,
+ "employers": 16,
+ "boards": [
+  {
+   "company": "Acadia Pharmaceuticals",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 35,
+   "kept": 15,
+   "kind": "Pharma",
+   "hq_local": true
+  },
+  {
+   "company": "Altos Labs",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 16,
+   "kept": 6,
+   "kind": "Biotech",
+   "hq_local": false
+  },
+  {
+   "company": "Element Biosciences",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 9,
+   "kept": 8,
+   "kind": "Genomics tools",
+   "hq_local": true
+  },
+  {
+   "company": "Erasca",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 3,
+   "kept": 3,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Gossamer Bio",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 1,
+   "kept": 0,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Kura Oncology",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 6,
+   "kept": 2,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Maravai LifeSciences",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 10,
+   "kept": 4,
+   "kind": "Life science tools",
+   "hq_local": true
+  },
+  {
+   "company": "Singular Genomics",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 3,
+   "kept": 1,
+   "kind": "Genomics tools",
+   "hq_local": true
+  },
+  {
+   "company": "Tr1X",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 4,
+   "kept": 4,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "TriLink BioTechnologies",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 3,
+   "kept": 0,
+   "kind": "Life science tools",
+   "hq_local": true
+  },
+  {
+   "company": "Twist Bioscience",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 71,
+   "kept": 3,
+   "kind": "Genomics tools",
+   "hq_local": false
+  },
+  {
+   "company": "Veracyte",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 32,
+   "kept": 11,
+   "kind": "Diagnostics",
+   "hq_local": false
+  },
+  {
+   "company": "Zenas BioPharma",
+   "ats": "greenhouse",
+   "status": "ok",
+   "total": 55,
+   "kept": 1,
+   "kind": "Biotech",
+   "hq_local": false
+  },
+  {
+   "company": "Atrium Therapeutics",
+   "ats": "lever",
+   "status": "ok",
+   "total": 9,
+   "kept": 9,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Fate Therapeutics",
+   "ats": "lever",
+   "status": "ok",
+   "total": 5,
+   "kept": 5,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Genalyte",
+   "ats": "lever",
+   "status": "ok",
+   "total": 1,
+   "kept": 1,
+   "kind": "Diagnostics",
+   "hq_local": true
+  },
+  {
+   "company": "Iambic Therapeutics",
+   "ats": "ashby",
+   "status": "ok",
+   "total": 24,
+   "kept": 20,
+   "kind": "Biotech",
+   "hq_local": true
+  },
+  {
+   "company": "Tyra Biosciences",
+   "ats": "ashby",
+   "status": "ok",
+   "total": 12,
+   "kept": 12,
+   "kind": "Biotech",
+   "hq_local": true
+  }
+ ],
+ "with_pay": 97,
+ "funding_companies": 108,
+ "funding_life": 51,
+ "funding_start": "2026-01-01",
+ "amounts_from_sec": false,
+ "reported_rounds": [
+  {
+   "company": "Atrium Therapeutics",
+   "amount_usd": 270000000,
+   "round": "Financing",
+   "year": 2026
+  },
+  {
+   "company": "Mirador Therapeutics",
+   "amount_usd": 250000000,
+   "round": "Financing",
+   "year": 2026
+  },
+  {
+   "company": "cAMPfield Therapeutics",
+   "amount_usd": 180000000,
+   "round": "Series A",
+   "year": 2026
+  },
+  {
+   "company": "Element Biosciences",
+   "amount_usd": 175000000,
+   "round": "Series E",
+   "year": 2026
+  },
+  {
+   "company": "Sidewinder Therapeutics",
+   "amount_usd": 137000000,
+   "round": "Series B",
+   "year": 2026
+  },
+  {
+   "company": "Crystalys Therapeutics",
+   "amount_usd": 130000000,
+   "round": "Series B",
+   "year": 2026
+  },
+  {
+   "company": "Protego Biopharma",
+   "amount_usd": 130000000,
+   "round": "Series B",
+   "year": 2026
+  },
+  {
+   "company": "Neomorph",
+   "amount_usd": 100000000,
+   "round": "Series B",
+   "year": 2026
+  },
+  {
+   "company": "Setara Biosciences",
+   "amount_usd": 90000000,
+   "round": "Series A",
+   "year": 2026
+  },
+  {
+   "company": "KymaThera",
+   "amount_usd": 80000000,
+   "round": "Series B",
+   "year": 2026
+  }
+ ]
+}

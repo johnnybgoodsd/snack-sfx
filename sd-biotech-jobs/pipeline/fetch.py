@@ -1,0 +1,439 @@
+#!/usr/bin/env python3
+"""Pull live San Diego life science jobs, funding filings and trial counts.
+
+Sources (all public, no keys):
+  - Greenhouse, Lever and Ashby job-board feeds (the employer's own postings)
+  - SEC EDGAR full-text search for Form D filings (new private funding)
+  - ClinicalTrials.gov (recruiting trials by lead sponsor)
+
+Writes data/jobs.json, data/funding.json, data/companies.json, data/meta.json.
+
+Optional: set SEC_CONTACT to a contact email to also read each filing's amount.
+The SEC's document server refuses automated requests that do not name a contact.
+"""
+import concurrent.futures as cf
+import datetime as dt
+import html
+import json
+import os
+import re
+import ssl
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+CFG = json.loads((Path(__file__).parent / "sources.json").read_text())
+UA = "sd-jobs-aggregator/0.1"
+SEC_CONTACT = os.environ.get("SEC_CONTACT", "").strip()
+_ca = os.environ.get("SSL_CERT_FILE") or ("/root/.ccr/ca-bundle.crt" if os.path.exists("/root/.ccr/ca-bundle.crt") else None)
+CTX = ssl.create_default_context(cafile=_ca)
+TODAY = dt.date.today()
+
+
+def get(url, ua=UA, tries=3):
+    err = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json, text/xml, */*"})
+            with urllib.request.urlopen(req, timeout=45, context=CTX) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            err = e
+            if e.code in (403, 404):
+                break
+        except Exception as e:  # network hiccup: retry
+            err = e
+        time.sleep(1.5 * (i + 1))
+    print(f"  ! {url} -> {err}", file=sys.stderr)
+    return None
+
+
+# ---------- classification ----------
+
+FUNCTIONS = [
+    ("Corporate", r"accountant|accounting|\bfinance|financial|fp&a|payroll|receptionist|executive assistant|human resources|\bhr\b|recruit|talent acquisition|counsel|paralegal|legal|investor relations|treasury|\btax\b|business systems|\bit\b"),
+    ("Regulatory", r"regulatory"),
+    ("Quality", r"\bquality\b|\bqa\b|\bqc\b|gmp|validation|compliance"),
+    ("Medical affairs", r"medical affairs|medical science liaison|\bmsl\b|medical director|medical information|heor|real-world evidence|medical communications"),
+    ("Clinical", r"clinical|clin ops|trial|biostat|pharmacovigilance|\bpv\b|drug safety|\bsafety\b|medical monitor|data management|statistical programm|translational medicine"),
+    ("Manufacturing & CMC", r"manufactur|\bcmc\b|process develop|supply chain|production|formulation|analytical develop|facilities|logistics|materials|warehouse|procurement|technical operations"),
+    ("Commercial", r"sales|marketing|commercial|account (manager|director|executive)|national account|business development|market access|territory|customer|field application|genomic specialist|product manager|brand|reimbursement|payer|patient access|family support"),
+    ("Engineering & data", r"software|data scien|machine learning|\bml\b|\bai\b|bioinformat|computational|engineer|devops|informatics|platform|developer|lab-in-the-loop|ehr|automation"),
+    ("Research", r"scientist|research|biology|chemist|discovery|pharmacolog|toxicolog|\bdmpk\b|assay|immunolog|genomic|laboratory|lab |in vivo|in vitro|protein|antibod|sequencing|r&d"),
+    ("Corporate", r"people|administrat|communications|contracts|program manage|project manage|alliance|portfolio|strategy|operations|g&a|technology"),
+]
+
+LEVELS = [
+    ("Executive", r"\bchief\b|\bc[efmso]o\b|\bsvp\b|\bevp\b|vice president|\bvp\b|head of|general counsel"),
+    ("Director", r"director"),
+    ("Manager", r"manager|\blead\b|supervisor"),
+    ("Senior", r"\bsenior\b|\bsr\.?\b|staff|principal|\biii\b|\biv\b"),
+    ("Early career", r"intern|co-op|associate i\b|assistant|technician|coordinator|\bi\b|entry"),
+]
+
+
+def classify(title, dept=""):
+    t = f"{title} {dept}".lower()
+    # Title decides first; department breaks ties when the title is generic.
+    fn = next((name for name, pat in FUNCTIONS if re.search(pat, title.lower())), None)
+    fn = fn or next((name for name, pat in FUNCTIONS if re.search(pat, t)), "Other")
+    lvl = next((name for name, pat in LEVELS if re.search(pat, title.lower())), "Mid-level")
+    return fn, lvl
+
+
+MONEY = r"\$\s?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{2,3}(?:\.\d+)?\s?[kK]|\d{2,3}(?:\.\d{1,2})?)"
+RANGE = re.compile(MONEY + r"\s*(?:-|–|—|to|and)\s*(?:USD\s*)?" + MONEY, re.I)
+
+
+def _num(s):
+    s = s.replace(",", "").strip()
+    if s[-1] in "kK":
+        return float(s[:-1]) * 1000
+    return float(s)
+
+
+def pay_from_text(text):
+    """First plausible pay range in a posting. Returns (min, max, 'year'|'hour') or None."""
+    if not text:
+        return None
+    for m in RANGE.finditer(text):
+        lo, hi = _num(m.group(1)), _num(m.group(2))
+        if hi < lo:
+            continue
+        tail = text[m.end(): m.end() + 40].lower()
+        if lo >= 30000 and hi <= 900000:
+            return int(lo), int(hi), "year"
+        if 15 <= lo <= 200 and hi <= 300 and re.search(r"hour|/\s?hr|hourly", tail + text[max(0, m.start() - 60): m.start()].lower()):
+            return round(lo, 2), round(hi, 2), "hour"
+    return None
+
+
+def strip_html(s):
+    s = html.unescape(s or "")
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+def is_local(loc):
+    l = (loc or "").lower()
+    return any(k in l for k in CFG["area_terms"])
+
+
+def is_remote(loc):
+    return "remote" in (loc or "").lower()
+
+
+GENERIC_REMOTE = re.compile(r"^(remote|us remote|remote[ ,\-–]+(us|usa|united states)|(us|usa|united states|california)[ ,\-–]+remote)$")
+
+
+def is_open_remote(loc):
+    """Remote with no other place attached, or remote within California."""
+    return bool(GENERIC_REMOTE.match((loc or "").lower().strip()))
+
+
+def iso(d):
+    if not d:
+        return None
+    if isinstance(d, (int, float)):
+        return dt.datetime.fromtimestamp(d / 1000, dt.timezone.utc).date().isoformat()
+    return str(d)[:10]
+
+
+# ---------- job boards ----------
+
+def greenhouse(b):
+    raw = get(f"https://boards-api.greenhouse.io/v1/boards/{b['token']}/jobs?content=true")
+    if not raw:
+        return None
+    out = []
+    for j in json.loads(raw).get("jobs", []):
+        text = strip_html(j.get("content"))
+        out.append(dict(
+            title=j.get("title", "").strip(),
+            location=(j.get("location") or {}).get("name", "").strip(),
+            dept=", ".join(d.get("name", "") for d in j.get("departments") or []),
+            url=j.get("absolute_url"),
+            posted=iso(j.get("first_published") or j.get("updated_at")),
+            pay=pay_from_text(text),
+        ))
+    return out
+
+
+def lever(b):
+    raw = get(f"https://api.lever.co/v0/postings/{b['token']}?mode=json")
+    if not raw:
+        return None
+    out = []
+    for j in json.loads(raw):
+        c = j.get("categories") or {}
+        pay = None
+        sr = j.get("salaryRange") or {}
+        if sr.get("min") and sr.get("max"):
+            unit = "hour" if "hour" in (sr.get("interval") or "") else "year"
+            pay = (sr["min"], sr["max"], unit)
+        text = " ".join(filter(None, [j.get("descriptionPlain"), j.get("additionalPlain"), j.get("salaryDescriptionPlain")]))
+        out.append(dict(
+            title=j.get("text", "").strip(),
+            location=(c.get("location") or "").strip(),
+            dept=c.get("department") or c.get("team") or "",
+            url=j.get("hostedUrl"),
+            posted=iso(j.get("createdAt")),
+            pay=pay or pay_from_text(text),
+        ))
+    return out
+
+
+def ashby(b):
+    raw = get(f"https://api.ashbyhq.com/posting-api/job-board/{b['token']}?includeCompensation=true")
+    if not raw:
+        return None
+    out = []
+    for j in json.loads(raw).get("jobs", []):
+        comp = j.get("compensation") or {}
+        summary = comp.get("scrapeableCompensationSalarySummary") or comp.get("compensationTierSummary") or ""
+        out.append(dict(
+            title=j.get("title", "").strip(),
+            location=(j.get("location") or "").strip() + (" (remote possible)" if j.get("isRemote") and is_local(j.get("location")) else ""),
+            dept=j.get("department") or j.get("team") or "",
+            url=j.get("jobUrl"),
+            posted=iso(j.get("publishedAt")),
+            pay=pay_from_text(summary) or pay_from_text(j.get("descriptionPlain")),
+        ))
+    return out
+
+
+FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby}
+
+
+def pull_jobs():
+    jobs, boards, seen_keys = [], [], set()
+
+    def one(b):
+        return b, FETCH[b["ats"]](b)
+
+    with cf.ThreadPoolExecutor(6) as ex:
+        for b, rows in ex.map(one, CFG["job_boards"]):
+            status = "ok" if rows is not None else "failed"
+            kept = 0
+            for r in rows or []:
+                local = is_local(r["location"])
+                remote = is_remote(r["location"])
+                # Keep roles based here, plus remote/field roles at companies headquartered here.
+                if not (local or (b["hq_local"] and is_open_remote(r["location"]))):
+                    continue
+                if re.search(r"talent community|general interest|future opportunit", r["title"], re.I):
+                    continue  # a sign-up form, not an open role
+                key = (re.sub(r"[^a-z0-9]", "", r["title"].lower()), r["location"].lower(), r["posted"])
+                if key in seen_keys:
+                    continue  # the same posting listed on a parent and a subsidiary board
+                seen_keys.add(key)
+                fn, lvl = classify(r["title"], r["dept"])
+                where = "San Diego" if local and not remote else ("San Diego or remote" if local else "Remote")
+                age = (TODAY - dt.date.fromisoformat(r["posted"])).days if r["posted"] else None
+                jobs.append(dict(
+                    id=f"{b['token']}-{len(jobs)}", company=b["company"], title=r["title"], location=r["location"],
+                    where=where, dept=r["dept"], fn=fn, level=lvl, url=r["url"], posted=r["posted"], age=age,
+                    pay_min=r["pay"][0] if r["pay"] else None, pay_max=r["pay"][1] if r["pay"] else None,
+                    pay_unit=r["pay"][2] if r["pay"] else None, source=b["ats"].capitalize(),
+                ))
+                kept += 1
+            boards.append(dict(company=b["company"], ats=b["ats"], status=status, total=len(rows or []), kept=kept, kind=b["kind"], hq_local=b["hq_local"]))
+            print(f"  {b['company']:28} {status:6} {len(rows or []):4} postings, {kept:3} kept", file=sys.stderr)
+    jobs.sort(key=lambda j: (j["posted"] or ""), reverse=True)
+    return jobs, boards
+
+
+# ---------- funding (SEC Form D) ----------
+
+FUND_WORDS = re.compile(r"\b(fund|lp|l\.p\.?|capital|partners|ventures|investors|holdings?|reit|dst|opportunity|series|spv|trust|equity|co-invest|investments?|real estate|apartments|properties|portfolio|feeder|storage|yieldco|llc|bancorp|jv)\b|^rtp-", re.I)
+LIFE_WORDS = re.compile(r"therap|bio|pharm|medic|health|genom|diagnos|neuro|cell|onc|dna|\bmd\b|surg|prosthet|sensor|path\b|lab", re.I)
+NOT_LIFE = {"Nuvve Holding", "Shield AI", "BlueNalu", "Greenview Labs", "Mottainai Labs", "Serafin Labs", "Fabric8Labs", "Obsidian Sensors", "Hydrocean"}
+ALSO_LIFE = {"Meduloc", "Mindera", "Cooler Heads Care", "Qureator", "InferenceMD"}
+
+
+FIX_WORDS = {"iqhq": "IQHQ", "9amhealth": "9amHealth", "dna": "DNA", "gpods": "GPods", "uflo1": "UFLO1", "llc": "LLC", "ai": "AI", "jv": "JV"}
+
+
+def clean_name(n):
+    n = re.sub(r"\s+\(CIK.*$", "", n).strip()
+    ticker = None
+    m = re.search(r"\s+\(([A-Z, ]+)\)$", n)
+    if m:
+        ticker = m.group(1).split(",")[0].strip()
+        n = n[: m.start()].strip()
+    n = re.sub(r"/DE$", "", n).strip().rstrip(",")
+    letters = [c for c in n if c.isalpha()]
+    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.6:
+        n = " ".join(FIX_WORDS.get(w.lower().strip(".,"), w.capitalize()) for w in n.split())
+    n = re.sub(r",?\s+(Inc|Corp|Corporation|Co)\.?$", "", n, flags=re.I).strip().rstrip(",")
+    return n, ticker
+
+
+def pull_funding():
+    seen = {}
+    for form in ("D", "D/A"):
+        for city in CFG["funding_cities"]:
+            frm = 0
+            while True:
+                q = urllib.parse.urlencode({"q": f'"{city}"', "forms": form, "dateRange": "custom",
+                                            "startdt": CFG["funding_start"], "enddt": TODAY.isoformat(), "from": frm})
+                raw = get("https://efts.sec.gov/LATEST/search-index?" + q)
+                if not raw:
+                    break
+                hits = json.loads(raw)["hits"]["hits"]
+                for h in hits:
+                    s = h["_source"]
+                    locs = [l for l in (s.get("biz_locations") or []) if l]
+                    if not any(l.lower().startswith(c.lower()) and l.upper().endswith(", CA") for l in locs for c in CFG["funding_cities"]):
+                        continue
+                    seen[s["adsh"]] = dict(adsh=s["adsh"], cik=str(int(s["ciks"][0])), raw_name=s["display_names"][0],
+                                           date=s["file_date"], form=s["form"], city=locs[0].split(",")[0])
+                frm += len(hits)
+                if len(hits) < 100 or frm >= 3000:
+                    break
+                time.sleep(0.2)
+    # One row per company: latest filing, count of filings this year.
+    by = {}
+    for f in seen.values():
+        name, ticker = clean_name(f["raw_name"])
+        if FUND_WORDS.search(name):
+            continue
+        k = f["cik"]
+        row = by.setdefault(k, dict(company=name, ticker=ticker, cik=k, city=f["city"], filings=0, latest=None, first=None, new_filing=False))
+        row["filings"] += 1
+        if f["form"] == "D":
+            row["new_filing"] = True
+        if not row["latest"] or f["date"] > row["latest"]:
+            row["latest"], row["adsh"] = f["date"], f["adsh"]
+        if not row["first"] or f["date"] < row["first"]:
+            row["first"] = f["date"]
+    rows = []
+    for r in by.values():
+        r["life"] = (bool(LIFE_WORDS.search(r["company"])) and r["company"] not in NOT_LIFE) or r["company"] in ALSO_LIFE
+        r["sector"] = "Life sciences" if r["life"] else "Other"
+        r["public"] = bool(r["ticker"])
+        r["url"] = f"https://www.sec.gov/Archives/edgar/data/{r['cik']}/{r['adsh'].replace('-', '')}/"
+        r["days_ago"] = (TODAY - dt.date.fromisoformat(r["latest"])).days
+        r["amount_sold"] = r["amount_offered"] = None
+        rows.append(r)
+    if SEC_CONTACT:
+        ua = f"{UA} {SEC_CONTACT}"
+        for r in rows:
+            raw = get(r["url"] + "primary_doc.xml", ua=ua)
+            if not raw:
+                continue
+            try:
+                x = ET.fromstring(raw)
+                def t(p):
+                    e = x.find(p)
+                    return e.text.strip() if e is not None and e.text else None
+                sold, offered = t("offeringData/offeringSalesAmounts/totalAmountSold"), t("offeringData/offeringSalesAmounts/totalOfferingAmount")
+                r["amount_sold"] = int(float(sold)) if sold and sold.replace(".", "").isdigit() else None
+                r["amount_offered"] = int(float(offered)) if offered and offered.replace(".", "").isdigit() else None
+                r["industry"] = t("offeringData/industryGroup/industryGroupType")
+            except ET.ParseError:
+                pass
+            time.sleep(0.15)
+    rows.sort(key=lambda r: r["latest"], reverse=True)
+    print(f"  funding: {len(seen)} filings -> {len(rows)} operating companies ({sum(r['life'] for r in rows)} life sciences)", file=sys.stderr)
+    return rows
+
+
+# ---------- trials ----------
+
+def pull_trials():
+    out = {}
+
+    def one(name):
+        q = urllib.parse.urlencode({"query.lead": name, "filter.overallStatus": "RECRUITING", "countTotal": "true", "pageSize": 50,
+                                    "fields": "protocolSection.sponsorCollaboratorsModule.leadSponsor.name,protocolSection.designModule.phases"})
+        raw = get("https://clinicaltrials.gov/api/v2/studies?" + q)
+        if not raw:
+            return name, None
+        d = json.loads(raw)
+        key = re.sub(r"[^a-z0-9]", "", name.lower().split(" ")[0])
+        n, phases = 0, set()
+        for s in d.get("studies", []):
+            p = s.get("protocolSection", {})
+            lead = p.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {}).get("name", "")
+            if key not in re.sub(r"[^a-z0-9]", "", lead.lower()):
+                continue  # the search is fuzzy; keep only trials this company leads
+            n += 1
+            for ph in p.get("designModule", {}).get("phases", []) or []:
+                phases.add(ph.replace("PHASE", "Phase ").replace("EARLY_", "Early ").strip())
+        return name, dict(recruiting=n, phases=sorted(phases))
+
+    with cf.ThreadPoolExecutor(4) as ex:
+        for name, res in ex.map(one, CFG["trial_sponsors"]):
+            if res is not None:
+                out[name] = res
+    print(f"  trials: {sum(1 for v in out.values() if v['recruiting'])} of {len(out)} sponsors recruiting", file=sys.stderr)
+    return out
+
+
+# ---------- companies ----------
+
+def norm(n):
+    n = re.sub(r"[^a-z0-9 ]", "", n.lower())
+    n = re.sub(r"\b(inc|corp|corporation|co|llc|ltd)\b", "", n)
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def build_companies(jobs, boards, funding, trials):
+    co = {}
+
+    def row(name):
+        return co.setdefault(norm(name), dict(company=name, kind=None, roles=0, tracked=False, filing=None, filing_url=None,
+                                               reported=None, round=None, trials=None, phases=[], signals=0))
+
+    for b in boards:
+        r = row(b["company"])
+        r["kind"], r["tracked"], r["roles"], r["hq_local"] = b["kind"], b["status"] == "ok", b["kept"], b["hq_local"]
+    for f in funding:
+        if not f["life"]:
+            continue
+        r = row(f["company"])
+        r["filing"], r["filing_url"], r["city"] = f["latest"], f["url"], f["city"]
+        r["amount_sold"] = f.get("amount_sold")
+    for rr in CFG["reported_rounds"]:
+        r = row(rr["company"])
+        r["reported"], r["round"] = rr["amount_usd"], rr["round"]
+    for name, t in trials.items():
+        if t["recruiting"]:
+            r = row(name)
+            r["trials"], r["phases"] = t["recruiting"], t["phases"]
+    for r in co.values():
+        r["signals"] = sum(bool(x) for x in (r["roles"], r["filing"] or r["reported"], r["trials"]))
+    out = sorted(co.values(), key=lambda r: (-r["signals"], -r["roles"], r["company"].lower()))
+    return out
+
+
+def main():
+    DATA.mkdir(exist_ok=True)
+    print("jobs", file=sys.stderr)
+    jobs, boards = pull_jobs()
+    print("funding", file=sys.stderr)
+    funding = pull_funding()
+    print("trials", file=sys.stderr)
+    trials = pull_trials()
+    companies = build_companies(jobs, boards, funding, trials)
+    meta = dict(
+        built=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), date=TODAY.isoformat(), region=CFG["region"],
+        jobs=len(jobs), employers=sum(1 for b in boards if b["kept"]), boards=boards,
+        with_pay=sum(1 for j in jobs if j["pay_min"]), funding_companies=len(funding),
+        funding_life=sum(1 for f in funding if f["life"]), funding_start=CFG["funding_start"],
+        amounts_from_sec=bool(SEC_CONTACT), reported_rounds=CFG["reported_rounds"],
+    )
+    for name, obj in (("jobs", jobs), ("funding", funding), ("companies", companies), ("meta", meta)):
+        (DATA / f"{name}.json").write_text(json.dumps(obj, indent=1))
+    print(f"done: {len(jobs)} jobs, {len(funding)} funded companies, {len(companies)} companies", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
