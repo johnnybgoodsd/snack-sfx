@@ -257,7 +257,7 @@ NOT_LIFE = {"Nuvve Holding", "Shield AI", "BlueNalu", "Greenview Labs", "Mottain
 ALSO_LIFE = {"Meduloc", "Mindera", "Cooler Heads Care", "Qureator", "InferenceMD"}
 
 
-FIX_WORDS = {"iqhq": "IQHQ", "9amhealth": "9amHealth", "dna": "DNA", "gpods": "GPods", "uflo1": "UFLO1", "llc": "LLC", "ai": "AI", "jv": "JV"}
+FIX_WORDS = {"vst": "VST", "iqhq": "IQHQ", "9amhealth": "9amHealth", "dna": "DNA", "gpods": "GPods", "uflo1": "UFLO1", "llc": "LLC", "ai": "AI", "jv": "JV"}
 
 
 def clean_name(n):
@@ -273,6 +273,9 @@ def clean_name(n):
         n = " ".join(FIX_WORDS.get(w.lower().strip(".,"), w.capitalize()) for w in n.split())
     n = re.sub(r",?\s+(Inc|Corp|Corporation|Co)\.?$", "", n, flags=re.I).strip().rstrip(",")
     return n, ticker
+
+
+HEALTH_INDUSTRIES = {"Biotechnology", "Pharmaceuticals", "Other Health Care", "Hospitals & Physicians", "Health Insurance"}
 
 
 def pull_funding():
@@ -337,6 +340,9 @@ def pull_funding():
                 r["amount_sold"] = int(float(sold)) if sold and sold.replace(".", "").isdigit() else None
                 r["amount_offered"] = int(float(offered)) if offered and offered.replace(".", "").isdigit() else None
                 r["industry"] = t("offeringData/industryGroup/industryGroupType")
+                # The filer's own industry choice beats a guess from the company name.
+                if r["industry"] in HEALTH_INDUSTRIES:
+                    r["life"], r["sector"] = True, "Life sciences"
             except ET.ParseError:
                 pass
             time.sleep(0.15)

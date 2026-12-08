@@ -16,7 +16,7 @@
   "signals": 3,
   "hq_local": true,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 65965000
  },
  {
   "company": "Atrium Therapeutics",
@@ -52,7 +52,7 @@
   "signals": 3,
   "hq_local": true,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 5000000
  },
  {
   "company": "Acadia Pharmaceuticals",
@@ -184,7 +184,7 @@
   ],
   "signals": 2,
   "city": "La Jolla",
-  "amount_sold": null
+  "amount_sold": 77200000
  },
  {
   "company": "Gossamer Bio",
@@ -202,7 +202,7 @@
   "signals": 2,
   "hq_local": true,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 25000000
  },
  {
   "company": "Kiora Pharmaceuticals",
@@ -219,7 +219,7 @@
   ],
   "signals": 2,
   "city": "Encinitas",
-  "amount_sold": null
+  "amount_sold": 5000000
  },
  {
   "company": "Lineage Cell Therapeutics",
@@ -236,7 +236,7 @@
   ],
   "signals": 2,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 2140260
  },
  {
   "company": "Mirador Therapeutics",
@@ -380,7 +380,22 @@
   "phases": [],
   "signals": 1,
   "city": "Encinitas",
-  "amount_sold": null
+  "amount_sold": 25696090
+ },
+ {
+  "company": "Acurion",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-04-16",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2129643/000212964326000001/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "San Diego",
+  "amount_sold": 4139984
  },
  {
   "company": "Agen Genomics",
@@ -395,7 +410,7 @@
   "phases": [],
   "signals": 1,
   "city": "Escondido",
-  "amount_sold": null
+  "amount_sold": 25000
  },
  {
   "company": "Alume Biosciences",
@@ -410,7 +425,7 @@
   "phases": [],
   "signals": 1,
   "city": "La Jolla",
-  "amount_sold": null
+  "amount_sold": 2160000
  },
  {
   "company": "ALZpath",
@@ -425,7 +440,7 @@
   "phases": [],
   "signals": 1,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 8411219
  },
  {
   "company": "Antlia Bioscience",
@@ -440,7 +455,7 @@
   "phases": [],
   "signals": 1,
   "city": "Encinitas",
-  "amount_sold": null
+  "amount_sold": 6000000
  },
  {
   "company": "Anvion Bio",
@@ -455,7 +470,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 100000
  },
  {
   "company": "Arcturus Therapeutics",
@@ -485,7 +500,7 @@
   "phases": [],
   "signals": 1,
   "city": "Solana Beach",
-  "amount_sold": null
+  "amount_sold": 10996903
  },
  {
   "company": "aTyr Pharma",
@@ -530,7 +545,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 607000
  },
  {
   "company": "BioAtla",
@@ -560,7 +575,7 @@
   "phases": [],
   "signals": 1,
   "city": "Escondido",
-  "amount_sold": null
+  "amount_sold": 8902204
  },
  {
   "company": "cAMPfield Therapeutics",
@@ -603,7 +618,7 @@
   "phases": [],
   "signals": 1,
   "city": "Encinitas",
-  "amount_sold": null
+  "amount_sold": 559328
  },
  {
   "company": "CARI Health",
@@ -618,7 +633,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 280000
  },
  {
   "company": "Caspian Therapeutics",
@@ -633,7 +648,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 50000000
  },
  {
   "company": "CeleCor Therapeutics",
@@ -648,7 +663,7 @@
   "phases": [],
   "signals": 1,
   "city": "Del Mar",
-  "amount_sold": null
+  "amount_sold": 11856325
  },
  {
   "company": "Ceresti Health",
@@ -663,7 +678,22 @@
   "phases": [],
   "signals": 1,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 16009996
+ },
+ {
+  "company": "Channel Robotics",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-06-03",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2045979/000204597926000002/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "Del Mar",
+  "amount_sold": 4718586
  },
  {
   "company": "ClearPoint Neuro",
@@ -678,7 +708,7 @@
   "phases": [],
   "signals": 1,
   "city": "Solana Beach",
-  "amount_sold": null
+  "amount_sold": 17892698
  },
  {
   "company": "Cooler Heads Care",
@@ -693,7 +723,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 3267467
  },
  {
   "company": "Crinetics Pharmaceuticals",
@@ -724,7 +754,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 12375054
  },
  {
   "company": "DEPTH Health",
@@ -739,7 +769,7 @@
   "phases": [],
   "signals": 1,
   "city": "La Jolla",
-  "amount_sold": null
+  "amount_sold": 1000000
  },
  {
   "company": "Dermata Therapeutics",
@@ -754,7 +784,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 4124591
  },
  {
   "company": "DNA Seq 2",
@@ -769,7 +799,7 @@
   "phases": [],
   "signals": 1,
   "city": "Vista",
-  "amount_sold": null
+  "amount_sold": 1176300
  },
  {
   "company": "Flintspark Therapeutics",
@@ -784,7 +814,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 15000000
  },
  {
   "company": "Gaius Therapeutics",
@@ -799,7 +829,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 60000
  },
  {
   "company": "Guide Star Biosciences",
@@ -814,7 +844,7 @@
   "phases": [],
   "signals": 1,
   "city": "Del Mar",
-  "amount_sold": null
+  "amount_sold": 925000
  },
  {
   "company": "Halozyme",
@@ -832,6 +862,21 @@
   "signals": 1
  },
  {
+  "company": "Helande Innovations",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-11-06",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2160224/000216022426000002/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "San Diego",
+  "amount_sold": 50000
+ },
+ {
   "company": "InferenceMD",
   "kind": null,
   "roles": 0,
@@ -844,7 +889,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 45000
  },
  {
   "company": "Ionis Pharmaceuticals",
@@ -905,7 +950,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 135343
  },
  {
   "company": "Meduloc",
@@ -920,7 +965,7 @@
   "phases": [],
   "signals": 1,
   "city": "Del Mar",
-  "amount_sold": null
+  "amount_sold": 1843000
  },
  {
   "company": "MicroPure Genomics",
@@ -935,7 +980,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 675000
  },
  {
   "company": "Mindera",
@@ -950,7 +995,7 @@
   "phases": [],
   "signals": 1,
   "city": "Vista",
-  "amount_sold": null
+  "amount_sold": 30439738
  },
  {
   "company": "Model Medicines",
@@ -965,7 +1010,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 5115268
  },
  {
   "company": "Navega Therapeutics",
@@ -980,7 +1025,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 1300000
  },
  {
   "company": "Neurocrine Biosciences",
@@ -1012,7 +1057,7 @@
   "phases": [],
   "signals": 1,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 2932932
  },
  {
   "company": "Prana Therapies",
@@ -1027,7 +1072,7 @@
   "phases": [],
   "signals": 1,
   "city": "Encinitas",
-  "amount_sold": null
+  "amount_sold": 40226932
  },
  {
   "company": "Protego Biopharma",
@@ -1055,7 +1100,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 3000000
  },
  {
   "company": "Qureator",
@@ -1070,7 +1115,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 6680994
  },
  {
   "company": "Rapalogix Health",
@@ -1085,7 +1130,22 @@
   "phases": [],
   "signals": 1,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 19112746
+ },
+ {
+  "company": "RCE Technologies",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-10-23",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1791860/000179186026000001/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "Carlsbad",
+  "amount_sold": 110000
  },
  {
   "company": "Rejuvenate Bio",
@@ -1100,7 +1160,22 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 19471354
+ },
+ {
+  "company": "Resolute Science",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-12-01",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2023638/000202363826000003/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "San Diego",
+  "amount_sold": 4000000
  },
  {
   "company": "Rose Diagnostics",
@@ -1115,7 +1190,37 @@
   "phases": [],
   "signals": 1,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 2208750
+ },
+ {
+  "company": "Sarmal",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-01-26",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2105017/000210501726000001/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "La Jolla",
+  "amount_sold": 5000000
+ },
+ {
+  "company": "Serafin Labs",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-01-14",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2104899/000210489926000001/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "San Diego",
+  "amount_sold": 50000
  },
  {
   "company": "Setara Biosciences",
@@ -1156,7 +1261,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 2818079
  },
  {
   "company": "Tempo Therapeutics",
@@ -1171,7 +1276,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 14000000
  },
  {
   "company": "Theravie Pharma",
@@ -1186,7 +1291,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 750000
  },
  {
   "company": "Travere Therapeutics",
@@ -1218,7 +1323,7 @@
   "phases": [],
   "signals": 1,
   "city": "Carlsbad",
-  "amount_sold": null
+  "amount_sold": 36797740
  },
  {
   "company": "Ventoux Biosciences",
@@ -1233,7 +1338,7 @@
   "phases": [],
   "signals": 1,
   "city": "Encinitas",
-  "amount_sold": null
+  "amount_sold": 95000
  },
  {
   "company": "Vetmab Biosciences",
@@ -1248,7 +1353,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 11439990
  },
  {
   "company": "Viking Therapeutics",
@@ -1279,10 +1384,10 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 4120829
  },
  {
-  "company": "Vst Bio",
+  "company": "VST Bio",
   "kind": null,
   "roles": 0,
   "tracked": false,
@@ -1294,7 +1399,7 @@
   "phases": [],
   "signals": 1,
   "city": "San Diego",
-  "amount_sold": null
+  "amount_sold": 31888146
  },
  {
   "company": "Zentalis Pharmaceuticals",

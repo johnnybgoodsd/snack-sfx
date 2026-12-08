@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T01:14Z",
+ "built": "2026-12-08T03:36Z",
  "date": "2026-12-08",
  "region": "San Diego County",
  "jobs": 105,
@@ -170,9 +170,9 @@
  ],
  "with_pay": 97,
  "funding_companies": 108,
- "funding_life": 51,
+ "funding_life": 58,
  "funding_start": "2026-01-01",
- "amounts_from_sec": false,
+ "amounts_from_sec": true,
  "reported_rounds": [
   {
    "company": "Atrium Therapeutics",

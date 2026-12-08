@@ -14,8 +14,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1732150/000173215026000003/",
   "days_ago": 4,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 36797740,
+  "amount_offered": 47750380,
+  "industry": "Other"
  },
  {
   "company": "Ceresti Health",
@@ -32,8 +33,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1748143/000174814326000002/",
   "days_ago": 5,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 16009996,
+  "amount_offered": 16009996,
+  "industry": "Other Health Care"
  },
  {
   "company": "Flintspark Therapeutics",
@@ -50,8 +52,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2168047/000123191926001665/",
   "days_ago": 6,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 15000000,
+  "amount_offered": 15000000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Resolute Science",
@@ -63,13 +66,14 @@
   "first": "2026-04-03",
   "new_filing": false,
   "adsh": "0002023638-26-000003",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2023638/000202363826000003/",
   "days_ago": 7,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4000000,
+  "amount_offered": 5000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Lineage Cell Therapeutics",
@@ -86,8 +90,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/",
   "days_ago": 11,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 2140260,
+  "amount_offered": 26555869,
+  "industry": "Biotechnology"
  },
  {
   "company": "Visaic",
@@ -104,8 +109,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2159946/000215994626000001/",
   "days_ago": 13,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4680000,
+  "amount_offered": 4680000,
+  "industry": "Other Technology"
  },
  {
   "company": "One Pen",
@@ -122,8 +128,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2162498/000216249826000001/",
   "days_ago": 14,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 0,
+  "amount_offered": 5150000,
+  "industry": "Insurance"
  },
  {
   "company": "Bebemos",
@@ -140,8 +147,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2166927/000216692726000001/",
   "days_ago": 14,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 250000,
+  "amount_offered": 11905000,
+  "industry": "Other"
  },
  {
   "company": "Obsidian Sensors",
@@ -158,8 +166,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1737271/000173727126000001/",
   "days_ago": 15,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 41266720,
+  "amount_offered": 56366841,
+  "industry": "Other Technology"
  },
  {
   "company": "InferenceMD",
@@ -176,8 +185,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2166021/000216602126000001/",
   "days_ago": 18,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 45000,
+  "amount_offered": 100000,
+  "industry": "Other Health Care"
  },
  {
   "company": "AurellaAI",
@@ -194,8 +204,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2131889/000213188926000002/",
   "days_ago": 19,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 250000,
+  "amount_offered": null,
+  "industry": "Other"
  },
  {
   "company": "Kura Oncology",
@@ -212,8 +223,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000123191926001602/",
   "days_ago": 20,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 5000000,
+  "amount_offered": 25000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Nighthawk Flight Systems",
@@ -230,8 +242,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2160846/000216084626000001/",
   "days_ago": 25,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1899998,
+  "amount_offered": 2500000,
+  "industry": "Other Technology"
  },
  {
   "company": "Ventoux Biosciences",
@@ -248,8 +261,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2002904/000200290426000004/",
   "days_ago": 26,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 95000,
+  "amount_offered": 95000,
+  "industry": "Biotechnology"
  },
  {
   "company": "CARI Health",
@@ -266,8 +280,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1930994/000193099426000001/",
   "days_ago": 32,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 280000,
+  "amount_offered": 1000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Helande Innovations",
@@ -279,13 +294,14 @@
   "first": "2026-11-05",
   "new_filing": true,
   "adsh": "0002160224-26-000002",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2160224/000216022426000002/",
   "days_ago": 32,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 50000,
+  "amount_offered": 50000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Original Watermen",
@@ -302,8 +318,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2157133/000215713326000001/",
   "days_ago": 34,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 2941600,
+  "amount_offered": 4000000,
+  "industry": "Retailing"
  },
  {
   "company": "RCE Technologies",
@@ -315,13 +332,14 @@
   "first": "2026-10-23",
   "new_filing": true,
   "adsh": "0001791860-26-000001",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1791860/000179186026000001/",
   "days_ago": 46,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 110000,
+  "amount_offered": 3000000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Provisio Medical Technologies",
@@ -338,8 +356,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2082025/000143774926033251/",
   "days_ago": 47,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 3000000,
+  "amount_offered": 3000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Model Medicines",
@@ -356,8 +375,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1892786/000189278626000001/",
   "days_ago": 48,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 5115268,
+  "amount_offered": 8000000,
+  "industry": "Other"
  },
  {
   "company": "Theravie Pharma",
@@ -374,8 +394,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2160768/000216076826000001/",
   "days_ago": 50,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 750000,
+  "amount_offered": 2250000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Exploration Technologies",
@@ -392,8 +413,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2061566/000206156626000001/",
   "days_ago": 54,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 8300000,
+  "amount_offered": 8300000,
+  "industry": "Other Technology"
  },
  {
   "company": "Anvion Bio",
@@ -410,8 +432,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2158000/000149315226046112/",
   "days_ago": 62,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 100000,
+  "amount_offered": 1000000,
+  "industry": "Pharmaceuticals"
  },
  {
   "company": "M&R Technology",
@@ -428,8 +451,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2088412/000208841226000001/",
   "days_ago": 67,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 277559,
+  "amount_offered": 617737,
+  "industry": "Other Technology"
  },
  {
   "company": "Vetmab Biosciences",
@@ -446,8 +470,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1932050/000193205026000002/",
   "days_ago": 70,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 11439990,
+  "amount_offered": 11944990,
+  "industry": "Biotechnology"
  },
  {
   "company": "IQHQ",
@@ -464,8 +489,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1793573/000179357326000002/",
   "days_ago": 75,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 170000000,
+  "amount_offered": null,
+  "industry": "REITS and Finance"
  },
  {
   "company": "Caspian Therapeutics",
@@ -482,8 +508,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2156247/000123191926001219/",
   "days_ago": 76,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 50000000,
+  "amount_offered": 50000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "VTG Global",
@@ -500,8 +527,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2155133/000215513326000001/",
   "days_ago": 81,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 25000,
+  "amount_offered": 15000000,
+  "industry": "Telecommunications"
  },
  {
   "company": "DiversyFund",
@@ -518,8 +546,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1716191/000171619126000003/",
   "days_ago": 84,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1000000,
+  "amount_offered": 1000000,
+  "industry": "Other Real Estate"
  },
  {
   "company": "Rose Diagnostics",
@@ -536,8 +565,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2027716/000202771626000001/",
   "days_ago": 84,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 2208750,
+  "amount_offered": 3000000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Tempo Therapeutics",
@@ -554,8 +584,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1813688/000181368826000003/",
   "days_ago": 88,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 14000000,
+  "amount_offered": 14500000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Iambic Therapeutics",
@@ -572,8 +603,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000199703826000002/",
   "days_ago": 90,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 65965000,
+  "amount_offered": 66500000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Gossamer Bio",
@@ -590,8 +622,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000088/",
   "days_ago": 95,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 25000000,
+  "amount_offered": 150000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "AlgoChains",
@@ -608,8 +641,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2152948/000215294826000002/",
   "days_ago": 97,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 100000,
+  "amount_offered": 1500000,
+  "industry": "Computers"
  },
  {
   "company": "Agen Genomics",
@@ -626,8 +660,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2127436/000212743626000002/",
   "days_ago": 97,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 25000,
+  "amount_offered": 1500000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Symosphere",
@@ -644,8 +679,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2152019/000215201926000001/",
   "days_ago": 104,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 25000,
+  "amount_offered": 200000,
+  "industry": "Other Technology"
  },
  {
   "company": "Dare Bioscience",
@@ -662,8 +698,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1401914/000149315226039295/",
   "days_ago": 110,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 12375054,
+  "amount_offered": 12375054,
+  "industry": "Biotechnology"
  },
  {
   "company": "Ensysce Biosciences",
@@ -680,8 +717,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226039439/",
   "days_ago": 110,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 77200000,
+  "amount_offered": 77200000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Limber Prosthetics",
@@ -698,8 +736,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2072119/000089225126000115/",
   "days_ago": 112,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 135343,
+  "amount_offered": 1875000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Guide Star Biosciences",
@@ -716,8 +755,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2150891/000215089126000001/",
   "days_ago": 112,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 925000,
+  "amount_offered": 1200000,
+  "industry": "Biotechnology"
  },
  {
   "company": "BTB Therapeutics",
@@ -734,8 +774,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2055053/000205505326000003/",
   "days_ago": 118,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 8902204,
+  "amount_offered": 10402704,
+  "industry": "Pharmaceuticals"
  },
  {
   "company": "Quick Custom Intelligence",
@@ -752,8 +793,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2144112/000214411226000002/",
   "days_ago": 119,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 13382776,
+  "amount_offered": 13382776,
+  "industry": "Other Technology"
  },
  {
   "company": "Prana Therapies",
@@ -770,8 +812,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2029240/000123191926000849/",
   "days_ago": 120,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 40226932,
+  "amount_offered": 40226932,
+  "industry": "Biotechnology"
  },
  {
   "company": "Meduloc",
@@ -788,8 +831,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2014714/000201471426000005/",
   "days_ago": 124,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1843000,
+  "amount_offered": 1843000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Hydrocean",
@@ -806,8 +850,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2141440/000214144026000001/",
   "days_ago": 127,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 833225,
+  "amount_offered": 1699500,
+  "industry": "Other Energy"
  },
  {
   "company": "Reika Thermal",
@@ -824,8 +869,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2147452/000214745226000001/",
   "days_ago": 127,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 500000,
+  "amount_offered": 500000,
+  "industry": "Other Technology"
  },
  {
   "company": "H. Boisch Solutions",
@@ -842,8 +888,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2148431/000214843126000001/",
   "days_ago": 130,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 0,
+  "amount_offered": 200000,
+  "industry": "Other"
  },
  {
   "company": "Mindera",
@@ -860,8 +907,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1629564/000162956426000002/",
   "days_ago": 133,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 30439738,
+  "amount_offered": 50015700,
+  "industry": "Biotechnology"
  },
  {
   "company": "Mottainai Labs",
@@ -878,8 +926,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2143359/000214335926000001/",
   "days_ago": 134,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 10000,
+  "amount_offered": 250000,
+  "industry": "Other Technology"
  },
  {
   "company": "Cooler Heads Care",
@@ -896,8 +945,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1972845/000197284526000001/",
   "days_ago": 138,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 3267467,
+  "amount_offered": 5999928,
+  "industry": "Other Health Care"
  },
  {
   "company": "ALZpath",
@@ -914,8 +964,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2145244/000214524426000001/",
   "days_ago": 140,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 8411219,
+  "amount_offered": 10411219,
+  "industry": "Biotechnology"
  },
  {
   "company": "Alderbuck Energy",
@@ -932,8 +983,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2040548/000204054826000001/",
   "days_ago": 141,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 6590000,
+  "amount_offered": 15000000,
+  "industry": "Other Energy"
  },
  {
   "company": "Sinopia Biosciences",
@@ -950,8 +1002,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2145708/000214570826000001/",
   "days_ago": 145,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 2818079,
+  "amount_offered": 4253094,
+  "industry": "Biotechnology"
  },
  {
   "company": "CeleCor Therapeutics",
@@ -968,8 +1021,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1705381/000170538126000006/",
   "days_ago": 152,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 11856325,
+  "amount_offered": 15000000,
+  "industry": "Pharmaceuticals"
  },
  {
   "company": "MicroPure Genomics",
@@ -986,8 +1040,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2143996/000214399626000001/",
   "days_ago": 153,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 675000,
+  "amount_offered": 2000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Events.com",
@@ -1004,8 +1059,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1579451/000157945126000005/",
   "days_ago": 161,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 3725001,
+  "amount_offered": 3725001,
+  "industry": "Other"
  },
  {
   "company": "Aynak",
@@ -1022,8 +1078,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2093846/000209384626000001/",
   "days_ago": 161,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 720000,
+  "amount_offered": 1800000,
+  "industry": "Other Technology"
  },
  {
   "company": "Rapalogix Health",
@@ -1040,8 +1097,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2008372/000200837226000002/",
   "days_ago": 165,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 19112746,
+  "amount_offered": 24999999,
+  "industry": "Biotechnology"
  },
  {
   "company": "Serinity",
@@ -1058,8 +1116,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2141626/000214162626000001/",
   "days_ago": 166,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 500000,
+  "amount_offered": 8000000,
+  "industry": "Other Technology"
  },
  {
   "company": "ClearPrice Networks",
@@ -1076,8 +1135,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1822585/000182258526000003/",
   "days_ago": 166,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 250000,
+  "amount_offered": 3000000,
+  "industry": "Other"
  },
  {
   "company": "Berman Medical",
@@ -1094,8 +1154,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2128404/000212840426000001/",
   "days_ago": 167,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 607000,
+  "amount_offered": 607000,
+  "industry": "Other Health Care"
  },
  {
   "company": "ALT Sports Data",
@@ -1112,8 +1173,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1970102/000197010226000008/",
   "days_ago": 168,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 5479887,
+  "amount_offered": 5479887,
+  "industry": "Other Technology"
  },
  {
   "company": "Sol-ti",
@@ -1130,8 +1192,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1671748/000167174826000003/",
   "days_ago": 169,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 30300008,
+  "amount_offered": 30300008,
+  "industry": "Other"
  },
  {
   "company": "Rejuvenate Bio",
@@ -1148,8 +1211,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1859067/000185906726000006/",
   "days_ago": 173,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 19471354,
+  "amount_offered": 27049354,
+  "industry": "Biotechnology"
  },
  {
   "company": "Swastham",
@@ -1166,8 +1230,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2139812/000213471826000046/",
   "days_ago": 180,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 275000,
+  "amount_offered": 1000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Antlia Bioscience",
@@ -1184,8 +1249,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1829522/000182952226000003/",
   "days_ago": 186,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 6000000,
+  "amount_offered": 20000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Channel Robotics",
@@ -1197,13 +1263,14 @@
   "first": "2026-01-16",
   "new_filing": true,
   "adsh": "0002045979-26-000002",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2045979/000204597926000002/",
   "days_ago": 188,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4718586,
+  "amount_offered": 4718586,
+  "industry": "Other Health Care"
  },
  {
   "company": "PT Motion Works",
@@ -1220,8 +1287,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1478263/000147826326000003/",
   "days_ago": 190,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 3138080,
+  "amount_offered": null,
+  "industry": "Other"
  },
  {
   "company": "DEPTH Health",
@@ -1238,8 +1306,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2136217/000213621726000001/",
   "days_ago": 194,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1000000,
+  "amount_offered": 1000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Proper Voltage",
@@ -1256,8 +1325,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1966781/000196678126000003/",
   "days_ago": 195,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 6549990,
+  "amount_offered": 9999998,
+  "industry": "Other Technology"
  },
  {
   "company": "Gaius Therapeutics",
@@ -1274,8 +1344,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2132841/000213284126000002/",
   "days_ago": 208,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 60000,
+  "amount_offered": 250000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Sided",
@@ -1292,8 +1363,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1715630/000181455426000090/",
   "days_ago": 210,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 175000,
+  "amount_offered": 500000,
+  "industry": "Other Technology"
  },
  {
   "company": "UFLO1",
@@ -1310,8 +1382,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2133474/000213347426000001/",
   "days_ago": 211,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 200000,
+  "amount_offered": 200000,
+  "industry": "Other"
  },
  {
   "company": "Alume Biosciences",
@@ -1328,8 +1401,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1782348/000178234826000006/",
   "days_ago": 214,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 2160000,
+  "amount_offered": 8000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "GPods",
@@ -1346,8 +1420,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226021452/",
   "days_ago": 216,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 678000,
+  "amount_offered": 750000,
+  "industry": "Other"
  },
  {
   "company": "Greenview Labs",
@@ -1364,8 +1439,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2133316/000213331626000001/",
   "days_ago": 217,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 30000,
+  "amount_offered": null,
+  "industry": "Other Technology"
  },
  {
   "company": "Ferret Systems",
@@ -1382,8 +1458,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2129277/000212927726000001/",
   "days_ago": 218,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 6799995,
+  "amount_offered": 12000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Shield AI",
@@ -1400,8 +1477,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1675769/000167576926000001/",
   "days_ago": 221,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 591806870,
+  "amount_offered": 591806870,
+  "industry": "Other Technology"
  },
  {
   "company": "Landlord Solutions San Diego, Professional",
@@ -1418,11 +1496,12 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2132299/000213229926000001/",
   "days_ago": 224,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 0,
+  "amount_offered": 1000000,
+  "industry": "Other"
  },
  {
-  "company": "Vst Bio",
+  "company": "VST Bio",
   "ticker": null,
   "cik": "2093250",
   "city": "San Diego",
@@ -1436,8 +1515,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2093250/000209325026000001/",
   "days_ago": 228,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 31888146,
+  "amount_offered": 31888146,
+  "industry": "Pharmaceuticals"
  },
  {
   "company": "Kiora Pharmaceuticals",
@@ -1454,8 +1534,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000038/",
   "days_ago": 231,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 5000000,
+  "amount_offered": 5000000,
+  "industry": "Pharmaceuticals"
  },
  {
   "company": "Acurion",
@@ -1467,13 +1548,14 @@
   "first": "2026-04-16",
   "new_filing": true,
   "adsh": "0002129643-26-000001",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2129643/000212964326000001/",
   "days_ago": 236,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4139984,
+  "amount_offered": 4500000,
+  "industry": "Other Health Care"
  },
  {
   "company": "Browser bets",
@@ -1490,8 +1572,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2129760/000212976026000002/",
   "days_ago": 236,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 660000,
+  "amount_offered": 1600000,
+  "industry": "Other Technology"
  },
  {
   "company": "Generative Platforms",
@@ -1508,8 +1591,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2097229/000209722926000002/",
   "days_ago": 237,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1900000,
+  "amount_offered": 2000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Virchow Medical",
@@ -1526,8 +1610,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2128134/000212813426000001/",
   "days_ago": 243,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4120829,
+  "amount_offered": 4120829,
+  "industry": "Other Health Care"
  },
  {
   "company": "Artelo Biosciences",
@@ -1544,8 +1629,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1621221/000162122126000005/",
   "days_ago": 246,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 10996903,
+  "amount_offered": 10996903,
+  "industry": "Biotechnology"
  },
  {
   "company": "9amHealth",
@@ -1562,8 +1648,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1863004/000186300426000004/",
   "days_ago": 246,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 25696090,
+  "amount_offered": 25696090,
+  "industry": "Other Health Care"
  },
  {
   "company": "Monarch Quantum",
@@ -1580,8 +1667,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2106994/000210699426000002/",
   "days_ago": 252,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 21000000,
+  "amount_offered": 21000000,
+  "industry": "Manufacturing"
  },
  {
   "company": "SeaSatellites",
@@ -1598,8 +1686,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1947322/000194732226000001/",
   "days_ago": 267,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 19999956,
+  "amount_offered": 19999956,
+  "industry": "Other"
  },
  {
   "company": "DNA Seq 2",
@@ -1616,8 +1705,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2115201/000211520126000001/",
   "days_ago": 272,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1176300,
+  "amount_offered": 1176300,
+  "industry": "Pharmaceuticals"
  },
  {
   "company": "SmartProperty",
@@ -1634,8 +1724,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2054706/000205470626000003/",
   "days_ago": 273,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 75000,
+  "amount_offered": 1000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Kamiki Global",
@@ -1652,8 +1743,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2112539/000121465926002903/",
   "days_ago": 277,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 300000,
+  "amount_offered": null,
+  "industry": "Other"
  },
  {
   "company": "Qureator",
@@ -1670,8 +1762,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2109274/000210927426000001/",
   "days_ago": 277,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 6680994,
+  "amount_offered": 6881746,
+  "industry": "Biotechnology"
  },
  {
   "company": "Hume Supernatural",
@@ -1688,8 +1781,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1792642/000179264226000001/",
   "days_ago": 280,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 3627001,
+  "amount_offered": 5000000,
+  "industry": "Other"
  },
  {
   "company": "Cytodyme",
@@ -1706,8 +1800,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2108897/000210889726000002/",
   "days_ago": 302,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 75000,
+  "amount_offered": 2500000,
+  "industry": "Other"
  },
  {
   "company": "ClearPoint Neuro",
@@ -1724,8 +1819,9 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1285550/000168316826000772/",
   "days_ago": 306,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 17892698,
+  "amount_offered": 17892698,
+  "industry": "Biotechnology"
  },
  {
   "company": "Arete Leadership Group",
@@ -1742,8 +1838,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2108429/000121390026010988/",
   "days_ago": 308,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 700000,
+  "amount_offered": 700000,
+  "industry": "Other Technology"
  },
  {
   "company": "Caradon Therapeutics",
@@ -1760,8 +1857,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2108983/000210898326000001/",
   "days_ago": 308,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 559328,
+  "amount_offered": 900000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Navega Therapeutics",
@@ -1778,8 +1876,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2107977/000210797726000001/",
   "days_ago": 312,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 1300000,
+  "amount_offered": 2500000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Pear Health Labs",
@@ -1796,8 +1895,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2107793/000210779326000002/",
   "days_ago": 312,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 2932932,
+  "amount_offered": null,
+  "industry": "Other Technology"
  },
  {
   "company": "FLAGD Golf",
@@ -1814,8 +1914,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2107883/000210788326000001/",
   "days_ago": 314,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 200000,
+  "amount_offered": 260000,
+  "industry": "Other"
  },
  {
   "company": "Fabric8Labs",
@@ -1832,8 +1933,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1743062/000174306226000001/",
   "days_ago": 315,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 55988154,
+  "amount_offered": 56499968,
+  "industry": "Other Technology"
  },
  {
   "company": "Sarmal",
@@ -1845,13 +1947,14 @@
   "first": "2026-01-26",
   "new_filing": true,
   "adsh": "0002105017-26-000001",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2105017/000210501726000001/",
   "days_ago": 316,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 5000000,
+  "amount_offered": 5000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "Thorwear",
@@ -1868,8 +1971,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1813941/000181394126000001/",
   "days_ago": 322,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 500000,
+  "amount_offered": 4500000,
+  "industry": "Other Technology"
  },
  {
   "company": "BlueNalu",
@@ -1886,8 +1990,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1786416/000123191926000050/",
   "days_ago": 328,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 10544123,
+  "amount_offered": 27596587,
+  "industry": "Other"
  },
  {
   "company": "Serafin Labs",
@@ -1899,13 +2004,14 @@
   "first": "2026-01-14",
   "new_filing": true,
   "adsh": "0002104899-26-000001",
-  "life": false,
-  "sector": "Other",
+  "life": true,
+  "sector": "Life sciences",
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2104899/000210489926000001/",
   "days_ago": 328,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 50000,
+  "amount_offered": 1000000,
+  "industry": "Biotechnology"
  },
  {
   "company": "MemComputing",
@@ -1922,8 +2028,9 @@
   "public": false,
   "url": "https://www.sec.gov/Archives/edgar/data/2100474/000210047426000001/",
   "days_ago": 330,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4445000,
+  "amount_offered": 5000000,
+  "industry": "Other Technology"
  },
  {
   "company": "Dermata Therapeutics",
@@ -1940,7 +2047,8 @@
   "public": true,
   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226000797/",
   "days_ago": 335,
-  "amount_sold": null,
-  "amount_offered": null
+  "amount_sold": 4124591,
+  "amount_offered": 4124591,
+  "industry": "Biotechnology"
  }
 ]
