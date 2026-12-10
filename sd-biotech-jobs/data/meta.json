@@ -1,15 +1,15 @@
 {
- "built": "2026-12-09T10:41Z",
- "date": "2026-12-09",
+ "built": "2026-12-10T10:41Z",
+ "date": "2026-12-10",
  "region": "San Diego County",
- "jobs": 877,
- "employers": 62,
+ "jobs": 870,
+ "employers": 61,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 35,
+   "total": 32,
    "kept": 15,
    "kind": "Pharma",
    "hq_local": true
@@ -28,7 +28,7 @@
    "ats": "greenhouse",
    "status": "ok",
    "total": 9,
-   "kept": 7,
+   "kept": 6,
    "kind": "Genomics tools",
    "hq_local": true
   },
@@ -36,8 +36,8 @@
    "company": "Erasca",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 3,
-   "kept": 3,
+   "total": 4,
+   "kept": 4,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -54,7 +54,7 @@
    "company": "Kura Oncology",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 6,
+   "total": 5,
    "kept": 2,
    "kind": "Biotech",
    "hq_local": true
@@ -81,8 +81,8 @@
    "company": "Tr1X",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 4,
-   "kept": 4,
+   "total": 3,
+   "kept": 3,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -216,7 +216,7 @@
    "company": "Kyowa Kirin",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 21,
+   "total": 20,
    "kept": 1,
    "kind": "Pharma",
    "hq_local": false
@@ -234,8 +234,8 @@
    "company": "Illumina",
    "ats": "workday",
    "status": "ok",
-   "total": 184,
-   "kept": 62,
+   "total": 188,
+   "kept": 63,
    "kind": "Genomics tools",
    "hq_local": true
   },
@@ -243,8 +243,8 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 290,
-   "kept": 60,
+   "total": 284,
+   "kept": 58,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -252,7 +252,7 @@
    "company": "Neurocrine Biosciences",
    "ats": "workday",
    "status": "ok",
-   "total": 145,
+   "total": 159,
    "kept": 91,
    "kind": "Pharma",
    "hq_local": true
@@ -262,7 +262,7 @@
    "ats": "workday",
    "status": "ok",
    "total": 33,
-   "kept": 18,
+   "kept": 19,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -271,7 +271,7 @@
    "ats": "workday",
    "status": "ok",
    "total": 245,
-   "kept": 23,
+   "kept": 24,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -288,8 +288,8 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 638,
-   "kept": 52,
+   "total": 640,
+   "kept": 53,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -297,8 +297,8 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 766,
-   "kept": 28,
+   "total": 783,
+   "kept": 26,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -324,8 +324,8 @@
    "company": "Pfizer",
    "ats": "workday",
    "status": "ok",
-   "total": 39,
-   "kept": 16,
+   "total": 38,
+   "kept": 15,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -333,8 +333,8 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 325,
-   "kept": 19,
+   "total": 330,
+   "kept": 17,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -369,8 +369,8 @@
    "company": "Travere Therapeutics",
    "ats": "workday",
    "status": "ok",
-   "total": 35,
-   "kept": 22,
+   "total": 34,
+   "kept": 21,
    "kind": "Pharma",
    "hq_local": true
   },
@@ -378,8 +378,8 @@
    "company": "Thermo Fisher Scientific",
    "ats": "workday",
    "status": "ok",
-   "total": 37,
-   "kept": 33,
+   "total": 35,
+   "kept": 31,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -387,8 +387,8 @@
    "company": "Novartis",
    "ats": "workday",
    "status": "ok",
-   "total": 91,
-   "kept": 8,
+   "total": 95,
+   "kept": 9,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -396,8 +396,8 @@
    "company": "Johnson & Johnson",
    "ats": "workday",
    "status": "ok",
-   "total": 31,
-   "kept": 22,
+   "total": 30,
+   "kept": 21,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -405,8 +405,8 @@
    "company": "Genentech",
    "ats": "workday",
    "status": "ok",
-   "total": 8,
-   "kept": 8,
+   "total": 9,
+   "kept": 9,
    "kind": "Biotech",
    "hq_local": false
   },
@@ -423,8 +423,8 @@
    "company": "Abbott",
    "ats": "workday",
    "status": "ok",
-   "total": 50,
-   "kept": 18,
+   "total": 46,
+   "kept": 16,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -432,8 +432,8 @@
    "company": "Agilent",
    "ats": "workday",
    "status": "ok",
-   "total": 4,
-   "kept": 1,
+   "total": 2,
+   "kept": 0,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -441,8 +441,8 @@
    "company": "Insulet",
    "ats": "workday",
    "status": "ok",
-   "total": 41,
-   "kept": 19,
+   "total": 44,
+   "kept": 20,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -468,8 +468,8 @@
    "company": "Ionis Pharmaceuticals",
    "ats": "ukg",
    "status": "ok",
-   "total": 45,
-   "kept": 41,
+   "total": 44,
+   "kept": 40,
    "kind": "Pharma",
    "hq_local": true
   },
@@ -486,8 +486,8 @@
    "company": "Salk Institute",
    "ats": "ukg",
    "status": "ok",
-   "total": 9,
-   "kept": 8,
+   "total": 10,
+   "kept": 9,
    "kind": "Research institute",
    "hq_local": true
   },
@@ -576,8 +576,8 @@
    "company": "Abzena",
    "ats": "lever",
    "status": "ok",
-   "total": 24,
-   "kept": 4,
+   "total": 25,
+   "kept": 5,
    "kind": "Contract manufacturing",
    "hq_local": false
   },
@@ -585,7 +585,7 @@
    "company": "Werfen",
    "ats": "icims",
    "status": "ok",
-   "total": 111,
+   "total": 112,
    "kept": 10,
    "kind": "Diagnostics",
    "hq_local": false
@@ -603,7 +603,7 @@
    "company": "Bachem",
    "ats": "successfactors",
    "status": "ok",
-   "total": 26,
+   "total": 24,
    "kept": 17,
    "kind": "Contract manufacturing",
    "hq_local": false
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 848,
+ "with_pay": 841,
  "funding_companies": 109,
  "funding_life": 59,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 35,
- "closed_today": 26,
+ "new_today": 20,
+ "closed_today": 29,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-08"
+ "prev_pull": "2026-12-09"
 }
