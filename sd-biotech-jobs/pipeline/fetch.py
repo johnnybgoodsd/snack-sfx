@@ -446,11 +446,11 @@ def workable(b):
             body["token"] = token
         d = post_json(base, body)
         if not d:
-            if not out:
-                return None
-            break
+            # A page that fails leaves the list incomplete. Report a failed read so the last
+            # full pull is kept, instead of marking the unread roles as closed.
+            return None
         for j in d.get("results") or []:
-            places = [", ".join(x for x in (l.get("city"), l.get("region")) if x) for l in (j.get("locations") or [j.get("location") or {}])]
+            places =[", ".join(x for x in (l.get("city"), l.get("region")) if x) for l in (j.get("locations") or [j.get("location") or {}])]
             loc = "; ".join(dict.fromkeys(x for x in places if x)) or ("Remote" if j.get("remote") else "")
             out.append(dict(title=(j.get("title") or "").strip(), location=loc, dept=", ".join(j.get("department") or []),
                             url=f"https://apply.workable.com/{b['token']}/j/{j['shortcode']}/", posted=iso(j.get("published")), pay=None,
