@@ -2,7 +2,7 @@
  {
   "company": "Iambic Therapeutics",
   "kind": "Biotech",
-  "roles": 20,
+  "roles": 21,
   "tracked": true,
   "filing": "2026-09-09",
   "filing_url": "https://www.sec.gov/Archives/edgar/data/1997038/000199703826000002/",
@@ -75,7 +75,7 @@
  {
   "company": "Ionis Pharmaceuticals",
   "kind": "Pharma",
-  "roles": 40,
+  "roles": 41,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -93,7 +93,7 @@
  {
   "company": "Travere Therapeutics",
   "kind": "Pharma",
-  "roles": 23,
+  "roles": 25,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -126,6 +126,23 @@
   "hq_local": true
  },
  {
+  "company": "Viking Therapeutics",
+  "kind": "Biotech",
+  "roles": 15,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 4,
+  "phases": [
+   "Phase 1",
+   "Phase 3"
+  ],
+  "signals": 2,
+  "hq_local": true
+ },
+ {
   "company": "Tyra Biosciences",
   "kind": "Biotech",
   "roles": 13,
@@ -138,23 +155,6 @@
   "phases": [
    "Phase 1",
    "Phase 2"
-  ],
-  "signals": 2,
-  "hq_local": true
- },
- {
-  "company": "Viking Therapeutics",
-  "kind": "Biotech",
-  "roles": 13,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": 4,
-  "phases": [
-   "Phase 1",
-   "Phase 3"
   ],
   "signals": 2,
   "hq_local": true
@@ -409,21 +409,7 @@
  {
   "company": "Illumina",
   "kind": "Genomics tools",
-  "roles": 63,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
- },
- {
-  "company": "Dexcom",
-  "kind": "Medical devices",
-  "roles": 59,
+  "roles": 66,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -437,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 54,
+  "roles": 61,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -447,6 +433,20 @@
   "phases": [],
   "signals": 1,
   "hq_local": false
+ },
+ {
+  "company": "Dexcom",
+  "kind": "Medical devices",
+  "roles": 56,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
  },
  {
   "company": "Scripps Research",
@@ -507,7 +507,35 @@
  {
   "company": "ResMed",
   "kind": "Medical devices",
-  "roles": 23,
+  "roles": 26,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
+  "company": "Bristol Myers Squibb",
+  "kind": "Pharma",
+  "roles": 22,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Tandem Diabetes Care",
+  "kind": "Medical devices",
+  "roles": 21,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -533,48 +561,6 @@
   "hq_local": false
  },
  {
-  "company": "BioLegend",
-  "kind": "Life science tools",
-  "roles": 19,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Bristol Myers Squibb",
-  "kind": "Pharma",
-  "roles": 19,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Tandem Diabetes Care",
-  "kind": "Medical devices",
-  "roles": 19,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
- },
- {
   "company": "Bachem",
   "kind": "Contract manufacturing",
   "roles": 18,
@@ -589,9 +575,9 @@
   "hq_local": false
  },
  {
-  "company": "Abbott",
-  "kind": "Medical devices",
-  "roles": 16,
+  "company": "BioLegend",
+  "kind": "Life science tools",
+  "roles": 17,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -605,7 +591,21 @@
  {
   "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 16,
+  "roles": 17,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Abbott",
+  "kind": "Medical devices",
+  "roles": 15,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -759,7 +759,7 @@
  {
   "company": "Catalent",
   "kind": "Contract manufacturing",
-  "roles": 5,
+  "roles": 6,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -774,20 +774,6 @@
   "company": "Maravai LifeSciences",
   "kind": "Life science tools",
   "roles": 5,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
- },
- {
-  "company": "Neurelis",
-  "kind": "Pharma",
-  "roles": 4,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -869,6 +855,20 @@
   "hq_local": false
  },
  {
+  "company": "Neurelis",
+  "kind": "Pharma",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
   "company": "Orthofix",
   "kind": "Medical devices",
   "roles": 3,
@@ -939,6 +939,20 @@
   "hq_local": false
  },
  {
+  "company": "Genalyte",
+  "kind": "Diagnostics",
+  "roles": 2,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
   "company": "Cellanome",
   "kind": "Life science tools",
   "roles": 1,
@@ -951,20 +965,6 @@
   "phases": [],
   "signals": 1,
   "hq_local": false
- },
- {
-  "company": "Genalyte",
-  "kind": "Diagnostics",
-  "roles": 1,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
  },
  {
   "company": "Kyowa Kirin",
@@ -1202,6 +1202,21 @@
    "Phase 1"
   ],
   "signals": 1
+ },
+ {
+  "company": "Bionano Genomics",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": "2026-12-11",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1411690/000141169026000064/",
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "city": "San Diego",
+  "amount_sold": null
  },
  {
   "company": "BTB Therapeutics",
