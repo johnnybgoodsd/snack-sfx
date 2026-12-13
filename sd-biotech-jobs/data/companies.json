@@ -145,7 +145,7 @@
  {
   "company": "Tyra Biosciences",
   "kind": "Biotech",
-  "roles": 13,
+  "roles": 12,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -479,8 +479,8 @@
  {
   "company": "Alphatec Spine",
   "kind": "Medical devices",
-  "roles": 27,
-  "tracked": false,
+  "roles": 28,
+  "tracked": true,
   "filing": null,
   "filing_url": null,
   "reported": null,

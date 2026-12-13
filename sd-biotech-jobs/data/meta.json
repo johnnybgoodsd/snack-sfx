@@ -1,6 +1,6 @@
 {
- "built": "2026-12-12T10:41Z",
- "date": "2026-12-12",
+ "built": "2026-12-13T10:39Z",
+ "date": "2026-12-13",
  "region": "San Diego County",
  "jobs": 898,
  "employers": 61,
@@ -117,7 +117,7 @@
    "company": "Zenas BioPharma",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 55,
+   "total": 54,
    "kept": 1,
    "kind": "Biotech",
    "hq_local": false
@@ -162,8 +162,8 @@
    "company": "Tyra Biosciences",
    "ats": "ashby",
    "status": "ok",
-   "total": 13,
-   "kept": 13,
+   "total": 12,
+   "kept": 12,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 801,
+   "total": 800,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 339,
+   "total": 342,
    "kept": 22,
    "kind": "Pharma",
    "hq_local": false
@@ -441,7 +441,7 @@
    "company": "Insulet",
    "ats": "workday",
    "status": "ok",
-   "total": 40,
+   "total": 38,
    "kept": 20,
    "kind": "Medical devices",
    "hq_local": false
@@ -530,9 +530,9 @@
   {
    "company": "Alphatec Spine",
    "ats": "workable",
-   "status": "stale",
-   "total": 0,
-   "kept": 27,
+   "status": "ok",
+   "total": 41,
+   "kept": 28,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -585,7 +585,7 @@
    "company": "Werfen",
    "ats": "icims",
    "status": "ok",
-   "total": 111,
+   "total": 110,
    "kept": 12,
    "kind": "Diagnostics",
    "hq_local": false
@@ -603,7 +603,7 @@
    "company": "Bachem",
    "ats": "successfactors",
    "status": "ok",
-   "total": 23,
+   "total": 24,
    "kept": 18,
    "kind": "Contract manufacturing",
    "hq_local": false
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 33,
- "closed_today": 16,
+ "new_today": 1,
+ "closed_today": 1,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-11"
+ "prev_pull": "2026-12-12"
 }
