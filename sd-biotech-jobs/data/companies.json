@@ -57,7 +57,7 @@
  {
   "company": "Neurocrine Biosciences",
   "kind": "Pharma",
-  "roles": 89,
+  "roles": 90,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -93,7 +93,7 @@
  {
   "company": "Travere Therapeutics",
   "kind": "Pharma",
-  "roles": 24,
+  "roles": 22,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -160,9 +160,25 @@
   "hq_local": true
  },
  {
-  "company": "Janux Therapeutics",
+  "company": "Halozyme",
   "kind": "Biotech",
   "roles": 9,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 1,
+  "phases": [
+   "Phase 3"
+  ],
+  "signals": 2,
+  "hq_local": true
+ },
+ {
+  "company": "Janux Therapeutics",
+  "kind": "Biotech",
+  "roles": 8,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -172,22 +188,6 @@
   "phases": [
    "Early Phase 1",
    "Phase 1"
-  ],
-  "signals": 2,
-  "hq_local": true
- },
- {
-  "company": "Halozyme",
-  "kind": "Biotech",
-  "roles": 8,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": 1,
-  "phases": [
-   "Phase 3"
   ],
   "signals": 2,
   "hq_local": true
@@ -409,7 +409,7 @@
  {
   "company": "Illumina",
   "kind": "Genomics tools",
-  "roles": 69,
+  "roles": 70,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -423,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 63,
+  "roles": 59,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -437,7 +437,7 @@
  {
   "company": "Dexcom",
   "kind": "Medical devices",
-  "roles": 58,
+  "roles": 57,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -451,7 +451,7 @@
  {
   "company": "Scripps Research",
   "kind": "Research institute",
-  "roles": 43,
+  "roles": 42,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -493,7 +493,7 @@
  {
   "company": "Alphatec Spine",
   "kind": "Medical devices",
-  "roles": 26,
+  "roles": 25,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -521,7 +521,7 @@
  {
   "company": "ResMed",
   "kind": "Medical devices",
-  "roles": 25,
+  "roles": 24,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -535,7 +535,7 @@
  {
   "company": "Tandem Diabetes Care",
   "kind": "Medical devices",
-  "roles": 20,
+  "roles": 21,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -545,6 +545,20 @@
   "phases": [],
   "signals": 1,
   "hq_local": true
+ },
+ {
+  "company": "Johnson & Johnson",
+  "kind": "Pharma",
+  "roles": 19,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
  },
  {
   "company": "Bachem",
@@ -575,9 +589,9 @@
   "hq_local": false
  },
  {
-  "company": "Johnson & Johnson",
-  "kind": "Pharma",
-  "roles": 17,
+  "company": "Hologic",
+  "kind": "Diagnostics",
+  "roles": 16,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -589,9 +603,9 @@
   "hq_local": false
  },
  {
-  "company": "Abbott",
-  "kind": "Medical devices",
-  "roles": 15,
+  "company": "Vertex Pharmaceuticals",
+  "kind": "Pharma",
+  "roles": 16,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -617,36 +631,8 @@
   "hq_local": false
  },
  {
-  "company": "Hologic",
-  "kind": "Diagnostics",
-  "roles": 15,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Vertex Pharmaceuticals",
-  "kind": "Pharma",
-  "roles": 14,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Veracyte",
-  "kind": "Diagnostics",
+  "company": "Abbott",
+  "kind": "Medical devices",
   "roles": 13,
   "tracked": true,
   "filing": null,
@@ -687,6 +673,34 @@
   "hq_local": false
  },
  {
+  "company": "Veracyte",
+  "kind": "Diagnostics",
+  "roles": 12,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Catalent",
+  "kind": "Contract manufacturing",
+  "roles": 10,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Salk Institute",
   "kind": "Research institute",
   "roles": 10,
@@ -699,20 +713,6 @@
   "phases": [],
   "signals": 1,
   "hq_local": true
- },
- {
-  "company": "Catalent",
-  "kind": "Contract manufacturing",
-  "roles": 9,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
  },
  {
   "company": "Genentech",
@@ -745,7 +745,7 @@
  {
   "company": "Abzena",
   "kind": "Contract manufacturing",
-  "roles": 6,
+  "roles": 7,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -773,7 +773,7 @@
  {
   "company": "Maravai LifeSciences",
   "kind": "Life science tools",
-  "roles": 5,
+  "roles": 4,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -967,6 +967,20 @@
   "hq_local": false
  },
  {
+  "company": "Singular Genomics",
+  "kind": "Genomics tools",
+  "roles": 2,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
   "company": "Kyowa Kirin",
   "kind": "Pharma",
   "roles": 1,
@@ -979,20 +993,6 @@
   "phases": [],
   "signals": 1,
   "hq_local": false
- },
- {
-  "company": "Singular Genomics",
-  "kind": "Genomics tools",
-  "roles": 1,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
  },
  {
   "company": "Zenas BioPharma",
