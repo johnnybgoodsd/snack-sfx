@@ -2,7 +2,7 @@
  {
   "company": "Iambic Therapeutics",
   "kind": "Biotech",
-  "roles": 21,
+  "roles": 22,
   "tracked": true,
   "filing": "2026-09-09",
   "filing_url": "https://www.sec.gov/Archives/edgar/data/1997038/000199703826000002/",
@@ -38,7 +38,7 @@
  {
   "company": "Kura Oncology",
   "kind": "Biotech",
-  "roles": 3,
+  "roles": 2,
   "tracked": true,
   "filing": "2026-11-18",
   "filing_url": "https://www.sec.gov/Archives/edgar/data/1422143/000123191926001602/",
@@ -111,7 +111,7 @@
  {
   "company": "Acadia Pharmaceuticals",
   "kind": "Pharma",
-  "roles": 16,
+  "roles": 17,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -128,7 +128,7 @@
  {
   "company": "Viking Therapeutics",
   "kind": "Biotech",
-  "roles": 15,
+  "roles": 14,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -195,7 +195,7 @@
  {
   "company": "Element Biosciences",
   "kind": "Genomics tools",
-  "roles": 5,
+  "roles": 6,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -409,7 +409,7 @@
  {
   "company": "Illumina",
   "kind": "Genomics tools",
-  "roles": 70,
+  "roles": 69,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -423,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 59,
+  "roles": 60,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -437,7 +437,7 @@
  {
   "company": "Dexcom",
   "kind": "Medical devices",
-  "roles": 57,
+  "roles": 56,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -451,7 +451,7 @@
  {
   "company": "Scripps Research",
   "kind": "Research institute",
-  "roles": 42,
+  "roles": 41,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -465,7 +465,7 @@
  {
   "company": "Thermo Fisher Scientific",
   "kind": "Life science tools",
-  "roles": 37,
+  "roles": 35,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -493,6 +493,20 @@
  {
   "company": "Alphatec Spine",
   "kind": "Medical devices",
+  "roles": 26,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
+  "company": "ResMed",
+  "kind": "Medical devices",
   "roles": 25,
   "tracked": true,
   "filing": null,
@@ -507,20 +521,6 @@
  {
   "company": "Bristol Myers Squibb",
   "kind": "Pharma",
-  "roles": 25,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "ResMed",
-  "kind": "Medical devices",
   "roles": 24,
   "tracked": true,
   "filing": null,
@@ -530,26 +530,12 @@
   "trials": null,
   "phases": [],
   "signals": 1,
-  "hq_local": true
- },
- {
-  "company": "Tandem Diabetes Care",
-  "kind": "Medical devices",
-  "roles": 21,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
+  "hq_local": false
  },
  {
   "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 19,
+  "roles": 23,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -561,9 +547,23 @@
   "hq_local": false
  },
  {
+  "company": "Tandem Diabetes Care",
+  "kind": "Medical devices",
+  "roles": 20,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
   "company": "Bachem",
   "kind": "Contract manufacturing",
-  "roles": 18,
+  "roles": 17,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -577,20 +577,6 @@
  {
   "company": "Insulet",
   "kind": "Medical devices",
-  "roles": 18,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Hologic",
-  "kind": "Diagnostics",
   "roles": 16,
   "tracked": true,
   "filing": null,
@@ -631,6 +617,20 @@
   "hq_local": false
  },
  {
+  "company": "Hologic",
+  "kind": "Diagnostics",
+  "roles": 15,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Abbott",
   "kind": "Medical devices",
   "roles": 13,
@@ -648,7 +648,7 @@
   "company": "Werfen",
   "kind": "Diagnostics",
   "roles": 13,
-  "tracked": true,
+  "tracked": false,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -687,9 +687,23 @@
   "hq_local": false
  },
  {
+  "company": "Novartis",
+  "kind": "Pharma",
+  "roles": 10,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Catalent",
   "kind": "Contract manufacturing",
-  "roles": 10,
+  "roles": 9,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -703,7 +717,7 @@
  {
   "company": "Salk Institute",
   "kind": "Research institute",
-  "roles": 10,
+  "roles": 8,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -715,36 +729,22 @@
   "hq_local": true
  },
  {
-  "company": "Genentech",
-  "kind": "Biotech",
-  "roles": 9,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Novartis",
-  "kind": "Pharma",
-  "roles": 9,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
   "company": "Abzena",
   "kind": "Contract manufacturing",
+  "roles": 7,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Genentech",
+  "kind": "Biotech",
   "roles": 7,
   "tracked": true,
   "filing": null,
@@ -799,10 +799,38 @@
   "hq_local": false
  },
  {
+  "company": "AnaptysBio",
+  "kind": "Biotech",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": true
+ },
+ {
+  "company": "Enovis",
+  "kind": "Medical devices",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Exagen",
   "kind": "Diagnostics",
   "roles": 3,
-  "tracked": true,
+  "tracked": false,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -897,36 +925,8 @@
   "hq_local": false
  },
  {
-  "company": "AnaptysBio",
-  "kind": "Biotech",
-  "roles": 2,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
- },
- {
   "company": "Cellanome",
   "kind": "Life science tools",
-  "roles": 2,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Enovis",
-  "kind": "Medical devices",
   "roles": 2,
   "tracked": true,
   "filing": null,
@@ -1127,6 +1127,21 @@
   "signals": 1,
   "city": "Solana Beach",
   "amount_sold": 10996903
+ },
+ {
+  "company": "Aspen Neuroscience",
+  "kind": null,
+  "roles": 0,
+  "tracked": false,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 1,
+  "phases": [
+   "Phase 3"
+  ],
+  "signals": 1
  },
  {
   "company": "aTyr Pharma",
