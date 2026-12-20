@@ -1,9 +1,9 @@
 {
- "built": "2026-12-19T10:39Z",
- "date": "2026-12-19",
+ "built": "2026-12-20T10:41Z",
+ "date": "2026-12-20",
  "region": "San Diego County",
- "jobs": 880,
- "employers": 60,
+ "jobs": 881,
+ "employers": 61,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
@@ -270,7 +270,7 @@
    "company": "ResMed",
    "ats": "workday",
    "status": "ok",
-   "total": 232,
+   "total": 227,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -288,7 +288,7 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 636,
+   "total": 635,
    "kept": 59,
    "kind": "Medical devices",
    "hq_local": false
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 826,
+   "total": 822,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 335,
+   "total": 333,
    "kept": 24,
    "kind": "Pharma",
    "hq_local": false
@@ -432,8 +432,8 @@
    "company": "Agilent",
    "ats": "workday",
    "status": "ok",
-   "total": 2,
-   "kept": 0,
+   "total": 3,
+   "kept": 1,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -530,8 +530,8 @@
   {
    "company": "Alphatec Spine",
    "ats": "workable",
-   "status": "ok",
-   "total": 35,
+   "status": "stale",
+   "total": 0,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 844,
+ "with_pay": 845,
  "funding_companies": 110,
  "funding_life": 60,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 30,
- "closed_today": 47,
+ "new_today": 1,
+ "closed_today": 1,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-18"
+ "prev_pull": "2026-12-19"
 }

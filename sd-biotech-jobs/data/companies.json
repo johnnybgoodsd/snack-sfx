@@ -494,7 +494,7 @@
   "company": "Alphatec Spine",
   "kind": "Medical devices",
   "roles": 26,
-  "tracked": true,
+  "tracked": false,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -979,6 +979,20 @@
   "phases": [],
   "signals": 1,
   "hq_local": true
+ },
+ {
+  "company": "Agilent",
+  "kind": "Life science tools",
+  "roles": 1,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
  },
  {
   "company": "Kyowa Kirin",
@@ -1975,20 +1989,6 @@
    "Phase 3"
   ],
   "signals": 1
- },
- {
-  "company": "Agilent",
-  "kind": "Life science tools",
-  "roles": 0,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 0,
-  "hq_local": false
  },
  {
   "company": "Artiva Biotherapeutics",
