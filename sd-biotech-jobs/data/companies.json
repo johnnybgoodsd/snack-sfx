@@ -145,7 +145,7 @@
  {
   "company": "Tyra Biosciences",
   "kind": "Biotech",
-  "roles": 12,
+  "roles": 11,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -207,22 +207,6 @@
   "hq_local": true
  },
  {
-  "company": "Erasca",
-  "kind": "Biotech",
-  "roles": 4,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": 2,
-  "phases": [
-   "Phase 1"
-  ],
-  "signals": 2,
-  "hq_local": true
- },
- {
   "company": "Fate Therapeutics",
   "kind": "Biotech",
   "roles": 4,
@@ -251,6 +235,22 @@
   "trials": 2,
   "phases": [
    "Phase 2"
+  ],
+  "signals": 2,
+  "hq_local": true
+ },
+ {
+  "company": "Erasca",
+  "kind": "Biotech",
+  "roles": 3,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 2,
+  "phases": [
+   "Phase 1"
   ],
   "signals": 2,
   "hq_local": true
@@ -437,7 +437,7 @@
  {
   "company": "Dexcom",
   "kind": "Medical devices",
-  "roles": 53,
+  "roles": 52,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -521,7 +521,7 @@
  {
   "company": "Bristol Myers Squibb",
   "kind": "Pharma",
-  "roles": 24,
+  "roles": 23,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -561,20 +561,6 @@
   "hq_local": true
  },
  {
-  "company": "Insulet",
-  "kind": "Medical devices",
-  "roles": 19,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
   "company": "Bachem",
   "kind": "Contract manufacturing",
   "roles": 17,
@@ -589,8 +575,8 @@
   "hq_local": false
  },
  {
-  "company": "Hologic",
-  "kind": "Diagnostics",
+  "company": "Insulet",
+  "kind": "Medical devices",
   "roles": 17,
   "tracked": true,
   "filing": null,
@@ -605,7 +591,21 @@
  {
   "company": "Vertex Pharmaceuticals",
   "kind": "Pharma",
-  "roles": 16,
+  "roles": 17,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Hologic",
+  "kind": "Diagnostics",
+  "roles": 15,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -645,10 +645,10 @@
   "hq_local": false
  },
  {
-  "company": "Pfizer",
-  "kind": "Pharma",
+  "company": "Werfen",
+  "kind": "Diagnostics",
   "roles": 13,
-  "tracked": true,
+  "tracked": false,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -659,10 +659,10 @@
   "hq_local": false
  },
  {
-  "company": "Werfen",
-  "kind": "Diagnostics",
-  "roles": 13,
-  "tracked": false,
+  "company": "Pfizer",
+  "kind": "Pharma",
+  "roles": 12,
+  "tracked": true,
   "filing": null,
   "filing_url": null,
   "reported": null,
