@@ -103,5 +103,12 @@
   "new": 23,
   "closed": 19,
   "with_pay": 841
+ },
+ {
+  "date": "2026-12-23",
+  "jobs": 888,
+  "new": 30,
+  "closed": 23,
+  "with_pay": 854
  }
 ]
