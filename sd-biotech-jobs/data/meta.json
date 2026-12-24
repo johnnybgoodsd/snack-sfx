@@ -1,9 +1,9 @@
 {
- "built": "2026-12-23T10:43Z",
- "date": "2026-12-23",
+ "built": "2026-12-24T10:42Z",
+ "date": "2026-12-24",
  "region": "San Diego County",
- "jobs": 888,
- "employers": 61,
+ "jobs": 929,
+ "employers": 62,
  "boards": [
   {
    "company": "Acadia Pharmaceuticals",
@@ -18,7 +18,7 @@
    "company": "Altos Labs",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 13,
+   "total": 12,
    "kept": 5,
    "kind": "Biotech",
    "hq_local": false
@@ -45,8 +45,8 @@
    "company": "Gossamer Bio",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 1,
-   "kept": 0,
+   "total": 2,
+   "kept": 1,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -54,8 +54,8 @@
    "company": "Kura Oncology",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 6,
-   "kept": 2,
+   "total": 7,
+   "kept": 3,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -63,7 +63,7 @@
    "company": "Maravai LifeSciences",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 7,
+   "total": 8,
    "kept": 3,
    "kind": "Life science tools",
    "hq_local": true
@@ -153,8 +153,8 @@
    "company": "Iambic Therapeutics",
    "ats": "ashby",
    "status": "ok",
-   "total": 23,
-   "kept": 21,
+   "total": 24,
+   "kept": 22,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -225,7 +225,7 @@
    "company": "Cellanome",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 7,
+   "total": 6,
    "kept": 2,
    "kind": "Life science tools",
    "hq_local": false
@@ -234,8 +234,8 @@
    "company": "Illumina",
    "ats": "workday",
    "status": "ok",
-   "total": 197,
-   "kept": 65,
+   "total": 199,
+   "kept": 67,
    "kind": "Genomics tools",
    "hq_local": true
   },
@@ -243,8 +243,8 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 292,
-   "kept": 51,
+   "total": 284,
+   "kept": 50,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -252,8 +252,8 @@
    "company": "Neurocrine Biosciences",
    "ats": "workday",
    "status": "ok",
-   "total": 123,
-   "kept": 76,
+   "total": 172,
+   "kept": 121,
    "kind": "Pharma",
    "hq_local": true
   },
@@ -261,8 +261,8 @@
    "company": "Tandem Diabetes Care",
    "ats": "workday",
    "status": "ok",
-   "total": 40,
-   "kept": 25,
+   "total": 37,
+   "kept": 24,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -270,7 +270,7 @@
    "company": "ResMed",
    "ats": "workday",
    "status": "ok",
-   "total": 224,
+   "total": 225,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -279,8 +279,8 @@
    "company": "QuidelOrtho",
    "ats": "workday",
    "status": "ok",
-   "total": 17,
-   "kept": 5,
+   "total": 15,
+   "kept": 3,
    "kind": "Diagnostics",
    "hq_local": true
   },
@@ -288,7 +288,7 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 643,
+   "total": 619,
    "kept": 62,
    "kind": "Medical devices",
    "hq_local": false
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 827,
+   "total": 839,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 313,
+   "total": 311,
    "kept": 22,
    "kind": "Pharma",
    "hq_local": false
@@ -378,8 +378,8 @@
    "company": "Thermo Fisher Scientific",
    "ats": "workday",
    "status": "ok",
-   "total": 38,
-   "kept": 34,
+   "total": 37,
+   "kept": 33,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -387,8 +387,8 @@
    "company": "Novartis",
    "ats": "workday",
    "status": "ok",
-   "total": 89,
-   "kept": 10,
+   "total": 86,
+   "kept": 9,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -396,8 +396,8 @@
    "company": "Johnson & Johnson",
    "ats": "workday",
    "status": "ok",
-   "total": 33,
-   "kept": 24,
+   "total": 32,
+   "kept": 23,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -423,7 +423,7 @@
    "company": "Abbott",
    "ats": "workday",
    "status": "ok",
-   "total": 57,
+   "total": 63,
    "kept": 14,
    "kind": "Medical devices",
    "hq_local": false
@@ -432,7 +432,7 @@
    "company": "Agilent",
    "ats": "workday",
    "status": "ok",
-   "total": 4,
+   "total": 3,
    "kept": 1,
    "kind": "Life science tools",
    "hq_local": false
@@ -468,8 +468,8 @@
    "company": "Ionis Pharmaceuticals",
    "ats": "ukg",
    "status": "ok",
-   "total": 45,
-   "kept": 40,
+   "total": 44,
+   "kept": 39,
    "kind": "Pharma",
    "hq_local": true
   },
@@ -477,8 +477,8 @@
    "company": "Scripps Research",
    "ats": "ukg",
    "status": "ok",
-   "total": 46,
-   "kept": 39,
+   "total": 44,
+   "kept": 37,
    "kind": "Research institute",
    "hq_local": true
   },
@@ -486,8 +486,8 @@
    "company": "Salk Institute",
    "ats": "ukg",
    "status": "ok",
-   "total": 13,
-   "kept": 11,
+   "total": 12,
+   "kept": 10,
    "kind": "Research institute",
    "hq_local": true
   },
@@ -530,8 +530,8 @@
   {
    "company": "Alphatec Spine",
    "ats": "workable",
-   "status": "ok",
-   "total": 35,
+   "status": "stale",
+   "total": 0,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -540,8 +540,8 @@
    "company": "Hologic",
    "ats": "oracle",
    "status": "ok",
-   "total": 13,
-   "kept": 13,
+   "total": 14,
+   "kept": 14,
    "kind": "Diagnostics",
    "hq_local": false
   },
@@ -558,8 +558,8 @@
    "company": "Catalent",
    "ats": "workday",
    "status": "ok",
-   "total": 16,
-   "kept": 9,
+   "total": 17,
+   "kept": 10,
    "kind": "Contract manufacturing",
    "hq_local": false
   },
@@ -567,7 +567,7 @@
    "company": "Orthofix",
    "ats": "workday",
    "status": "ok",
-   "total": 5,
+   "total": 4,
    "kept": 2,
    "kind": "Medical devices",
    "hq_local": false
@@ -576,8 +576,8 @@
    "company": "Abzena",
    "ats": "lever",
    "status": "ok",
-   "total": 32,
-   "kept": 9,
+   "total": 25,
+   "kept": 8,
    "kind": "Contract manufacturing",
    "hq_local": false
   },
@@ -604,7 +604,7 @@
    "ats": "successfactors",
    "status": "ok",
    "total": 26,
-   "kept": 17,
+   "kept": 18,
    "kind": "Contract manufacturing",
    "hq_local": false
   },
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 854,
+ "with_pay": 898,
  "funding_companies": 110,
  "funding_life": 60,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 30,
- "closed_today": 23,
+ "new_today": 57,
+ "closed_today": 16,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-22"
+ "prev_pull": "2026-12-23"
 }
