@@ -111,7 +111,7 @@
  {
   "company": "Travere Therapeutics",
   "kind": "Pharma",
-  "roles": 23,
+  "roles": 22,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -465,7 +465,7 @@
  {
   "company": "Thermo Fisher Scientific",
   "kind": "Life science tools",
-  "roles": 33,
+  "roles": 32,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -494,7 +494,7 @@
   "company": "Alphatec Spine",
   "kind": "Medical devices",
   "roles": 26,
-  "tracked": false,
+  "tracked": true,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -715,20 +715,6 @@
   "hq_local": true
  },
  {
-  "company": "Genentech",
-  "kind": "Biotech",
-  "roles": 9,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
   "company": "Novartis",
   "kind": "Pharma",
   "roles": 9,
@@ -757,6 +743,34 @@
   "hq_local": false
  },
  {
+  "company": "Genentech",
+  "kind": "Biotech",
+  "roles": 8,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Merck",
+  "kind": "Pharma",
+  "roles": 7,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Altos Labs",
   "kind": "Biotech",
   "roles": 5,
@@ -774,20 +788,6 @@
   "company": "Gilead Sciences",
   "kind": "Pharma",
   "roles": 5,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Merck",
-  "kind": "Pharma",
-  "roles": 4,
   "tracked": true,
   "filing": null,
   "filing_url": null,

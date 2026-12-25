@@ -1,6 +1,6 @@
 {
- "built": "2026-12-24T10:42Z",
- "date": "2026-12-24",
+ "built": "2026-12-25T10:40Z",
+ "date": "2026-12-25",
  "region": "San Diego County",
  "jobs": 929,
  "employers": 62,
@@ -225,7 +225,7 @@
    "company": "Cellanome",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 6,
+   "total": 5,
    "kept": 2,
    "kind": "Life science tools",
    "hq_local": false
@@ -243,7 +243,7 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 284,
+   "total": 282,
    "kept": 50,
    "kind": "Medical devices",
    "hq_local": true
@@ -252,7 +252,7 @@
    "company": "Neurocrine Biosciences",
    "ats": "workday",
    "status": "ok",
-   "total": 172,
+   "total": 174,
    "kept": 121,
    "kind": "Pharma",
    "hq_local": true
@@ -288,7 +288,7 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 619,
+   "total": 621,
    "kept": 62,
    "kind": "Medical devices",
    "hq_local": false
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 839,
+   "total": 831,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 311,
+   "total": 303,
    "kept": 22,
    "kind": "Pharma",
    "hq_local": false
@@ -369,8 +369,8 @@
    "company": "Travere Therapeutics",
    "ats": "workday",
    "status": "ok",
-   "total": 32,
-   "kept": 23,
+   "total": 31,
+   "kept": 22,
    "kind": "Pharma",
    "hq_local": true
   },
@@ -378,8 +378,8 @@
    "company": "Thermo Fisher Scientific",
    "ats": "workday",
    "status": "ok",
-   "total": 37,
-   "kept": 33,
+   "total": 36,
+   "kept": 32,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -405,8 +405,8 @@
    "company": "Genentech",
    "ats": "workday",
    "status": "ok",
-   "total": 9,
-   "kept": 9,
+   "total": 8,
+   "kept": 8,
    "kind": "Biotech",
    "hq_local": false
   },
@@ -414,8 +414,8 @@
    "company": "Merck",
    "ats": "workday",
    "status": "ok",
-   "total": 5,
-   "kept": 4,
+   "total": 8,
+   "kept": 7,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -423,7 +423,7 @@
    "company": "Abbott",
    "ats": "workday",
    "status": "ok",
-   "total": 63,
+   "total": 62,
    "kept": 14,
    "kind": "Medical devices",
    "hq_local": false
@@ -530,8 +530,8 @@
   {
    "company": "Alphatec Spine",
    "ats": "workable",
-   "status": "stale",
-   "total": 0,
+   "status": "ok",
+   "total": 35,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 57,
- "closed_today": 16,
+ "new_today": 3,
+ "closed_today": 3,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-23"
+ "prev_pull": "2026-12-24"
 }
