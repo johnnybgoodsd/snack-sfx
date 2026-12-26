@@ -533,9 +533,9 @@
   "hq_local": true
  },
  {
-  "company": "Johnson & Johnson",
+  "company": "Bristol Myers Squibb",
   "kind": "Pharma",
-  "roles": 23,
+  "roles": 22,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -547,7 +547,7 @@
   "hq_local": false
  },
  {
-  "company": "Bristol Myers Squibb",
+  "company": "Johnson & Johnson",
   "kind": "Pharma",
   "roles": 22,
   "tracked": true,
