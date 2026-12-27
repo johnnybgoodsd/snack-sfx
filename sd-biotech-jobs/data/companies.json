@@ -437,7 +437,7 @@
  {
   "company": "Dexcom",
   "kind": "Medical devices",
-  "roles": 50,
+  "roles": 49,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -549,7 +549,7 @@
  {
   "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 22,
+  "roles": 21,
   "tracked": true,
   "filing": null,
   "filing_url": null,
