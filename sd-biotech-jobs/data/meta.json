@@ -1,8 +1,8 @@
 {
- "built": "2026-12-27T10:42Z",
- "date": "2026-12-27",
+ "built": "2026-12-28T10:41Z",
+ "date": "2026-12-28",
  "region": "San Diego County",
- "jobs": 926,
+ "jobs": 923,
  "employers": 62,
  "boards": [
   {
@@ -243,7 +243,7 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 280,
+   "total": 279,
    "kept": 49,
    "kind": "Medical devices",
    "hq_local": true
@@ -261,7 +261,7 @@
    "company": "Tandem Diabetes Care",
    "ats": "workday",
    "status": "ok",
-   "total": 37,
+   "total": 36,
    "kept": 24,
    "kind": "Medical devices",
    "hq_local": true
@@ -279,7 +279,7 @@
    "company": "QuidelOrtho",
    "ats": "workday",
    "status": "ok",
-   "total": 15,
+   "total": 14,
    "kept": 3,
    "kind": "Diagnostics",
    "hq_local": true
@@ -288,8 +288,8 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 621,
-   "kept": 62,
+   "total": 619,
+   "kept": 61,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 833,
+   "total": 830,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 296,
+   "total": 291,
    "kept": 22,
    "kind": "Pharma",
    "hq_local": false
@@ -378,8 +378,8 @@
    "company": "Thermo Fisher Scientific",
    "ats": "workday",
    "status": "ok",
-   "total": 36,
-   "kept": 32,
+   "total": 37,
+   "kept": 33,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -396,8 +396,8 @@
    "company": "Johnson & Johnson",
    "ats": "workday",
    "status": "ok",
-   "total": 29,
-   "kept": 21,
+   "total": 28,
+   "kept": 20,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -423,7 +423,7 @@
    "company": "Abbott",
    "ats": "workday",
    "status": "ok",
-   "total": 60,
+   "total": 59,
    "kept": 14,
    "kind": "Medical devices",
    "hq_local": false
@@ -441,8 +441,8 @@
    "company": "Insulet",
    "ats": "workday",
    "status": "ok",
-   "total": 26,
-   "kept": 20,
+   "total": 24,
+   "kept": 18,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -530,8 +530,8 @@
   {
    "company": "Alphatec Spine",
    "ats": "workable",
-   "status": "ok",
-   "total": 35,
+   "status": "stale",
+   "total": 0,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -603,7 +603,7 @@
    "company": "Bachem",
    "ats": "successfactors",
    "status": "ok",
-   "total": 26,
+   "total": 25,
    "kept": 18,
    "kind": "Contract manufacturing",
    "hq_local": false
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 895,
+ "with_pay": 892,
  "funding_companies": 110,
  "funding_life": 60,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 8,
- "closed_today": 10,
+ "new_today": 1,
+ "closed_today": 4,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-26"
+ "prev_pull": "2026-12-27"
 }

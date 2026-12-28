@@ -423,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 62,
+  "roles": 61,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -465,7 +465,7 @@
  {
   "company": "Thermo Fisher Scientific",
   "kind": "Life science tools",
-  "roles": 32,
+  "roles": 33,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -494,7 +494,7 @@
   "company": "Alphatec Spine",
   "kind": "Medical devices",
   "roles": 26,
-  "tracked": true,
+  "tracked": false,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -549,20 +549,6 @@
  {
   "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 21,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Insulet",
-  "kind": "Medical devices",
   "roles": 20,
   "tracked": true,
   "filing": null,
@@ -577,6 +563,20 @@
  {
   "company": "Bachem",
   "kind": "Contract manufacturing",
+  "roles": 18,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Insulet",
+  "kind": "Medical devices",
   "roles": 18,
   "tracked": true,
   "filing": null,
