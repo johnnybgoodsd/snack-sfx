@@ -423,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 61,
+  "roles": 60,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -437,7 +437,7 @@
  {
   "company": "Dexcom",
   "kind": "Medical devices",
-  "roles": 49,
+  "roles": 47,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -451,7 +451,7 @@
  {
   "company": "Scripps Research",
   "kind": "Research institute",
-  "roles": 37,
+  "roles": 36,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -494,7 +494,7 @@
   "company": "Alphatec Spine",
   "kind": "Medical devices",
   "roles": 26,
-  "tracked": false,
+  "tracked": true,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -521,7 +521,7 @@
  {
   "company": "Tandem Diabetes Care",
   "kind": "Medical devices",
-  "roles": 24,
+  "roles": 23,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -536,20 +536,6 @@
   "company": "Bristol Myers Squibb",
   "kind": "Pharma",
   "roles": 22,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Johnson & Johnson",
-  "kind": "Pharma",
-  "roles": 20,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -589,9 +575,23 @@
   "hq_local": false
  },
  {
+  "company": "Johnson & Johnson",
+  "kind": "Pharma",
+  "roles": 18,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Vertex Pharmaceuticals",
   "kind": "Pharma",
-  "roles": 17,
+  "roles": 16,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -631,8 +631,8 @@
   "hq_local": false
  },
  {
-  "company": "BioLegend",
-  "kind": "Life science tools",
+  "company": "Hologic",
+  "kind": "Diagnostics",
   "roles": 14,
   "tracked": true,
   "filing": null,
@@ -645,9 +645,9 @@
   "hq_local": false
  },
  {
-  "company": "Hologic",
-  "kind": "Diagnostics",
-  "roles": 14,
+  "company": "BioLegend",
+  "kind": "Life science tools",
+  "roles": 13,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -743,8 +743,8 @@
   "hq_local": false
  },
  {
-  "company": "Genentech",
-  "kind": "Biotech",
+  "company": "Merck",
+  "kind": "Pharma",
   "roles": 8,
   "tracked": true,
   "filing": null,
@@ -757,8 +757,8 @@
   "hq_local": false
  },
  {
-  "company": "Merck",
-  "kind": "Pharma",
+  "company": "Genentech",
+  "kind": "Biotech",
   "roles": 7,
   "tracked": true,
   "filing": null,
@@ -785,9 +785,9 @@
   "hq_local": false
  },
  {
-  "company": "Gilead Sciences",
-  "kind": "Pharma",
-  "roles": 5,
+  "company": "Maravai LifeSciences",
+  "kind": "Life science tools",
+  "roles": 4,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -796,7 +796,7 @@
   "trials": null,
   "phases": [],
   "signals": 1,
-  "hq_local": false
+  "hq_local": true
  },
  {
   "company": "Singular Genomics",
@@ -857,20 +857,6 @@
  {
   "company": "Genalyte",
   "kind": "Diagnostics",
-  "roles": 3,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": true
- },
- {
-  "company": "Maravai LifeSciences",
-  "kind": "Life science tools",
   "roles": 3,
   "tracked": true,
   "filing": null,
@@ -953,8 +939,8 @@
   "hq_local": false
  },
  {
-  "company": "Globus Medical",
-  "kind": "Medical devices",
+  "company": "Gilead Sciences",
+  "kind": "Pharma",
   "roles": 2,
   "tracked": true,
   "filing": null,
@@ -967,7 +953,7 @@
   "hq_local": false
  },
  {
-  "company": "Orthofix",
+  "company": "Globus Medical",
   "kind": "Medical devices",
   "roles": 2,
   "tracked": true,
@@ -997,6 +983,20 @@
  {
   "company": "Kyowa Kirin",
   "kind": "Pharma",
+  "roles": 1,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Orthofix",
+  "kind": "Medical devices",
   "roles": 1,
   "tracked": true,
   "filing": null,
