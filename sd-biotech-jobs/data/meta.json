@@ -1,8 +1,8 @@
 {
- "built": "2026-12-29T10:41Z",
- "date": "2026-12-29",
+ "built": "2026-12-30T10:42Z",
+ "date": "2026-12-30",
  "region": "San Diego County",
- "jobs": 911,
+ "jobs": 900,
  "employers": 62,
  "boards": [
   {
@@ -99,7 +99,7 @@
    "company": "Twist Bioscience",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 67,
+   "total": 66,
    "kept": 3,
    "kind": "Genomics tools",
    "hq_local": false
@@ -162,8 +162,8 @@
    "company": "Tyra Biosciences",
    "ats": "ashby",
    "status": "ok",
-   "total": 11,
-   "kept": 11,
+   "total": 10,
+   "kept": 10,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -243,7 +243,7 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 280,
+   "total": 283,
    "kept": 47,
    "kind": "Medical devices",
    "hq_local": true
@@ -270,7 +270,7 @@
    "company": "ResMed",
    "ats": "workday",
    "status": "ok",
-   "total": 224,
+   "total": 222,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -279,7 +279,7 @@
    "company": "QuidelOrtho",
    "ats": "workday",
    "status": "ok",
-   "total": 14,
+   "total": 18,
    "kept": 3,
    "kind": "Diagnostics",
    "hq_local": true
@@ -288,8 +288,8 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 621,
-   "kept": 60,
+   "total": 615,
+   "kept": 58,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 824,
+   "total": 821,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 289,
+   "total": 278,
    "kept": 22,
    "kind": "Pharma",
    "hq_local": false
@@ -387,8 +387,8 @@
    "company": "Novartis",
    "ats": "workday",
    "status": "ok",
-   "total": 87,
-   "kept": 9,
+   "total": 84,
+   "kept": 8,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -396,8 +396,8 @@
    "company": "Johnson & Johnson",
    "ats": "workday",
    "status": "ok",
-   "total": 24,
-   "kept": 18,
+   "total": 22,
+   "kept": 16,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -423,8 +423,8 @@
    "company": "Abbott",
    "ats": "workday",
    "status": "ok",
-   "total": 57,
-   "kept": 14,
+   "total": 56,
+   "kept": 15,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -450,8 +450,8 @@
    "company": "Enovis",
    "ats": "workday",
    "status": "ok",
-   "total": 17,
-   "kept": 3,
+   "total": 19,
+   "kept": 4,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -468,8 +468,8 @@
    "company": "Ionis Pharmaceuticals",
    "ats": "ukg",
    "status": "ok",
-   "total": 44,
-   "kept": 39,
+   "total": 38,
+   "kept": 35,
    "kind": "Pharma",
    "hq_local": true
   },
@@ -530,8 +530,8 @@
   {
    "company": "Alphatec Spine",
    "ats": "workable",
-   "status": "ok",
-   "total": 35,
+   "status": "stale",
+   "total": 0,
    "kept": 26,
    "kind": "Medical devices",
    "hq_local": true
@@ -540,8 +540,8 @@
    "company": "Hologic",
    "ats": "oracle",
    "status": "ok",
-   "total": 14,
-   "kept": 14,
+   "total": 12,
+   "kept": 12,
    "kind": "Diagnostics",
    "hq_local": false
   },
@@ -549,8 +549,8 @@
    "company": "BioLegend",
    "ats": "workday",
    "status": "ok",
-   "total": 13,
-   "kept": 13,
+   "total": 15,
+   "kept": 14,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -558,8 +558,8 @@
    "company": "Catalent",
    "ats": "workday",
    "status": "ok",
-   "total": 17,
-   "kept": 10,
+   "total": 15,
+   "kept": 8,
    "kind": "Contract manufacturing",
    "hq_local": false
   },
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 880,
+ "with_pay": 869,
  "funding_companies": 110,
  "funding_life": 60,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 7,
- "closed_today": 20,
+ "new_today": 4,
+ "closed_today": 15,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-28"
+ "prev_pull": "2026-12-29"
 }

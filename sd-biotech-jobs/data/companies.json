@@ -93,7 +93,7 @@
  {
   "company": "Ionis Pharmaceuticals",
   "kind": "Pharma",
-  "roles": 39,
+  "roles": 35,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -177,7 +177,7 @@
  {
   "company": "Tyra Biosciences",
   "kind": "Biotech",
-  "roles": 11,
+  "roles": 10,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -423,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 60,
+  "roles": 58,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -494,7 +494,7 @@
   "company": "Alphatec Spine",
   "kind": "Medical devices",
   "roles": 26,
-  "tracked": true,
+  "tracked": false,
   "filing": null,
   "filing_url": null,
   "reported": null,
@@ -577,7 +577,7 @@
  {
   "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 18,
+  "roles": 16,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -603,6 +603,20 @@
   "hq_local": false
  },
  {
+  "company": "Abbott",
+  "kind": "Medical devices",
+  "roles": 15,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Pfizer",
   "kind": "Pharma",
   "roles": 15,
@@ -617,37 +631,9 @@
   "hq_local": false
  },
  {
-  "company": "Abbott",
-  "kind": "Medical devices",
-  "roles": 14,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Hologic",
-  "kind": "Diagnostics",
-  "roles": 14,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
   "company": "BioLegend",
   "kind": "Life science tools",
-  "roles": 13,
+  "roles": 14,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -673,7 +659,7 @@
   "hq_local": false
  },
  {
-  "company": "Veracyte",
+  "company": "Hologic",
   "kind": "Diagnostics",
   "roles": 12,
   "tracked": true,
@@ -687,9 +673,9 @@
   "hq_local": false
  },
  {
-  "company": "Catalent",
-  "kind": "Contract manufacturing",
-  "roles": 10,
+  "company": "Veracyte",
+  "kind": "Diagnostics",
+  "roles": 12,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -715,20 +701,6 @@
   "hq_local": true
  },
  {
-  "company": "Novartis",
-  "kind": "Pharma",
-  "roles": 9,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
   "company": "Abzena",
   "kind": "Contract manufacturing",
   "roles": 8,
@@ -743,7 +715,35 @@
   "hq_local": false
  },
  {
+  "company": "Catalent",
+  "kind": "Contract manufacturing",
+  "roles": 8,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Merck",
+  "kind": "Pharma",
+  "roles": 8,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Novartis",
   "kind": "Pharma",
   "roles": 8,
   "tracked": true,
@@ -774,6 +774,20 @@
   "company": "Altos Labs",
   "kind": "Biotech",
   "roles": 5,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
+  "company": "Enovis",
+  "kind": "Medical devices",
+  "roles": 4,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -825,20 +839,6 @@
   "phases": [],
   "signals": 1,
   "hq_local": true
- },
- {
-  "company": "Enovis",
-  "kind": "Medical devices",
-  "roles": 3,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
  },
  {
   "company": "Exagen",
