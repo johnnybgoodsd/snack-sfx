@@ -210,7 +210,7 @@
  {
   "company": "Janux Therapeutics",
   "kind": "Biotech",
-  "roles": 6,
+  "roles": 5,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -423,7 +423,7 @@
  {
   "company": "BD",
   "kind": "Medical devices",
-  "roles": 59,
+  "roles": 58,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -437,7 +437,7 @@
  {
   "company": "Dexcom",
   "kind": "Medical devices",
-  "roles": 51,
+  "roles": 52,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -465,7 +465,7 @@
  {
   "company": "Thermo Fisher Scientific",
   "kind": "Life science tools",
-  "roles": 32,
+  "roles": 34,
   "tracked": true,
   "filing": null,
   "filing_url": null,
@@ -785,6 +785,20 @@
   "hq_local": false
  },
  {
+  "company": "Gilead Sciences",
+  "kind": "Pharma",
+  "roles": 5,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": null,
+  "phases": [],
+  "signals": 1,
+  "hq_local": false
+ },
+ {
   "company": "Enovis",
   "kind": "Medical devices",
   "roles": 4,
@@ -925,7 +939,7 @@
   "hq_local": false
  },
  {
-  "company": "Cellanome",
+  "company": "Agilent",
   "kind": "Life science tools",
   "roles": 2,
   "tracked": true,
@@ -939,8 +953,8 @@
   "hq_local": false
  },
  {
-  "company": "Gilead Sciences",
-  "kind": "Pharma",
+  "company": "Cellanome",
+  "kind": "Life science tools",
   "roles": 2,
   "tracked": true,
   "filing": null,
@@ -956,20 +970,6 @@
   "company": "Globus Medical",
   "kind": "Medical devices",
   "roles": 2,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": null,
-  "phases": [],
-  "signals": 1,
-  "hq_local": false
- },
- {
-  "company": "Agilent",
-  "kind": "Life science tools",
-  "roles": 1,
   "tracked": true,
   "filing": null,
   "filing_url": null,

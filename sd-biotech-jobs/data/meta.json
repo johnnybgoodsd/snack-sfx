@@ -1,8 +1,8 @@
 {
- "built": "2026-12-31T10:41Z",
- "date": "2026-12-31",
+ "built": "2027-01-01T10:41Z",
+ "date": "2027-01-01",
  "region": "San Diego County",
- "jobs": 900,
+ "jobs": 905,
  "employers": 62,
  "boards": [
   {
@@ -99,7 +99,7 @@
    "company": "Twist Bioscience",
    "ats": "greenhouse",
    "status": "ok",
-   "total": 65,
+   "total": 64,
    "kept": 3,
    "kind": "Genomics tools",
    "hq_local": false
@@ -171,8 +171,8 @@
    "company": "Janux Therapeutics",
    "ats": "lever",
    "status": "ok",
-   "total": 6,
-   "kept": 6,
+   "total": 5,
+   "kept": 5,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -243,8 +243,8 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 288,
-   "kept": 51,
+   "total": 289,
+   "kept": 52,
    "kind": "Medical devices",
    "hq_local": true
   },
@@ -261,7 +261,7 @@
    "company": "Tandem Diabetes Care",
    "ats": "workday",
    "status": "ok",
-   "total": 37,
+   "total": 38,
    "kept": 24,
    "kind": "Medical devices",
    "hq_local": true
@@ -288,8 +288,8 @@
    "company": "BD",
    "ats": "workday",
    "status": "ok",
-   "total": 618,
-   "kept": 59,
+   "total": 615,
+   "kept": 58,
    "kind": "Medical devices",
    "hq_local": false
   },
@@ -297,7 +297,7 @@
    "company": "Eli Lilly",
    "ats": "workday",
    "status": "ok",
-   "total": 798,
+   "total": 790,
    "kept": 27,
    "kind": "Pharma",
    "hq_local": false
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 174,
+   "total": 171,
    "kept": 16,
    "kind": "Pharma",
    "hq_local": false
@@ -342,8 +342,8 @@
    "company": "Gilead Sciences",
    "ats": "workday",
    "status": "ok",
-   "total": 2,
-   "kept": 2,
+   "total": 5,
+   "kept": 5,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -378,8 +378,8 @@
    "company": "Thermo Fisher Scientific",
    "ats": "workday",
    "status": "ok",
-   "total": 36,
-   "kept": 32,
+   "total": 38,
+   "kept": 34,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -387,7 +387,7 @@
    "company": "Novartis",
    "ats": "workday",
    "status": "ok",
-   "total": 80,
+   "total": 79,
    "kept": 8,
    "kind": "Pharma",
    "hq_local": false
@@ -433,7 +433,7 @@
    "ats": "workday",
    "status": "ok",
    "total": 3,
-   "kept": 1,
+   "kept": 2,
    "kind": "Life science tools",
    "hq_local": false
   },
@@ -603,7 +603,7 @@
    "company": "Bachem",
    "ats": "successfactors",
    "status": "ok",
-   "total": 27,
+   "total": 32,
    "kept": 23,
    "kind": "Contract manufacturing",
    "hq_local": false
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 869,
+ "with_pay": 874,
  "funding_companies": 110,
  "funding_life": 60,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 16,
- "closed_today": 16,
+ "new_today": 6,
+ "closed_today": 4,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-30"
+ "prev_pull": "2026-12-31"
 }
