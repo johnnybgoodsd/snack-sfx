@@ -242,22 +242,6 @@
   "hq_local": true
  },
  {
-  "company": "Arcturus Therapeutics",
-  "kind": "Biotech",
-  "roles": 3,
-  "tracked": true,
-  "filing": null,
-  "filing_url": null,
-  "reported": null,
-  "round": null,
-  "trials": 2,
-  "phases": [
-   "Phase 2"
-  ],
-  "signals": 2,
-  "hq_local": true
- },
- {
   "company": "Erasca",
   "kind": "Biotech",
   "roles": 3,
@@ -269,6 +253,22 @@
   "trials": 2,
   "phases": [
    "Phase 1"
+  ],
+  "signals": 2,
+  "hq_local": true
+ },
+ {
+  "company": "Arcturus Therapeutics",
+  "kind": "Biotech",
+  "roles": 2,
+  "tracked": true,
+  "filing": null,
+  "filing_url": null,
+  "reported": null,
+  "round": null,
+  "trials": 2,
+  "phases": [
+   "Phase 2"
   ],
   "signals": 2,
   "hq_local": true
@@ -617,7 +617,7 @@
   "hq_local": false
  },
  {
-  "company": "Johnson & Johnson",
+  "company": "Pfizer",
   "kind": "Pharma",
   "roles": 15,
   "tracked": true,
@@ -631,9 +631,9 @@
   "hq_local": false
  },
  {
-  "company": "Pfizer",
+  "company": "Johnson & Johnson",
   "kind": "Pharma",
-  "roles": 15,
+  "roles": 14,
   "tracked": true,
   "filing": null,
   "filing_url": null,

@@ -1,8 +1,8 @@
 {
- "built": "2027-01-01T10:41Z",
- "date": "2027-01-01",
+ "built": "2027-01-02T10:41Z",
+ "date": "2027-01-02",
  "region": "San Diego County",
- "jobs": 905,
+ "jobs": 903,
  "employers": 62,
  "boards": [
   {
@@ -243,7 +243,7 @@
    "company": "Dexcom",
    "ats": "workday",
    "status": "ok",
-   "total": 289,
+   "total": 286,
    "kept": 52,
    "kind": "Medical devices",
    "hq_local": true
@@ -333,7 +333,7 @@
    "company": "Bristol Myers Squibb",
    "ats": "workday",
    "status": "ok",
-   "total": 171,
+   "total": 167,
    "kept": 16,
    "kind": "Pharma",
    "hq_local": false
@@ -387,7 +387,7 @@
    "company": "Novartis",
    "ats": "workday",
    "status": "ok",
-   "total": 79,
+   "total": 76,
    "kept": 8,
    "kind": "Pharma",
    "hq_local": false
@@ -396,8 +396,8 @@
    "company": "Johnson & Johnson",
    "ats": "workday",
    "status": "ok",
-   "total": 20,
-   "kept": 15,
+   "total": 19,
+   "kept": 14,
    "kind": "Pharma",
    "hq_local": false
   },
@@ -558,7 +558,7 @@
    "company": "Catalent",
    "ats": "workday",
    "status": "ok",
-   "total": 15,
+   "total": 14,
    "kept": 8,
    "kind": "Contract manufacturing",
    "hq_local": false
@@ -603,7 +603,7 @@
    "company": "Bachem",
    "ats": "successfactors",
    "status": "ok",
-   "total": 32,
+   "total": 33,
    "kept": 23,
    "kind": "Contract manufacturing",
    "hq_local": false
@@ -612,8 +612,8 @@
    "company": "Arcturus Therapeutics",
    "ats": "adp",
    "status": "ok",
-   "total": 3,
-   "kept": 3,
+   "total": 2,
+   "kept": 2,
    "kind": "Biotech",
    "hq_local": true
   },
@@ -636,7 +636,7 @@
    "hq_local": true
   }
  ],
- "with_pay": 874,
+ "with_pay": 872,
  "funding_companies": 110,
  "funding_life": 60,
  "funding_start": "2026-01-01",
@@ -703,8 +703,8 @@
    "year": 2026
   }
  ],
- "new_today": 6,
- "closed_today": 4,
+ "new_today": 1,
+ "closed_today": 3,
  "tracking_since": "2026-12-07",
- "prev_pull": "2026-12-31"
+ "prev_pull": "2027-01-01"
 }
